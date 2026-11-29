@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-11-25",
-  "total": 428,
-  "overdue": 84,
+  "asOf": "2026-11-29",
+  "total": 429,
+  "overdue": 108,
   "missingDeadline": 34,
   "sensitive": 121,
   "sensitiveOpen": 121,
   "counts": {
-    "TO_REVIEW": 428
+    "TO_REVIEW": 429
   },
   "flags": {
     "REVIEW_SOURCE_DIVERSITY": 235,
