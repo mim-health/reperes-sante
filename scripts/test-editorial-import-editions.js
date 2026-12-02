@@ -11,7 +11,10 @@ const { importEditions, merge } = require('./editorial-import-editions');
 const registry = mag.read();
 const date = '2099-02-15';
 const previous = mag.assemble(registry).current;
-const featured = previous.items.find(item => item.slot === 'FICHE DU JOUR');
+const featured = previous.items.find(item => item.slot === 'FICHE DU JOUR')
+  ?? registry.editions.slice().reverse().flatMap(edition => edition.items)
+    .find(item => item.slot === 'FICHE DU JOUR' && mag.eligible(registry.contents.find(content => content.id === item.contentId) ?? {}));
+assert.ok(featured, 'A validated existing featured fiche is required for the import fixture');
 const slots = ['À LA UNE', ...Array(3).fill('À LIRE EN 3 MIN'), 'VRAI OU FAUX',
   'LE CHIFFRE DU JOUR', ...Array(3).fill('DONNÉES')];
 const items = slots.map((slot, index) => {
