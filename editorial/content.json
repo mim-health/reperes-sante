@@ -12346,7 +12346,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "0e8a815576602115dfb89cb3dfe0c57bb4a6bb7d1fc070c827108d7d94ab0351"
       },
       "keywords": [
         "retention-eau"
@@ -12376,7 +12377,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "01b9c3e77c0f81bcff2d83655fbb4e27467f13863db1b7c36acae1383af15518"
       },
       "keywords": [
         "jambes-gonflees"
@@ -12406,7 +12408,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "06a89fff9f7870a987686e29b4f7cce825ba9be0984d41e0ac8a114ee9af62e0"
       },
       "keywords": [
         "tisanes-drainantes"
@@ -12436,7 +12439,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "c0f9b404c9eb3b27ae8ec46d99fae91a72d4f79e7c1e7dcaa0006e98ebd10357"
       },
       "keywords": [
         "hydratation-oedemes"
@@ -12466,7 +12470,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "da8b5b4109cf9a88b8d3c77957e96b8796bd423e72852acff463b1f4f83db4db"
       },
       "keywords": [
         "deux-kilos-eau"
@@ -12496,7 +12501,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "a75b8a71b0f7513f11d4d463ece058078cc163f1cd000b343150a3db98276eea"
       },
       "keywords": [
         "sel-gonflements"
@@ -12526,7 +12532,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "f78e63b6903010f740fd4509419558e0a79e2bba583b854b329193584749f487"
       },
       "keywords": [
         "marques-chaussettes"
@@ -12556,7 +12563,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "60681bbfab6d40a5f3311638b2a36dfc93a9d6daba9d0f6f3c83a2198df32efd"
       },
       "keywords": [
         "marche-retour-veineux"
@@ -12586,7 +12594,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "62adc2cbfbce23a453656b6dc8afed2395b884f0af3880b03f096a97500de7c5"
       },
       "keywords": [
         "medicaments-oedemes"
@@ -12612,7 +12621,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique."
+        "evidence": "Autorisation de publication des dix textes transmis, sans attendre la fiche canonique.",
+        "contentHash": "8b57f713d39178026eda64f279f3e54675656c0862eae799645ab9eab0ce5dd9"
       },
       "keywords": [
         "vitamine-d-hiver"
