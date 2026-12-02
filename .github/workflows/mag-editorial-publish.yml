@@ -4,7 +4,7 @@ on:
     branches: [feat/v0-magazine, fix/editorial-auto-publish-20261110]
     paths:
       - 'scripts/editorial-*.js'
-      - 'scripts/test-editorial-publish.js'
+      - 'scripts/test-editorial-*.js'
       - 'editorial/fiches.json'
       - 'editorial/publication-requests/**'
       - '*.js'
