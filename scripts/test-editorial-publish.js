@@ -6,7 +6,7 @@ const clone=x=>JSON.parse(JSON.stringify(x));
 const body={id:'test-publication-fixture',title:'TEST ONLY — publication fixture',answer:'This is synthetic test data, never a medical publication.',html:'<h1>TEST ONLY</h1><p>'+('fixture '.repeat(420))+'</p>',date:'2026-11-07',url:'article-test-publication-fixture.html',format:'article',sources:[{label:'TEST ONLY',url:'https://example.org/fixture'}],standalone:true};
 const fiche={id:'test-fiche-fixture',title:'TEST ONLY fiche',category:'Santé au quotidien',answer:'TEST ONLY answer',detail:'TEST ONLY '.repeat(50),sources:[{label:'TEST ONLY',url:'https://example.org/fixture-fiche'}]};
 const bundle={requestId:'test-only-request',items:[{kind:'magazine',body},{kind:'fiche',body:fiche}]};
-if(process.argv.includes('--edition'))bundle.editions=[{id:'test-only-complete-edition',date:'2026-11-07',publishAt:'2026-11-07T07:00:00+01:00',complete:true,items:mag.read().editions.at(-1).items.map((i,n)=>n===0?{...i,contentId:body.id}:i)}];
+if(process.argv.includes('--edition'))bundle.editions=[{id:'test-only-complete-edition',date:'2026-11-07',publishAt:'2026-11-07T07:00:00+01:00',complete:true,items:mag.read().editions.slice().reverse().find(e=>e.complete&&['À LA UNE','À LIRE EN 3 MIN','FICHE DU JOUR','VRAI OU FAUX','LE CHIFFRE DU JOUR','DONNÉES'].every(s=>e.items.some(i=>i.slot===s))).items.map((i,n)=>n===0?{...i,contentId:body.id}:i)}];
 let checks=0;const check=(fn)=>{fn();checks++;};
 (async()=>{try{
  fs.mkdirSync(path.join(root,'editorial'),{recursive:true});fs.writeFileSync(path.join(root,'editorial/content.json'),JSON.stringify(mag.read()));
