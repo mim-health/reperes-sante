@@ -6644,5 +6644,195 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": null,
     "version": "df75495971b6d96313a6ac2d0b04d920e71063b38a364e12ebf23f36acdd0202"
+  },
+  {
+    "id": "daily-retention-eau-20261201",
+    "url": "article-daily-retention-eau-20261201.html",
+    "title": "Rétention d'eau : pourquoi gonfle-t-on et comment agir efficacement ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Grand dossier",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "La rétention d'eau correspond à une accumulation excessive de liquide dans les tissus. Elle peut être favorisée par des habitudes de vie, une insuffisance veineuse, certains médicaments ou une maladie nécessitant une prise en charge médicale. Avant de chercher à éliminer cette eau, il faut comprendre pourquoi elle s'accumule.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "retention-eau"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "0e8a815576602115dfb89cb3dfe0c57bb4a6bb7d1fc070c827108d7d94ab0351"
+  },
+  {
+    "id": "daily-jambes-gonflees-20261201",
+    "url": "article-daily-jambes-gonflees-20261201.html",
+    "title": "Les jambes gonflées sont-elles toujours liées à la circulation ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Santé",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "Non. Si une mauvaise circulation veineuse explique de nombreux gonflements, d'autres causes sont possibles, notamment lymphatiques, cardiaques, rénales ou médicamenteuses. Une modification récente ou inhabituelle du volume des jambes justifie un examen médical.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "jambes-gonflees"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "01b9c3e77c0f81bcff2d83655fbb4e27467f13863db1b7c36acae1383af15518"
+  },
+  {
+    "id": "daily-tisanes-drainantes-20261201",
+    "url": "article-daily-tisanes-drainantes-20261201.html",
+    "title": "Les tisanes drainantes éliminent la rétention d'eau.",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Santé",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "Pas nécessairement. Uriner davantage ne signifie pas que l'on traite la cause d'un œdème. L'efficacité clinique des produits drainants sur les gonflements chroniques reste insuffisamment démontrée. Naturel ne signifie pas sans danger, notamment en cas de maladie rénale ou de traitement médicamenteux.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "tisanes-drainantes"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "06a89fff9f7870a987686e29b4f7cce825ba9be0984d41e0ac8a114ee9af62e0"
+  },
+  {
+    "id": "daily-hydratation-oedemes-20261201",
+    "url": "article-daily-hydratation-oedemes-20261201.html",
+    "title": "Boire davantage aide à éliminer la rétention d'eau.",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Santé",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "Faux en tant que règle générale. Une hydratation suffisante est nécessaire, mais boire excessivement ne traite pas les œdèmes. Certaines maladies nécessitent même une adaptation des apports hydriques sous contrôle médical. Il ne faut ni se forcer à boire ni restreindre fortement ses boissons sans indication.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "hydratation-oedemes"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "c0f9b404c9eb3b27ae8ec46d99fae91a72d4f79e7c1e7dcaa0006e98ebd10357"
+  },
+  {
+    "id": "daily-deux-kilos-eau-20261201",
+    "url": "article-daily-deux-kilos-eau-20261201.html",
+    "title": "Peut-on prendre deux kilos d'eau en quelques jours ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Santé",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "Oui. Les variations rapides du poids peuvent être liées à l'eau corporelle, au glycogène ou au contenu digestif. Une prise de poids rapide accompagnée de gonflements ou d'une fatigue inhabituelle doit cependant inciter à consulter, particulièrement en cas d'insuffisance cardiaque connue.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "deux-kilos-eau"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "da8b5b4109cf9a88b8d3c77957e96b8796bd423e72852acff463b1f4f83db4db"
+  },
+  {
+    "id": "daily-sel-gonflements-20261201",
+    "url": "article-daily-sel-gonflements-20261201.html",
+    "title": "Le sel fait-il gonfler ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Nutrition",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "Une alimentation trop salée peut favoriser la rétention hydrosodée. Le sodium est notamment présent dans les plats préparés, les charcuteries, les sauces et certains fromages. Réduire les excès est généralement bénéfique, sans pour autant supprimer totalement le sel de son alimentation.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "sel-gonflements"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "a75b8a71b0f7513f11d4d463ece058078cc163f1cd000b343150a3db98276eea"
+  },
+  {
+    "id": "daily-marques-chaussettes-20261201",
+    "url": "article-daily-marques-chaussettes-20261201.html",
+    "title": "Pourquoi mes chaussettes laissent-elles des marques ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Santé pratique",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "Une marque peut simplement être liée à la pression de l'élastique. Elle peut aussi être accentuée par un léger gonflement des chevilles. Ce signe isolé ne permet pas de diagnostiquer une insuffisance veineuse. Si le phénomène devient important, persistant ou asymétrique, un avis médical est recommandé.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "marques-chaussettes"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "f78e63b6903010f740fd4509419558e0a79e2bba583b854b329193584749f487"
+  },
+  {
+    "id": "daily-marche-retour-veineux-20261201",
+    "url": "article-daily-marche-retour-veineux-20261201.html",
+    "title": "Pourquoi marcher est-il bon pour la circulation des jambes ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Activité physique",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "Lors de la marche, les muscles du mollet se contractent et participent à la remontée du sang vers le cœur. Cette pompe musculaire contribue au retour veineux. Marcher régulièrement et interrompre les périodes d'immobilité sont des mesures simples, notamment en cas d'insuffisance veineuse chronique.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "marche-retour-veineux"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "60681bbfab6d40a5f3311638b2a36dfc93a9d6daba9d0f6f3c83a2198df32efd"
+  },
+  {
+    "id": "daily-medicaments-oedemes-20261201",
+    "url": "article-daily-medicaments-oedemes-20261201.html",
+    "title": "Certains médicaments font-ils gonfler les chevilles ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Médicaments",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "Oui. L'amlodipine, certains anti-inflammatoires et les corticoïdes peuvent notamment provoquer des œdèmes, par des mécanismes différents. Si un gonflement apparaît après l'introduction d'un médicament, il faut en parler à son médecin sans interrompre seul son traitement.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "medicaments-oedemes"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "62adc2cbfbce23a453656b6dc8afed2395b884f0af3880b03f096a97500de7c5"
+  },
+  {
+    "id": "daily-vitamine-d-hiver-20261201",
+    "url": "article-daily-vitamine-d-hiver-20261201.html",
+    "title": "Vitamine D : faut-il en prendre systématiquement en hiver ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Prévention",
+    "date": "2026-12-01",
+    "status": "PUBLISHED",
+    "excerpt": "La production cutanée de vitamine D diminue pendant les mois les moins ensoleillés. Une supplémentation peut être indiquée selon l'âge, les facteurs de risque et l'état de santé. Elle n'est cependant pas systématiquement nécessaire chez tous les adultes. Les fortes doses prises sans indication peuvent être toxiques.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "vitamine-d-hiver"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "8b57f713d39178026eda64f279f3e54675656c0862eae799645ab9eab0ce5dd9"
   }
 ];

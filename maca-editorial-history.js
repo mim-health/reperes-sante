@@ -4671,5 +4671,152 @@ window.MACA_EDITORIAL_HISTORY=[
         "imageAlt": ""
       }
     ]
+  },
+  {
+    "date": "27/11/2026",
+    "editionId": "edition-2026-11-27",
+    "articles": [
+      {
+        "id": "daily-automesure-tension-20261127",
+        "category": "À LA UNE",
+        "icon": "•",
+        "title": "Votre tension est élevée chez le médecin : êtes-vous forcément hypertendu ?",
+        "excerpt": "Non. Une tension artérielle élevée lors d'une consultation peut nécessiter une confirmation par des mesures réalisées à domicile ou par un enregistrement sur 24 heures.",
+        "body": "Votre tension est élevée chez le médecin : êtes-vous forcément hypertendu ?\n\n Réponse courte : Non. Une tension artérielle élevée lors d'une consultation peut nécessiter une confirmation par des mesures réalisées à domicile ou par un enregistrement sur 24 heures.\n\n Certaines personnes présentent une tension plus élevée au cabinet médical que dans leur environnement habituel. C'est ce que l'on appelle l'effet blouse blanche.\n\n À l'inverse, une tension normale au cabinet peut parfois masquer une hypertension en dehors des consultations.\n\n Les recommandations européennes de 2024 retiennent un seuil diagnostique à domicile de 135 mmHg pour la pression systolique ou de 85 mmHg pour la pression diastolique, en moyenne sur plusieurs mesures.\n\n Seuils diagnostiques usuels chez l'adulte : au cabinet 140/90 mmHg ; à domicile 135/85 mmHg.\n\n Pour obtenir des mesures fiables, utilisez un appareil validé avec un brassard adapté au bras, en position assise et au repos.\n\n En pratique : ne modifiez pas votre traitement sur la base d'une mesure isolée. Présentez vos relevés à votre médecin.\n\n Niveau de preuve : recommandations de société savante. Les seuils diagnostiques ne doivent pas être confondus avec les objectifs individuels de traitement.\n\n Source : European Society of Cardiology, recommandations 2024",
+        "articleUrl": "article-daily-automesure-tension-20261127.html",
+        "source": "European Society of Cardiology, recommandations 2024",
+        "sourceLabel": "European Society of Cardiology, recommandations 2024",
+        "sourceUrl": "https://doi.org/10.1093/eurheartj/ehae178",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-insomnie-20261127",
+        "category": "À LIRE EN 3 MIN",
+        "icon": "•",
+        "title": "Insomnie chronique : existe-t-il une alternative aux somnifères ?",
+        "excerpt": "Oui. Les thérapies cognitives et comportementales de l'insomnie constituent le traitement de première intention recommandé chez l'adulte.",
+        "body": "Insomnie chronique : existe-t-il une alternative aux somnifères ?\n\n Réponse courte : Oui. Les thérapies cognitives et comportementales de l'insomnie constituent le traitement de première intention recommandé chez l'adulte.\n\n Ces thérapies permettent notamment de travailler sur les habitudes de sommeil, les horaires de coucher et les pensées anxieuses associées à l'endormissement.\n\n Elles peuvent être réalisées en consultation ou au moyen de programmes numériques adaptés.\n\n Les recommandations européennes de 2023 leur attribuent un niveau de recommandation A. Certains médicaments peuvent être proposés lorsque cette prise en charge ne suffit pas.\n\n En pratique : une insomnie persistante mérite une véritable évaluation médicale. Un somnifère pris depuis longtemps ne doit pas être arrêté brutalement sans avis médical.\n\n Source : Riemann et al. The European Insomnia Guideline, 2023",
+        "articleUrl": "article-daily-insomnie-20261127.html",
+        "source": "Riemann et al. The European Insomnia Guideline, 2023",
+        "sourceLabel": "Riemann et al. The European Insomnia Guideline, 2023",
+        "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38016484/",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-chutes-20261127",
+        "category": "À LIRE EN 3 MIN",
+        "icon": "•",
+        "title": "Après 65 ans, peut-on réellement réduire son risque de chute ?",
+        "excerpt": "Oui. Des exercices adaptés et la correction de certains facteurs de risque peuvent contribuer à prévenir les chutes.",
+        "body": "Après 65 ans, peut-on réellement réduire son risque de chute ?\n\n Réponse courte : Oui. Des exercices adaptés et la correction de certains facteurs de risque peuvent contribuer à prévenir les chutes.\n\n Les recommandations britanniques NICE d'avril 2025 insistent sur plusieurs éléments : l'équilibre, la force musculaire, la coordination, les médicaments et l'aménagement du domicile.\n\n Une personne ayant chuté plusieurs fois, ou n'ayant pas réussi à se relever seule, mérite une évaluation approfondie.\n\n En pratique : la peur de tomber ne doit pas conduire à renoncer systématiquement à toute activité physique. Un programme progressif, adapté aux capacités de chacun, peut aider à préserver son autonomie.\n\n Source : NICE NG249, 29 avril 2025",
+        "articleUrl": "article-daily-chutes-20261127.html",
+        "source": "NICE NG249, 29 avril 2025",
+        "sourceLabel": "NICE NG249, 29 avril 2025",
+        "sourceUrl": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-sel-20261127",
+        "category": "À LIRE EN 3 MIN",
+        "icon": "•",
+        "title": "Manger moins salé : suffit-il de retirer la salière ?",
+        "excerpt": "Non. Une partie importante du sel consommé provient des aliments préparés.",
+        "body": "Manger moins salé : suffit-il de retirer la salière ?\n\n Réponse courte : Non. Une partie importante du sel consommé provient des aliments préparés.\n\n Les pains, fromages, charcuteries, sauces et plats industriels peuvent contribuer à des apports élevés en sodium.\n\n L'OMS recommande aux adultes de consommer moins de cinq grammes de sel par jour, toutes sources confondues.\n\n Pour réduire ses apports, il est notamment possible de comparer les étiquettes nutritionnelles, de cuisiner davantage et d'utiliser des épices ou des herbes aromatiques.\n\n Attention : les substituts de sel contenant du potassium ne conviennent pas à tout le monde, notamment en cas d'insuffisance rénale ou de prise de certains médicaments.\n\n Source : OMS — Réduction de l'apport en sodium, fiche actualisée en 2026",
+        "articleUrl": "article-daily-sel-20261127.html",
+        "source": "OMS — Réduction de l'apport en sodium, fiche actualisée en 2026",
+        "sourceLabel": "OMS — Réduction de l'apport en sodium, fiche actualisée en 2026",
+        "sourceUrl": "https://www.who.int/fr/news-room/fact-sheets/detail/sodium-reduction",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-arthrose-bouger-20261127",
+        "category": "FICHE DU JOUR",
+        "icon": "•",
+        "title": "Arthrose : faut-il continuer à bouger malgré les douleurs ?",
+        "excerpt": "Contrairement à une idée reçue, l'activité physique adaptée fait partie du traitement de l'arthrose.",
+        "body": "Arthrose : faut-il continuer à bouger malgré les douleurs ?\n\n Contrairement à une idée reçue, l'activité physique adaptée fait partie du traitement de l'arthrose.\n\n Le renforcement musculaire, l'entretien de la mobilité et une activité d'endurance appropriée peuvent diminuer les douleurs et améliorer les capacités fonctionnelles.\n\n Lors d'une poussée très douloureuse, une réduction temporaire de certaines activités peut être nécessaire avant une reprise progressive.\n\n Source : Lire la fiche MACASANTÉ",
+        "articleUrl": "article-daily-arthrose-bouger-20261127.html",
+        "corpusId": "arthrose-faut-il-bouger",
+        "source": "Lire la fiche MACASANTÉ",
+        "sourceLabel": "Lire la fiche MACASANTÉ",
+        "sourceUrl": "https://macasante.fr/fiche.html?id=arthrose-faut-il-bouger",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-renforcement-20261127",
+        "category": "VRAI OU FAUX",
+        "icon": "•",
+        "title": "Avec l'âge, il faut éviter de faire du renforcement musculaire.",
+        "excerpt": "FAUX ! Le renforcement musculaire aide à préserver la force, la mobilité et l'autonomie.",
+        "body": "Avec l'âge, il faut éviter de faire du renforcement musculaire.\n\n FAUX ! Le renforcement musculaire aide à préserver la force, la mobilité et l'autonomie.\n\n L'OMS recommande aux adultes des exercices de renforcement au moins deux jours par semaine, adaptés à leur état de santé.\n\n Source : OMS, recommandations 2020",
+        "articleUrl": "article-daily-renforcement-20261127.html",
+        "source": "OMS, recommandations 2020",
+        "sourceLabel": "OMS, recommandations 2020",
+        "sourceUrl": "https://doi.org/10.1136/BJSPORTS-2020-102955",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-audition-chiffre-20261127",
+        "category": "LE CHIFFRE DU JOUR",
+        "icon": "•",
+        "title": "430 millions",
+        "excerpt": "De personnes dans le monde nécessitent une réadaptation en raison d'une déficience auditive incapacitante.",
+        "body": "430 millions\n\n De personnes dans le monde nécessitent une réadaptation en raison d'une déficience auditive incapacitante.\n\n Les difficultés auditives deviennent plus fréquentes avec l'âge. Lorsqu'elles perturbent les conversations ou la vie quotidienne, un bilan auditif peut permettre d'identifier les solutions appropriées.\n\n Source : OMS, 3 mars 2026",
+        "articleUrl": "article-daily-audition-chiffre-20261127.html",
+        "source": "OMS, 3 mars 2026",
+        "sourceLabel": "OMS, 3 mars 2026",
+        "sourceUrl": "https://www.who.int/fr/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-orthostatisme-20261127",
+        "category": "DONNÉES",
+        "icon": "•",
+        "title": "Vertiges au lever : pensez aussi à la tension artérielle.",
+        "excerpt": "Une baisse de tension lors du passage à la position debout peut expliquer certains étourdissements.",
+        "body": "Vertiges au lever : pensez aussi à la tension artérielle.\n\n Une baisse de tension lors du passage à la position debout peut expliquer certains étourdissements.\n\n La recherche d'une hypotension orthostatique et la révision des traitements peuvent être utiles.\n\n Source : NICE NG136, recommandations actualisées en 2023",
+        "articleUrl": "article-daily-orthostatisme-20261127.html",
+        "source": "NICE NG136, recommandations actualisées en 2023",
+        "sourceLabel": "NICE NG136, recommandations actualisées en 2023",
+        "sourceUrl": "https://www.nice.org.uk/guidance/ng136/chapter/recommendations",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-activite-courte-20261127",
+        "category": "DONNÉES",
+        "icon": "•",
+        "title": "Activité physique : même les efforts de courte durée comptent.",
+        "excerpt": "Il n'est plus nécessaire d'effectuer des périodes d'exercice d'au moins dix minutes pour que celles-ci soient comptabilisées dans les recommandations d'activité physique.",
+        "body": "Activité physique : même les efforts de courte durée comptent.\n\n Il n'est plus nécessaire d'effectuer des périodes d'exercice d'au moins dix minutes pour que celles-ci soient comptabilisées dans les recommandations d'activité physique.\n\n Source : OMS 2020, BJSM",
+        "articleUrl": "article-daily-activite-courte-20261127.html",
+        "source": "OMS 2020, BJSM",
+        "sourceLabel": "OMS 2020, BJSM",
+        "sourceUrl": "https://doi.org/10.1136/BJSPORTS-2020-102955",
+        "image": "",
+        "imageAlt": ""
+      },
+      {
+        "id": "daily-audition-2050-20261127",
+        "category": "DONNÉES",
+        "icon": "•",
+        "title": "Audition : une augmentation mondiale attendue.",
+        "excerpt": "L'OMS estime que plus de 700 millions de personnes pourraient avoir besoin de réadaptation auditive en 2050.",
+        "body": "Audition : une augmentation mondiale attendue.\n\n L'OMS estime que plus de 700 millions de personnes pourraient avoir besoin de réadaptation auditive en 2050.\n\n Il s'agit d'une projection démographique, et non d'un nombre de patients déjà recensés.\n\n Source : OMS, mars 2026",
+        "articleUrl": "article-daily-audition-2050-20261127.html",
+        "source": "OMS, mars 2026",
+        "sourceLabel": "OMS, mars 2026",
+        "sourceUrl": "https://www.who.int/fr/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+        "image": "",
+        "imageAlt": ""
+      }
+    ]
   }
 ];

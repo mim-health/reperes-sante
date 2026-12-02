@@ -1,12 +1,72 @@
 {
   "schemaVersion": 1,
-  "editionId": "edition-2026-11-27",
-  "editionDate": "2026-11-27",
-  "sourceFingerprint": "6a63e8eeae2af0cd93306315716a077e67d851214f08bbc889f0c56df27b7e26",
+  "editionId": "edition-2026-12-01",
+  "editionDate": "2026-12-01",
+  "sourceFingerprint": "b83083a105fc0817561e52ad28650ea62548fe418bb8b9c89c0f944788fcaeb3",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-daily-retention-eau-20261201",
+      "version": "0e8a815576602115dfb89cb3dfe0c57bb4a6bb7d1fc070c827108d7d94ab0351",
+      "url": "article-daily-retention-eau-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-jambes-gonflees-20261201",
+      "version": "01b9c3e77c0f81bcff2d83655fbb4e27467f13863db1b7c36acae1383af15518",
+      "url": "article-daily-jambes-gonflees-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-tisanes-drainantes-20261201",
+      "version": "06a89fff9f7870a987686e29b4f7cce825ba9be0984d41e0ac8a114ee9af62e0",
+      "url": "article-daily-tisanes-drainantes-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-hydratation-oedemes-20261201",
+      "version": "c0f9b404c9eb3b27ae8ec46d99fae91a72d4f79e7c1e7dcaa0006e98ebd10357",
+      "url": "article-daily-hydratation-oedemes-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-deux-kilos-eau-20261201",
+      "version": "da8b5b4109cf9a88b8d3c77957e96b8796bd423e72852acff463b1f4f83db4db",
+      "url": "article-daily-deux-kilos-eau-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-sel-gonflements-20261201",
+      "version": "a75b8a71b0f7513f11d4d463ece058078cc163f1cd000b343150a3db98276eea",
+      "url": "article-daily-sel-gonflements-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-marques-chaussettes-20261201",
+      "version": "f78e63b6903010f740fd4509419558e0a79e2bba583b854b329193584749f487",
+      "url": "article-daily-marques-chaussettes-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-marche-retour-veineux-20261201",
+      "version": "60681bbfab6d40a5f3311638b2a36dfc93a9d6daba9d0f6f3c83a2198df32efd",
+      "url": "article-daily-marche-retour-veineux-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-medicaments-oedemes-20261201",
+      "version": "62adc2cbfbce23a453656b6dc8afed2395b884f0af3880b03f096a97500de7c5",
+      "url": "article-daily-medicaments-oedemes-20261201.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mag-daily-vitamine-d-hiver-20261201",
+      "version": "8b57f713d39178026eda64f279f3e54675656c0862eae799645ab9eab0ce5dd9",
+      "url": "article-daily-vitamine-d-hiver-20261201.html",
+      "date": "2026-12-01"
+    },
     {
       "id": "mag-daily-automesure-tension-20261127",
       "version": "54063ad5195ae17cae2b5688f922fb349a052b0d8cec0be89f16ba1b238b5e38",
