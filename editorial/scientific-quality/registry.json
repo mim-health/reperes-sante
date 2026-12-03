@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 430,
-  "overdue": 187,
+  "count": 432,
+  "overdue": 189,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -5371,24 +5371,6 @@
       "review": null
     },
     {
-      "id": "magnesium-sante",
-      "title": "Le magnésium est-il bon pour ma santé ?",
-      "category": "Santé au quotidien",
-      "revision": "bd4a0b9f65125f5b903ea83d367fd2709fc53fca1810c831154a13b66843f035",
-      "historicalDate": "2026-09-19",
-      "deadline": "2026-12-19",
-      "sensitive": false,
-      "sourceCount": 0,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "projet-grossesse-quand-consulter",
       "title": "Nous essayons d’avoir un enfant mais ça ne marche pas. Quand faut-il consulter ?",
       "category": "Santé des femmes & grossesse",
@@ -7399,6 +7381,54 @@
       "deadline": "2027-03-02",
       "sensitive": false,
       "sourceCount": 6,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "complements-alimentaires-besoin",
+      "title": "Compléments alimentaires : en a-t-on vraiment besoin ?",
+      "category": "Santé au quotidien",
+      "revision": "3ff45aa158ba79ea19e26b91de40e08ebf0bab4c667ff1c5fd6c944fcb9eba04",
+      "historicalDate": "2026-12-03",
+      "deadline": "2027-03-03",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "magnesium-sante",
+      "title": "Magnésium : fatigue, stress et crampes, faut-il en prendre ?",
+      "category": "Santé au quotidien",
+      "revision": "847191e98c1cba463de2aa98131c4652d28197c35fbba5105c70a1d17958a59c",
+      "historicalDate": "2026-12-03",
+      "deadline": "2027-03-03",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "creatine-apres-50-ans-muscles",
+      "title": "Créatine après 50 ans : peut-elle aider à préserver ses muscles ?",
+      "category": "Seniors",
+      "revision": "0ff37b15ac87c7acb1b88ba6daf26faf38f5e5859150840f27375ef5c7964025",
+      "historicalDate": "2026-12-03",
+      "deadline": "2027-03-03",
+      "sensitive": false,
+      "sourceCount": 4,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [

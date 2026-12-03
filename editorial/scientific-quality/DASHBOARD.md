@@ -1,17 +1,17 @@
 # MACASANTÉ — Tableau de bord scientifique V2
 
-Date : 2026-12-02
+Date : 2026-12-03
 
 | Indicateur | Nombre |
 |---|---:|
-| Fiches canoniques | 430 |
-| Échéances dépassées | 153 |
+| Fiches canoniques | 432 |
+| Échéances dépassées | 155 |
 | Échéances inconnues | 34 |
 | Fiches sensibles non clôturées | 121 |
 | Audits V2 documentés et recevables | 0 |
 | Réévaluations V2 clôturées | 0 |
-| TO_REVIEW | 430 |
-| REVIEW_SOURCE_DIVERSITY | 235 |
+| TO_REVIEW | 432 |
+| REVIEW_SOURCE_DIVERSITY | 234 |
 | NO_DETAIL | 14 |
 | AMELI_ONLY | 29 |
 
