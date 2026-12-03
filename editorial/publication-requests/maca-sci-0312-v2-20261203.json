@@ -1,0 +1,145 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-sci-0312-v2-20261203",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "complements-alimentaires-besoin",
+          "category": "Santé au quotidien",
+          "title": "Compléments alimentaires : en a-t-on vraiment besoin ?",
+          "keywords": "compléments alimentaires besoin carence vitamines minéraux fer B12 acide folique vitamine D nutrivigilance risques interactions",
+          "answer": "Les compléments alimentaires peuvent être utiles lorsqu'ils répondent à un besoin nutritionnel identifié. En revanche, chez une personne en bonne santé ayant une alimentation équilibrée, leur consommation systématique n'apporte pas nécessairement de bénéfice supplémentaire.",
+          "detail": "Que sont les compléments alimentaires ?\n\nCe sont des produits destinés à compléter l'alimentation. Ils peuvent contenir des vitamines, des minéraux, des acides aminés, des plantes ou d'autres substances.\n\nIls ne sont pas des médicaments et ne sont pas soumis aux mêmes exigences de démonstration d'efficacité thérapeutique avant leur commercialisation.\n\nLeur vente en pharmacie ne garantit pas leur efficacité clinique.\n\nDans quelles situations sont-ils réellement utiles ?\n\nUne supplémentation peut être justifiée dans certaines situations médicales ou nutritionnelles.\n\n| Situation | Supplémentation envisageable |\n| --- | --- |\n| Projet de grossesse | Acide folique |\n| Alimentation végétalienne | Vitamine B12 |\n| Carence martiale confirmée | Fer |\n| Risque accru de déficit en vitamine D | Vitamine D |\n| Certaines maladies digestives | Selon les déficits identifiés |\n| Dénutrition | Prise en charge nutritionnelle adaptée |\n\nSelon la situation, un médicament ou un complément nutritionnel oral prescrit peut être préférable à un complément alimentaire classique.\n\nPeut-on améliorer son immunité, son sommeil ou son énergie ?\n\nDe nombreux produits promettent de réduire la fatigue, d'améliorer le sommeil, de renforcer l'immunité ou de ralentir le vieillissement.\n\nLes preuves scientifiques sont très variables selon les substances, les populations étudiées et les indications.\n\nCorriger une carence peut améliorer certains symptômes. En revanche, augmenter les apports au-delà des besoins physiologiques n'apporte pas nécessairement de bénéfice.\n\nQuels sont les risques ?\n\n- Surdosage en vitamines ou minéraux.\n- Interactions avec les médicaments.\n- Troubles digestifs.\n- Atteintes hépatiques ou rénales pour certains produits.\n- Perturbation de certains examens biologiques.\n- Retard au diagnostic d'une maladie.\n\nL'association de plusieurs compléments peut entraîner une accumulation involontaire des mêmes substances.\n\nComment choisir un complément alimentaire ?\n\nAvant de commencer une cure, il est utile de vérifier son indication, sa composition, les doses proposées et les éventuelles interactions avec ses traitements.\n\nPrivilégiez les produits dont la composition et la provenance sont clairement identifiées. Évitez les promesses de guérison, de détoxification ou de rajeunissement spectaculaire.",
+          "usefulInfo": "Un complément alimentaire doit répondre à un besoin, et non simplement à une promesse commerciale. Naturel ne signifie pas sans danger.",
+          "watch": "Une fatigue persistante, une chute de cheveux importante, une perte de poids inexpliquée ou des troubles digestifs prolongés nécessitent d'en rechercher la cause.\n\nEn cas de jaunisse ou de vomissements persistants après la prise d'un complément, interrompez sa consommation et demandez rapidement un avis médical.\n\nUne difficulté respiratoire ou un malaise sévère justifie un appel au 15 ou au 112.",
+          "sources": [
+            {
+              "label": "ANSES — Les compléments alimentaires",
+              "url": "https://www.anses.fr/"
+            },
+            {
+              "label": "ANSES — Dispositif de nutrivigilance",
+              "url": "https://www.anses.fr/fr/nos-missions/surveiller-et-alerter/dispositif-de-nutrivigilance"
+            },
+            {
+              "label": "NIH — Office of Dietary Supplements",
+              "url": "https://ods.od.nih.gov/"
+            }
+          ],
+          "readingTime": "4 min"
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "magnesium-sante",
+          "category": "Santé au quotidien",
+          "title": "Magnésium : fatigue, stress et crampes, faut-il en prendre ?",
+          "keywords": "magnésium fatigue stress crampes carence bisglycinate citrate oxyde chlorure marin sommeil reins interactions",
+          "answer": "Le magnésium est indispensable au fonctionnement de l'organisme. Une supplémentation peut être utile en cas de déficit ou dans certaines situations médicales, mais son efficacité contre la fatigue, le stress ou les crampes n'est pas systématiquement démontrée.",
+          "detail": "À quoi sert le magnésium ?\n\nLe magnésium intervient dans de nombreuses fonctions biologiques :\n\n- Fonctionnement musculaire et nerveux.\n- Métabolisme énergétique.\n- Régulation du rythme cardiaque.\n- Santé osseuse.\n- Fonctionnement de nombreuses enzymes.\n\nL'organisme doit en recevoir régulièrement par l'alimentation.\n\nQuels sont les signes d'un manque de magnésium ?\n\nUn déficit peut provoquer une faiblesse musculaire, des crampes, des tremblements ou d'autres manifestations neuromusculaires.\n\nCependant, ces symptômes ne sont pas spécifiques.\n\nUne paupière qui tremble, une fatigue ou des crampes nocturnes ne suffisent pas à établir un diagnostic de carence en magnésium.\n\nQui risque de manquer de magnésium ?\n\nCertaines situations augmentent le risque de déficit :\n\n- Dénutrition ou alimentation très restrictive.\n- Diarrhées chroniques.\n- Certaines maladies digestives.\n- Consommation excessive d'alcool.\n- Prise prolongée de certains médicaments, notamment certains diurétiques ou inhibiteurs de la pompe à protons.\n\nQuel magnésium choisir ?\n\nLes compléments alimentaires contiennent différentes formes de magnésium.\n\n| Forme | Particularités |\n| --- | --- |\n| Bisglycinate | Tolérance variable ; supériorité clinique insuffisamment démontrée |\n| Citrate | Bonne biodisponibilité ; effet laxatif possible |\n| Oxyde | Biodisponibilité généralement moins favorable |\n| Chlorure | Forme soluble ; troubles digestifs possibles |\n| Magnésium marin | Origine marine ; propriétés dépendant des sels présents |\n\nLe magnésium marin n'est pas une forme chimique unique. Son origine ne garantit pas une meilleure absorption.\n\nLa quantité de magnésium élémentaire est un critère essentiel pour comparer les produits.\n\nLe magnésium est-il efficace contre le stress ?\n\nCertaines études suggèrent un bénéfice possible dans des populations particulières, mais les données restent hétérogènes.\n\nLe magnésium ne constitue pas un traitement de référence des troubles anxieux ou de l'insomnie chronique.\n\nEt contre les crampes musculaires ?\n\nEn dehors d'un déficit identifié ou de situations particulières, l'efficacité du magnésium sur les crampes musculaires courantes, notamment nocturnes chez les personnes âgées, n'est pas clairement démontrée.\n\nDes crampes répétées peuvent avoir d'autres causes qu'il convient de rechercher.\n\nQuels sont les risques ?\n\nLes effets indésirables les plus fréquents sont les diarrhées, les nausées et les douleurs abdominales.\n\nUne insuffisance rénale importante expose à un risque d'accumulation du magnésium.\n\nLe magnésium peut également diminuer l'absorption de certains médicaments, notamment les tétracyclines, les fluoroquinolones et les bisphosphonates.\n\nUn espacement des prises peut être nécessaire selon le médicament concerné.\n\nQuels aliments contiennent du magnésium ?\n\nAmandes et noix ; Légumineuses ; Céréales complètes ; Légumes verts ; Chocolat noir ; Certaines eaux minérales.\n\nUne alimentation diversifiée constitue la première source de magnésium.",
+          "usefulInfo": "Le magnésium est indispensable, mais une supplémentation n'est pas systématiquement nécessaire. Aucune forme commerciale n'a démontré une supériorité universelle pour traiter la fatigue, le stress ou les troubles du sommeil.",
+          "watch": "Une fatigue persistante, des crampes fréquentes, des palpitations ou une faiblesse musculaire inhabituelle nécessitent un avis médical.\n\nEn cas de malaise sévère, de perte de connaissance ou de palpitations accompagnées d'une douleur thoracique ou d'un essoufflement important, appelez le 15 ou le 112.",
+          "sources": [
+            {
+              "label": "NIH — Magnesium: Health Professional Fact Sheet",
+              "url": "https://ods.od.nih.gov/factsheets/magnesium-HealthProfessional/"
+            },
+            {
+              "label": "Garrison SR et coll. Magnesium for skeletal muscle cramps. Cochrane Database of Systematic Reviews, 2020",
+              "url": "https://doi.org/10.1002/14651858.CD009402.pub3"
+            },
+            {
+              "label": "EFSA — Dietary Reference Values for magnesium, 2015",
+              "url": "https://www.efsa.europa.eu/en/efsajournal/pub/4186"
+            }
+          ],
+          "readingTime": "5 min"
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "creatine-apres-50-ans-muscles",
+          "category": "Seniors",
+          "title": "Créatine après 50 ans : peut-elle aider à préserver ses muscles ?",
+          "keywords": "créatine après 50 ans muscles sarcopénie force monohydrate reins créatininémie entraînement renforcement",
+          "answer": "Associée à un entraînement musculaire régulier, la créatine peut améliorer modestement la force musculaire chez certains adultes vieillissants. Ses bénéfices supplémentaires sur la masse musculaire, l'autonomie et les capacités fonctionnelles restent incertains. Elle ne remplace ni l'activité physique, ni une alimentation adaptée, ni la prise en charge médicale d'une sarcopénie.",
+          "detail": "Qu'est-ce que la créatine ?\n\nLa créatine est une substance naturellement produite par l'organisme et également présente dans certains aliments, notamment la viande et le poisson.\n\nElle est principalement stockée dans les muscles, où elle participe à la production rapide d'énergie lors des efforts musculaires.\n\nLongtemps utilisée dans le domaine sportif, elle fait désormais l'objet de recherches sur le vieillissement musculaire.\n\nPourquoi perd-on du muscle en vieillissant ?\n\nAvec l'âge, plusieurs facteurs peuvent contribuer à une diminution de la masse et de la force musculaires :\n\n- Réduction de l'activité physique.\n- Apports protéiques insuffisants.\n- Modifications hormonales et métaboliques.\n- Maladies chroniques.\n- Périodes d'immobilisation.\n\nLorsque la diminution de la force musculaire s'accompagne d'une réduction de la quantité ou de la qualité musculaire, on peut parler de sarcopénie.\n\nCette situation peut favoriser les difficultés de déplacement, les chutes et la perte d'autonomie.\n\nQuels sont les bénéfices démontrés de la créatine ?\n\nLes essais cliniques évaluent principalement la créatine en association avec des exercices de renforcement musculaire.\n\n| Bénéfice recherché | État des connaissances |\n| --- | --- |\n| Force musculaire | Bénéfice modeste possible |\n| Masse musculaire | Résultats variables |\n| Capacités fonctionnelles | Bénéfice incertain |\n| Prévention des chutes | Non démontrée |\n| Prévention de la dépendance | Non démontrée |\n| Prévention de la démence | Non démontrée |\n| Allongement de l'espérance de vie | Non démontré |\n\nLes résultats obtenus chez des adultes relativement autonomes ne peuvent pas être directement extrapolés aux personnes âgées fragiles ou dépendantes.\n\nQuelle créatine est la mieux étudiée ?\n\nLa créatine monohydrate est la forme disposant du plus grand recul scientifique.\n\nLes études utilisent fréquemment des doses de 3 à 5 grammes par jour.\n\nCes doses correspondent à des protocoles étudiés et ne constituent pas une prescription adaptée à chaque personne.\n\nLes autres formes commercialisées n'ont pas démontré de supériorité clinique convaincante.\n\nLa créatine fait-elle grossir ?\n\nUne augmentation du poids peut survenir, notamment en raison d'une augmentation de la quantité d'eau contenue dans les muscles.\n\nCette augmentation ne correspond pas nécessairement à une prise de graisse.\n\nElle ne doit pas non plus être confondue avec des œdèmes des jambes ou une rétention d'eau pathologique.\n\nL'apparition d'œdèmes, d'un essoufflement ou d'une prise de poids rapide inexpliquée nécessite une évaluation médicale.\n\nLa créatine est-elle dangereuse pour les reins ?\n\nChez les adultes sans maladie rénale connue, les données disponibles sont globalement rassurantes aux doses habituellement étudiées.\n\nToutefois, la supplémentation peut augmenter la créatininémie sans traduire nécessairement une diminution réelle de la filtration rénale.\n\nIl est important de signaler sa consommation de créatine lors d'un bilan biologique.\n\nEn présence d'une insuffisance rénale, d'une maladie rénale connue ou de traitements susceptibles d'affecter la fonction rénale, un avis médical préalable est nécessaire.\n\nQuels sont les effets indésirables possibles ?\n\nLes principaux effets rapportés sont :\n\n- Troubles digestifs.\n- Nausées ou diarrhées.\n- Augmentation du poids liée notamment à l'eau intramusculaire.\n\nLes données à long terme restent plus limitées chez les personnes âgées fragiles et celles présentant plusieurs maladies chroniques.\n\nComment préserver réellement ses muscles après 50 ans ?\n\nLes mesures prioritaires restent le renforcement musculaire régulier, une activité physique adaptée, des apports énergétiques et protéiques suffisants et la prise en charge des maladies pouvant favoriser la perte musculaire.\n\nUne supplémentation en créatine peut éventuellement être discutée en complément de ces mesures.",
+          "usefulInfo": "La créatine n'est pas un produit anti-âge miracle. Elle peut constituer un complément au renforcement musculaire chez certains adultes vieillissants, mais l'exercice et la nutrition restent les interventions prioritaires.",
+          "watch": "Une perte de force progressive, des difficultés à se relever d'une chaise, des chutes répétées, une perte de poids involontaire ou une diminution de l'autonomie justifient une consultation médicale.",
+          "sources": [
+            {
+              "label": "Chilibeck PD et coll. Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis, 2017",
+              "url": "https://doi.org/10.2147/OAJSM.S123529"
+            },
+            {
+              "label": "Liu et coll., 2025 — PMID 41388441",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41388441/"
+            },
+            {
+              "label": "Yao et coll., 2026 — PMID 42712402",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42712402/"
+            },
+            {
+              "label": "Cruz-Jentoft AJ et coll. Sarcopenia: revised European consensus on definition and diagnosis (EWGSOP2), 2019",
+              "url": "https://doi.org/10.1093/ageing/afy169"
+            }
+          ],
+          "readingTime": "5 min"
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "14043f44aa2f978c2a9723124a079964eeacba1879ce5872abc2f7075f312086",
+  "approval": {
+    "action": "je valide",
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-03T14:51:00+01:00",
+    "evidence": "Décisions médicales définitives MACA-SCI-0312 V2 du 03/12/2026 : Fiche 1 : validée; Fiche 2 : validée; Fiche 3 : validée. Observations : aucune. Intégrer immédiatement les textes validés dans le corpus canonique GitHub, conserver l'identifiant magnesium-sante, créer les deux autres fiches si validées, effectuer le commit et vérifier son SHA. Synchroniser ensuite le corpus et l'assistant.",
+    "snapshotHash": "14043f44aa2f978c2a9723124a079964eeacba1879ce5872abc2f7075f312086"
+  },
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-03T14:51:00+01:00"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-03T14:51:00+01:00"
+    }
+  ],
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "complements-alimentaires-besoin",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "fb28dfd2058f52a7b86f52a059f22da52c5a280d62c98bbf13ef4299d9110dce",
+      "url": "fiches-seo/complements-alimentaires-besoin.html",
+      "version": "d993d65580f34da27967234a9d4a1ef9f03e0107635d1152fbc53763ddceaef2"
+    },
+    {
+      "kind": "fiche",
+      "id": "magnesium-sante",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "04383dedb3ea86c5a6014f8f85bc38463f818a5932d016fc0418def8d57716a4",
+      "url": "fiches-seo/magnesium-sante.html",
+      "version": "023d51d6bd72dc7bfa4f9fc1a5123966cfeb31094a9034a6ad5b8793512f1e3e"
+    },
+    {
+      "kind": "fiche",
+      "id": "creatine-apres-50-ans-muscles",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "bba108e929a95b0632336ccbfc32c54e40718154e4a9480e02ab7e5cb0caa555",
+      "url": "fiches-seo/creatine-apres-50-ans-muscles.html",
+      "version": "e07b0a946db4f583b9ef5d7316d78ce5cb22bf461dd4d0b08e249cde2b826daf"
+    }
+  ]
+}
