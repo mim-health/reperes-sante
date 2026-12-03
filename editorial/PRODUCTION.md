@@ -8,9 +8,14 @@ Construire un média santé identifiable : publier régulièrement des contenus 
 1. Sélectionner les sujets selon leur utilité pour le public, leur actualité et leur complémentarité avec le corpus existant.
 2. Présenter un éditorial déjà finalisé, bien construit et prêt à publier, avec source visible et lien. Aucun minimum ni maximum de mots ; aucune version longue ou dite intégrale à réclamer en supplément. Les images sont facultatives.
 3. « Je valide », « on valide » ou la validation de l’éditorial valide la version telle que présentée. Poursuivre la publication sans nouvelle finalisation ni demande de validation, sauf réserve explicite du médecin. Conserver la version effectivement approuvée.
-4. Intégrer dans la source de production, exécuter les contrôles, déployer et vérifier les pages publiques, archives et sitemap. Confirmer séparément la synchronisation de l’Assistant.
+4. Dès la validation, intégrer la version approuvée par commit direct sur `feat/v0-magazine` dans `mim-health/reperes-sante`, après les contrôles de références, d’empreinte et de doublons. Utiliser `editorial/content.json` pour le Mag, `editorial/fiches.json` pour les fiches et le mécanisme de demandes de publication existant. Relever le SHA public, puis vérifier le workflow `Mag validated editorial publication`, les pages publiques, les archives, le sitemap et la synchronisation de l’Assistant.
 5. Pour chaque édition, sélectionner un sujet à diffuser et préparer un relais social prêt à l’emploi : accroche, réponse utile, limite essentielle si nécessaire, signature MACASANTÉ et chemin vers l’article.
 6. Diffuser sur les comptes autorisés et conserver les liens des publications réellement effectuées. Distinguer clairement « préparé », « publié sur le site » et « diffusé sur les réseaux ». Un contenu en attente de diffusion sociale ne bloque pas le site.
+
+## Reprendre les publications en attente
+- Comparer chaque décision médicale avec le registre, les archives publiques et le dernier workflow. Reprendre uniquement les contenus ou versions approuvés qui restent à livrer.
+- Si le commit existe déjà, reprendre le workflow public à l’étape en échec et vérifier le déploiement et l’Assistant. Si la source approuvée est absente, retrouver la version exacte, ses sources et la décision avant de commiter. Signaler précisément les éléments manquants si la recherche échoue.
+- Traiter les lots indépendamment. Conserver pour chaque lot le SHA, les URL vérifiées et le statut de synchronisation, ou l’étape qui bloque encore.
 
 ## Présence éditoriale et sociale
 - Appuyer la présence sur les comptes existants : Instagram, TikTok, YouTube et Facebook selon les accès et les formats disponibles.
