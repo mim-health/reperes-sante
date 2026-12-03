@@ -12626,6 +12626,42 @@
       "keywords": [
         "vitamine-d-hiver"
       ]
+    },
+    {
+      "id": "drainage-lymphatique-maigrir-20261203",
+      "title": "Le drainage lymphatique fait-il maigrir ?",
+      "answer": "Non, son effet amincissant n'est pas démontré. Le drainage lymphatique peut contribuer à réduire certains gonflements en favorisant la circulation de la lymphe. Une silhouette moins gonflée ne signifie pas nécessairement une diminution de la masse graisseuse.",
+      "html": "<article><h1>Le drainage lymphatique fait-il maigrir ?</h1><p>Non, son effet amincissant n'est pas démontré. Le drainage lymphatique peut contribuer à réduire certains gonflements en favorisant la circulation de la lymphe. Une silhouette moins gonflée ne signifie pas nécessairement une diminution de la masse graisseuse.</p><h2>Ce que dit la science</h2><ul><li>Un intérêt médical dans certains lymphœdèmes.</li><li>Des effets esthétiques possibles, mais insuffisamment démontrés.</li><li>Aucune preuve solide d'une perte de graisse ou d'un amaigrissement durable.</li></ul><p><strong>Dégonfler n'est pas maigrir !</strong></p><p>Sources : <a href=\"https://pubmed.ncbi.nlm.nih.gov/19627407/\">Bayrakci Tunay et al., 2010</a> ; <a href=\"https://pubmed.ncbi.nlm.nih.gov/25184909/\">Schönvvetter et al., 2014</a> ; <a href=\"https://pubmed.ncbi.nlm.nih.gov/39207406/\">ISL, consensus 2023</a>.</p><p>MACASANTÉ — Comprendre pour mieux agir.</p></article>",
+      "date": "2026-12-03",
+      "url": "article-drainage-lymphatique-maigrir-20261203.html",
+      "format": "article",
+      "theme": "Vrai/Faux",
+      "sources": [
+        {
+          "label": "Bayrakci Tunay et al., 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19627407/"
+        },
+        {
+          "label": "Schönvvetter et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25184909/"
+        },
+        {
+          "label": "ISL, consensus 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39207406/"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-03",
+        "evidence": "Validation explicite : ok publication sur site et faire fiche reseau"
+      },
+      "keywords": [
+        "drainage-lymphatique",
+        "retention-eau",
+        "amaigrissement"
+      ]
     }
   ],
   "editions": [
