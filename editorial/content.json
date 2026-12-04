@@ -12897,6 +12897,43 @@
         "validatedAt": "2026-12-04",
         "evidence": "Décisions médicales MAG-0412 : 11 — Validé"
       }
+    },
+    {
+      "id": "daily-hypertension-arret-traitement-20261204",
+      "title": "Ma tension est normale : puis-je arrêter mon traitement ?",
+      "answer": "Une hypertension contrôlée n'est pas nécessairement une hypertension guérie. La diminution ou l'arrêt du traitement doit être décidé avec votre médecin.",
+      "html": "<article><h1>Ma tension est normale : puis-je arrêter mon traitement ?</h1><p><strong>Vous prenez un traitement contre l'hypertension depuis plusieurs mois ou plusieurs années. Votre tension est désormais normale et vous vous sentez bien. Avez-vous encore besoin de vos médicaments ?</strong></p><p>C'est une question parfaitement légitime, que de nombreux patients se posent.</p><h2>Pourquoi ma tension est-elle redevenue normale ?</h2><p>Les médicaments antihypertenseurs agissent notamment sur les vaisseaux sanguins, le fonctionnement du cœur ou l'élimination du sodium et de l'eau par les reins.</p><p>Si votre tension est bien contrôlée, cela peut tout simplement signifier que votre traitement est efficace.</p><p><strong>Une hypertension contrôlée n'est pas nécessairement une hypertension guérie.</strong></p><h2>Que se passe-t-il si j'arrête mes médicaments ?</h2><p>La pression artérielle peut remonter progressivement, parfois sans que vous ressentiez le moindre symptôme.</p><p>Certains médicaments, notamment les bêtabloquants ou la clonidine, peuvent également entraîner des effets indésirables en cas d'arrêt brutal.</p><p>L'objectif du traitement n'est pas uniquement de faire baisser les chiffres de tension, mais aussi de réduire le risque de complications cardiovasculaires et rénales.</p><h2>Peut-on malgré tout diminuer ou arrêter son traitement ?</h2><p>Oui, dans certaines situations. Un traitement antihypertenseur n'est pas nécessairement prescrit à vie à la même dose.</p><p>Plusieurs changements peuvent permettre de réévaluer les besoins :</p><ul><li>Une perte de poids durable.</li><li>Une diminution de la consommation de sel.</li><li>Une activité physique régulière.</li><li>Une réduction de la consommation d'alcool.</li><li>Le traitement d'une cause secondaire d'hypertension.</li><li>Une tension devenue trop basse sous traitement.</li></ul><p>La décision dépend également de votre âge, de vos antécédents et de votre risque cardiovasculaire.</p><h2>Que nous dit la recherche scientifique ?</h2><p>Une revue systématique publiée en 2017 a étudié les conséquences de l'arrêt des traitements antihypertenseurs.</p><table><caption>Patients restant sous le seuil tensionnel retenu par les études après l'arrêt</caption><tbody><tr><th>Après 6 mois</th><td>38 %</td></tr><tr><th>Après 1 an</th><td>40 %</td></tr><tr><th>Après 2 ans ou davantage</th><td>26 %</td></tr></tbody></table><p>Source : van der Wardt et al., Journal of Hypertension, 2017. Populations sélectionnées et études hétérogènes ; les résultats aux différentes échéances ne concernent pas nécessairement les mêmes patients.</p><p>Ces résultats montrent qu'un arrêt est parfois possible chez certains patients sélectionnés, mais qu'une surveillance régulière reste indispensable.</p><h2>Et si mon traitement fait trop baisser ma tension ?</h2><p>Des vertiges au lever, une fatigue inhabituelle, des malaises ou des chutes peuvent parfois être liés à une pression artérielle trop basse.</p><p>Ces symptômes doivent conduire à une réévaluation médicale du traitement, particulièrement chez les personnes âgées.</p><h2>Comment savoir si je peux diminuer mon traitement ?</h2><p>Votre médecin pourra s'appuyer sur vos mesures tensionnelles à domicile, vos antécédents, vos autres traitements et votre état de santé général.</p><p>Si une réduction est envisageable, elle pourra être réalisée progressivement, avec une surveillance adaptée.</p><h2>Ce qu'il faut retenir</h2><p>Une tension normale sous traitement est une bonne nouvelle.</p><p>Cela ne signifie pas automatiquement que vous devez prendre les mêmes médicaments toute votre vie, mais leur diminution ou leur arrêt doit être décidé avec votre médecin.</p><h2>Références scientifiques</h2><ul><li><a href=\"https://doi.org/10.1093/eurheartj/ehae178\">ESC — Recommandations sur l'hypertension artérielle, 2024</a></li><li><a href=\"https://doi.org/10.1097/HJH.0000000000001405\">Van der Wardt et al. — Withdrawal of antihypertensive medication: a systematic review, 2017</a></li><li><a href=\"https://doi.org/10.1001/jama.2020.4871\">Étude OPTIMISE — Réduction des traitements antihypertenseurs chez les patients de 80 ans et plus, JAMA, 2020</a></li></ul><p>MACASANTÉ.fr — Comprendre pour mieux agir</p></article>",
+      "date": "2026-12-04",
+      "url": "article-daily-hypertension-arret-traitement-20261204.html",
+      "format": "article",
+      "theme": "Médicaments",
+      "sources": [
+        {
+          "label": "ESC — Recommandations sur l'hypertension artérielle, 2024",
+          "url": "https://doi.org/10.1093/eurheartj/ehae178"
+        },
+        {
+          "label": "Van der Wardt et al. — Withdrawal of antihypertensive medication: a systematic review, 2017",
+          "url": "https://doi.org/10.1097/HJH.0000000000001405"
+        },
+        {
+          "label": "Étude OPTIMISE — Réduction des traitements antihypertenseurs chez les patients de 80 ans et plus, JAMA, 2020",
+          "url": "https://doi.org/10.1001/jama.2020.4871"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "article validé"
+      },
+      "keywords": [
+        "hypertension",
+        "antihypertenseurs",
+        "arrêt traitement",
+        "tension artérielle"
+      ]
     }
   ],
   "editions": [
