@@ -12957,6 +12957,60 @@
         "tension artérielle"
       ],
       "standalone": true
+    },
+    {
+      "id": "mag-0412-02-20261204",
+      "title": "Le jeûne de 72 heures est-il vraiment bénéfique ?",
+      "theme": "Nutrition",
+      "answer": "Détoxification, régénération cellulaire, perte de poids, amélioration des capacités cérébrales : les promesses du jeûne prolongé sont nombreuses. Mais toutes ne reposent pas sur des preuves cliniques solides.",
+      "html": "<article><h1>Le jeûne de 72 heures est-il vraiment bénéfique ?</h1><p>Détoxification, régénération cellulaire, perte de poids, amélioration des capacités cérébrales : les promesses du jeûne prolongé sont nombreuses. Mais toutes ne reposent pas sur des preuves cliniques solides.</p><h2>Que se passe-t-il dans l'organisme ?</h2><p>Lorsque les apports alimentaires cessent, l'organisme mobilise progressivement ses réserves énergétiques. La production de corps cétoniques augmente et plusieurs mécanismes d'adaptation métabolique se mettent en place.</p><p>L'autophagie, un processus naturel de recyclage de certains composants cellulaires, fait également l'objet de nombreuses recherches. Toutefois, il n'existe pas de durée universelle de jeûne permettant de garantir un bénéfice clinique chez l'être humain.</p><h2>Perd-on réellement de la graisse ?</h2><p>Une partie du poids perdu correspond à de l'eau et à la diminution des réserves de glycogène. Une perte de masse graisseuse peut également survenir, mais la baisse affichée sur la balance ne correspond pas exclusivement à celle-ci.</p><h2>Quels sont les risques ?</h2><p>Un jeûne prolongé peut provoquer des malaises, une hypotension, une déshydratation, des troubles métaboliques ou une hypoglycémie chez certaines personnes. Il est particulièrement déconseillé sans encadrement médical chez les personnes fragiles, les mineurs, les femmes enceintes et les personnes présentant un diabète ou des troubles alimentaires.</p><p><strong>À retenir :</strong> aucune preuve solide ne permet de recommander systématiquement un jeûne de 72 heures pour améliorer sa santé ou prolonger son espérance de vie.</p><h2>Sources</h2><ul><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/37377031/\">Ezpeleta et al., Nutrition Reviews, 2024 — revue narrative, jeûnes de 5 à 20 jours</a></li></ul></article>",
+      "sources": [
+        {
+          "label": "Ezpeleta et al., Nutrition Reviews, 2024 — revue narrative, jeûnes de 5 à 20 jours",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37377031/"
+        }
+      ],
+      "url": "article-mag-0412-02-20261204.html",
+      "date": "2026-12-04",
+      "format": "article",
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 2 — Validé",
+        "contentHash": "b84c79f65c72a2b0c540cb37ef3c3a4143d4d358437576c3c4276c8fc51bd8a0"
+      }
+    },
+    {
+      "id": "mag-0412-09-20261204",
+      "title": "Les assistants IA peuvent-ils aider à gérer l'anxiété ?",
+      "theme": "Santé mentale",
+      "answer": "Les assistants conversationnels sont désormais utilisés pour exprimer ses inquiétudes, mieux comprendre ses émotions ou rechercher des exercices de relaxation. Mais leur efficacité est-elle démontrée ?",
+      "html": "<article><h1>Les assistants IA peuvent-ils aider à gérer l'anxiété ?</h1><p>Les assistants conversationnels sont désormais utilisés pour exprimer ses inquiétudes, mieux comprendre ses émotions ou rechercher des exercices de relaxation. Mais leur efficacité est-elle démontrée ?</p><h2>Que montrent les études ?</h2><p>Une méta-analyse publiée en 2026, regroupant 48 essais randomisés et plus de 28 000 participants, retrouve un effet moyen modeste des agents conversationnels sur les symptômes anxieux. Cependant, ces travaux concernent des outils très différents, dont certains ont été spécifiquement conçus pour proposer des interventions psychologiques structurées.</p><p>Une autre méta-analyse, portant sur près de 2 000 jeunes de 12 à 25 ans, n'a pas retrouvé de bénéfice significatif sur les symptômes d'anxiété généralisée après correction du biais de publication.</p><h2>Dans quelles situations peuvent-ils être utiles ?</h2><p>Un assistant numérique peut notamment aider à organiser ses pensées, découvrir des exercices de relaxation, préparer une consultation ou mieux comprendre certains mécanismes de l'anxiété.</p><h2>Quelles sont leurs limites ?</h2><p>Un assistant IA peut produire des réponses erronées, mal interpréter une situation ou ne pas reconnaître une urgence psychiatrique. Il faut également rester vigilant concernant la confidentialité des informations personnelles communiquées.</p><h2>Peuvent-ils remplacer un psychologue ?</h2><p>Non. Les résultats obtenus avec des outils étudiés scientifiquement ne peuvent pas être généralisés à tous les assistants conversationnels. Une anxiété persistante, invalidante ou associée à des idées suicidaires nécessite une prise en charge humaine adaptée.</p><p><strong>À retenir :</strong> l'IA peut constituer un outil complémentaire, mais elle ne doit pas être présentée comme un substitut à une psychothérapie ou à un suivi médical.</p><h2>Sources</h2><ul><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/42209800/\">NPJ Digital Medicine, 2026, PMID 42209800</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/40367506/\">Feng et al., JMIR, 2025, PMID 40367506</a></li></ul></article>",
+      "sources": [
+        {
+          "label": "NPJ Digital Medicine, 2026, PMID 42209800",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42209800/"
+        },
+        {
+          "label": "Feng et al., JMIR, 2025, PMID 40367506",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40367506/"
+        }
+      ],
+      "url": "article-mag-0412-09-20261204.html",
+      "date": "2026-12-04",
+      "format": "article",
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 9 — Validé",
+        "contentHash": "b02dbe1adb9538a5020f7577e4aa38a69ba409c1d2220f7ebfe4bcdf90415d13"
+      }
     }
   ],
   "editions": [
@@ -14906,6 +14960,16 @@
         {
           "contentId": "daily-hypertension-arret-traitement-20261204",
           "slot": "À LA UNE",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-02-20261204",
+          "slot": "DONNÉES",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-09-20261204",
+          "slot": "DONNÉES",
           "icon": "•"
         }
       ]
