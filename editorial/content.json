@@ -12662,6 +12662,133 @@
         "retention-eau",
         "amaigrissement"
       ]
+    },
+    {
+      "id": "mag-0412-03-20261204",
+      "date": "2026-12-04",
+      "title": "Grippe, Covid ou rhume : comment les distinguer ?",
+      "theme": "Infectiologie",
+      "answer": "Nez bouché, toux, fièvre, fatigue : les infections respiratoires hivernales peuvent se ressembler. Certains symptômes permettent néanmoins d'orienter le diagnostic.",
+      "html": "<article><h1>Grippe, Covid ou rhume : comment les distinguer ?</h1><p>Nez bouché, toux, fièvre, fatigue : les infections respiratoires hivernales peuvent se ressembler. Certains symptômes permettent néanmoins d'orienter le diagnostic.</p><table><thead><tr><th>Symptômes</th><th>Rhume</th><th>Grippe</th><th>Covid-19</th></tr></thead><tbody><tr><td>Début</td><td>Souvent progressif</td><td>Souvent brutal</td><td>Variable</td></tr><tr><td>Fièvre</td><td>Absente ou modérée</td><td>Souvent élevée</td><td>Variable</td></tr><tr><td>Courbatures</td><td>Peu marquées</td><td>Fréquentes</td><td>Possibles</td></tr><tr><td>Fatigue</td><td>Généralement modérée</td><td>Souvent importante</td><td>Variable</td></tr><tr><td>Nez qui coule</td><td>Très fréquent</td><td>Possible</td><td>Fréquent</td></tr><tr><td>Perte de l'odorat</td><td>Possible si nez bouché</td><td>Moins évocatrice</td><td>Possible</td></tr></tbody></table><h2>Peut-on être certain du diagnostic ?</h2><p>Non. Les symptômes se chevauchent et un test peut être utile, notamment lorsqu'il existe un risque de complication ou qu'un traitement spécifique est envisagé.</p><h2>Quels sont les bons réflexes ?</h2><p>Se reposer, boire régulièrement, aérer son logement et limiter la transmission aux personnes vulnérables. Les antibiotiques ne traitent pas ces infections virales.</p><p>Les personnes fragiles doivent demander rapidement un avis médical. Une difficulté respiratoire importante, une douleur thoracique ou une confusion justifient un appel au 15 ou au 112.</p><p><strong>À retenir :</strong> l'intensité des symptômes et le terrain médical sont aussi importants que l'identification du virus.</p><h2>Sources</h2><ul><li><a href=\"https://www.ameli.fr/assure/sante/themes/grippe\">Assurance maladie, dossier grippe</a></li></ul></article>",
+      "url": "article-mag-0412-03-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "Assurance maladie, dossier grippe",
+          "url": "https://www.ameli.fr/assure/sante/themes/grippe"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 3 — Validé"
+      }
+    },
+    {
+      "id": "mag-0412-05-20261204",
+      "date": "2026-12-04",
+      "title": "Palpitations pendant la marche : faut-il s'inquiéter ?",
+      "theme": "Cardiologie",
+      "answer": "Il est normal que le cœur accélère lorsque l'on marche rapidement, que l'on monte une côte ou que l'on porte une charge. Mais certaines sensations de battements cardiaques inhabituels méritent une attention particulière.",
+      "html": "<article><h1>Palpitations pendant la marche : faut-il s'inquiéter ?</h1><p>Il est normal que le cœur accélère lorsque l'on marche rapidement, que l'on monte une côte ou que l'on porte une charge. Mais certaines sensations de battements cardiaques inhabituels méritent une attention particulière.</p><h2>Accélération normale ou trouble du rythme ?</h2><p>Une accélération physiologique est généralement progressive et proportionnelle à l'effort. Le rythme ralentit ensuite avec le repos.</p><p>Des palpitations qui apparaissent brutalement, semblent irrégulières ou surviennent pour un effort très modeste peuvent avoir une autre origine.</p><h2>Quelles sont les causes possibles ?</h2><p>Le manque d'entraînement, le stress, une anémie, une déshydratation, certains médicaments, une hyperthyroïdie ou un trouble du rythme cardiaque peuvent être en cause.</p><h2>Une montre connectée peut-elle aider ?</h2><p>Elle peut enregistrer certaines variations du rythme et fournir des informations utiles au médecin. Elle ne permet toutefois pas d'exclure une maladie cardiaque.</p><h2>Quand consulter ?</h2><p>Des palpitations nouvelles, répétées ou déclenchées par l'effort justifient un bilan médical, pouvant comprendre un ECG, un enregistrement prolongé ou une exploration à l'effort.</p><p>En cas de douleur thoracique, de malaise, de perte de connaissance ou d'essoufflement important, arrêtez l'effort et appelez le 15 ou le 112.</p><p><strong>À retenir :</strong> ce n'est pas uniquement la fréquence cardiaque qui compte, mais également les circonstances, la régularité du rythme et les symptômes associés.</p><h2>Sources</h2><ul><li><a href=\"https://www.ameli.fr/assure/sante/themes/palpitations\">Assurance maladie, Palpitations cardiaques</a></li></ul></article>",
+      "url": "article-mag-0412-05-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "Assurance maladie, Palpitations cardiaques",
+          "url": "https://www.ameli.fr/assure/sante/themes/palpitations"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 5 — Validé"
+      }
+    },
+    {
+      "id": "mag-0412-06-20261204",
+      "date": "2026-12-04",
+      "title": "Pourquoi faire baisser rapidement le cholestérol après un infarctus ?",
+      "theme": "Cardiologie",
+      "answer": "Après un infarctus du myocarde, les médecins prescrivent généralement un traitement destiné à réduire fortement le LDL-cholestérol, même lorsque celui-ci ne paraît pas particulièrement élevé.",
+      "html": "<article><h1>Pourquoi faire baisser rapidement le cholestérol après un infarctus ?</h1><p>Après un infarctus du myocarde, les médecins prescrivent généralement un traitement destiné à réduire fortement le LDL-cholestérol, même lorsque celui-ci ne paraît pas particulièrement élevé.</p><h2>Pourquoi cette stratégie ?</h2><p>Un infarctus révèle le plus souvent une maladie des artères coronaires. Le risque de nouvel événement cardiovasculaire reste important après l'hospitalisation.</p><p>La réduction du LDL-cholestérol contribue à diminuer ce risque.</p><p><strong>Objectif européen habituel après un infarctus : LDL inférieur à 0,55 g/L</strong>. Associé à une diminution d'au moins 50 % par rapport à la valeur initiale.</p><h2>Quels traitements sont utilisés ?</h2><p>Les statines constituent habituellement la première étape. L'ézétimibe ou les inhibiteurs de PCSK9 peuvent compléter le traitement lorsque la cible n'est pas atteinte.</p><p>Le traitement est commencé précocement et son efficacité est généralement réévaluée après quatre à six semaines.</p><h2>Peut-on arrêter lorsque le cholestérol est redevenu normal ?</h2><p>Non, pas de sa propre initiative. La diminution du cholestérol traduit généralement l'efficacité du traitement et ne signifie pas que la maladie coronarienne a disparu.</p><p><strong>À retenir :</strong> après un infarctus, le traitement du cholestérol est une stratégie de protection cardiovasculaire durable, et pas seulement la correction d'un résultat biologique.</p><h2>Sources</h2><ul><li><a href=\"https://doi.org/10.1093/eurheartj/ehad191\">ESC, syndromes coronariens aigus, 2023</a></li></ul></article>",
+      "url": "article-mag-0412-06-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "ESC, syndromes coronariens aigus, 2023",
+          "url": "https://doi.org/10.1093/eurheartj/ehad191"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 6 — Validé"
+      }
+    },
+    {
+      "id": "mag-0412-12-20261204",
+      "date": "2026-12-04",
+      "title": "Peut-on encore se faire vacciner contre le HPV à l'âge adulte ?",
+      "theme": "Prévention",
+      "answer": "La vaccination contre les papillomavirus humains est généralement proposée à l'adolescence. Mais il est désormais possible de bénéficier d'un rattrapage vaccinal plus tardivement.",
+      "html": "<article><h1>Peut-on encore se faire vacciner contre le HPV à l'âge adulte ?</h1><p>La vaccination contre les papillomavirus humains est généralement proposée à l'adolescence. Mais il est désormais possible de bénéficier d'un rattrapage vaccinal plus tardivement.</p><h2>Quelles sont les recommandations françaises en 2026 ?</h2><p>11–14 ans : vaccination habituelle, 2 doses. 15–26 ans : rattrapage vaccinal, 3 doses (M0, M2, M6). Recommandations applicables aux deux sexes. Schéma standard pour une vaccination débutée à ces âges.</p><p>Le calendrier vaccinal français 2026 étend le rattrapage jusqu'à 26 ans révolus, pour les femmes comme pour les hommes non vaccinés.</p><h2>Est-il trop tard si l'on a déjà eu des rapports sexuels ?</h2><p>Non. Une personne peut avoir été exposée à certains papillomavirus sans avoir rencontré tous les types ciblés par le vaccin.</p><p>La vaccination peut donc conserver un intérêt après le début de la vie sexuelle.</p><h2>Le vaccin traite-t-il une infection déjà présente ?</h2><p>Non. Il prévient certaines infections futures, mais ne traite pas une infection existante ni les lésions déjà constituées.</p><h2>Et après 26 ans ?</h2><p>La vaccination ne relève plus du rattrapage systématiquement recommandé en France. Son intérêt éventuel doit être discuté individuellement avec un professionnel de santé.</p><p>Le dépistage du cancer du col de l'utérus reste nécessaire, même après vaccination.</p><p><strong>À retenir :</strong> ne pas avoir été vacciné à l'adolescence ne signifie pas qu'il est trop tard. Le calendrier français a élargi les possibilités de rattrapage.</p><h2>Sources</h2><ul><li><a href=\"https://www.assurance-maladie.ameli.fr/sites/default/files/Documents/calendrier_vaccinal-2026.pdf\">Calendrier vaccinal français 2026</a></li></ul></article>",
+      "url": "article-mag-0412-12-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "Calendrier vaccinal français 2026",
+          "url": "https://www.assurance-maladie.ameli.fr/sites/default/files/Documents/calendrier_vaccinal-2026.pdf"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 12 — Validé"
+      }
+    },
+    {
+      "id": "mag-0412-13-20261204",
+      "date": "2026-12-04",
+      "title": "Information médicale en ligne : comment reconnaître une source fiable ?",
+      "theme": "Éducation à la santé",
+      "answer": "Internet permet d'accéder rapidement à une quantité considérable d'informations médicales. Mais une vidéo très regardée, un témoignage convaincant ou un article bien présenté ne constituent pas nécessairement une preuve scientifique.",
+      "html": "<article><h1>Information médicale en ligne : comment reconnaître une source fiable ?</h1><p>Internet permet d'accéder rapidement à une quantité considérable d'informations médicales. Mais une vidéo très regardée, un témoignage convaincant ou un article bien présenté ne constituent pas nécessairement une preuve scientifique.</p><h2>Six questions à se poser avant de croire une information médicale</h2><h3>Qui est l'auteur ?</h3><p>Son identité, ses qualifications et ses compétences sont-elles clairement indiquées ?</p><h3>Quelles sont les sources ?</h3><p>Les affirmations sont-elles accompagnées de références scientifiques consultables ?</p><h3>De quand date l'information ?</h3><p>Les connaissances et les recommandations médicales peuvent évoluer.</p><h3>Existe-t-il un intérêt commercial ?</h3><p>L'auteur vend-il un produit, une formation ou un complément alimentaire lié à son discours ?</p><h3>Les limites sont-elles expliquées ?</h3><p>Une information rigoureuse distingue les bénéfices démontrés, les hypothèses et les incertitudes.</p><h3>Le discours est-il excessif ?</h3><p>Les promesses de guérison garantie, les solutions miracles et les affirmations absolues doivent inciter à la prudence.</p><h2>Toutes les études scientifiques se valent-elles ?</h2><p>Non. Une expérience réalisée sur des cellules, une étude observationnelle et un essai clinique randomisé ne permettent pas de tirer les mêmes conclusions.</p><p>Une étude isolée, même publiée dans une revue reconnue, ne suffit pas toujours à modifier les recommandations médicales.</p><h2>Et les réponses de l'intelligence artificielle ?</h2><p>Elles peuvent faciliter la compréhension, mais aussi contenir des erreurs ou des références inexactes. Il reste indispensable de vérifier les informations importantes.</p><h2>Quelles sources privilégier ?</h2><p>L'Assurance maladie, la Haute Autorité de santé, l'ANSM, Santé publique France, l'OMS et les sociétés savantes reconnues constituent de bons points de départ.</p><p><strong>À retenir :</strong> une information médicale fiable doit permettre de comprendre non seulement ce que l'on sait, mais aussi ce que l'on ne sait pas encore.</p><h2>Sources</h2><ul><li><a href=\"https://www.has-sante.fr\">HAS</a></li><li><a href=\"https://www.ameli.fr\">Assurance maladie</a></li><li><a href=\"https://ansm.sante.fr\">ANSM</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov\">PubMed</a></li></ul></article>",
+      "url": "article-mag-0412-13-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "HAS",
+          "url": "https://www.has-sante.fr"
+        },
+        {
+          "label": "Assurance maladie",
+          "url": "https://www.ameli.fr"
+        },
+        {
+          "label": "ANSM",
+          "url": "https://ansm.sante.fr"
+        },
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 13 — Validé"
+      }
     }
   ],
   "editions": [
