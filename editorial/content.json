@@ -12789,6 +12789,114 @@
         "validatedAt": "2026-12-04",
         "evidence": "Décisions médicales MAG-0412 : 13 — Validé"
       }
+    },
+    {
+      "id": "mag-0412-07-20261204",
+      "date": "2026-12-04",
+      "title": "Comment reconnaître une dépression chez un adolescent ?",
+      "theme": "Psychologie",
+      "answer": "La dépression adolescente ne se manifeste pas toujours par de la tristesse ou des pleurs. Elle peut prendre la forme d'une irritabilité inhabituelle, d'un isolement ou d'un désinvestissement progressif.",
+      "html": "<article><h1>Comment reconnaître une dépression chez un adolescent ?</h1><p>La dépression adolescente ne se manifeste pas toujours par de la tristesse ou des pleurs. Elle peut prendre la forme d'une irritabilité inhabituelle, d'un isolement ou d'un désinvestissement progressif.</p><h2>Quels changements doivent attirer l'attention ?</h2><ul><li>Une perte d'intérêt pour les activités auparavant appréciées.</li><li>Des modifications importantes du sommeil ou de l'appétit.</li><li>Une baisse inhabituelle des résultats scolaires.</li><li>Des douleurs physiques répétées.</li><li>Une dévalorisation personnelle ou un sentiment d'inutilité.</li><li>Un éloignement progressif des amis et de la famille.</li></ul><h2>Comment distinguer une dépression d'une crise d'adolescence ?</h2><p>La durée des symptômes, leur intensité et leurs conséquences sur la vie quotidienne sont des éléments essentiels. Des manifestations persistantes pendant au moins deux semaines doivent faire envisager une évaluation médicale.</p><p>Il ne faut cependant pas attendre deux semaines lorsque la souffrance est importante.</p><h2>Comment engager le dialogue ?</h2><p>Choisissez un moment calme, exprimez votre inquiétude sans jugement et proposez une consultation médicale.</p><p>Demander directement à un adolescent s'il a des idées suicidaires n'augmente pas le risque de passage à l'acte.</p><p>En France, le 3114 est accessible gratuitement, 24 heures sur 24. En cas de danger immédiat, appelez le 15 ou le 112 et ne laissez pas l'adolescent seul.</p><p><strong>À retenir :</strong> une dépression n'est ni un manque de volonté ni une simple crise d'adolescence. Une prise en charge adaptée peut permettre une amélioration.</p><h2>Sources</h2><ul><li><a href=\"https://www.has-sante.fr\">HAS, Dépression de l'adolescent</a></li><li><a href=\"https://3114.fr\">Prévention du suicide</a></li></ul></article>",
+      "url": "article-mag-0412-07-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "HAS, Dépression de l'adolescent",
+          "url": "https://www.has-sante.fr"
+        },
+        {
+          "label": "Prévention du suicide",
+          "url": "https://3114.fr"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 7 — Validé"
+      }
+    },
+    {
+      "id": "mag-0412-08-20261204",
+      "date": "2026-12-04",
+      "title": "Pourquoi certains adolescents ne demandent-ils pas d'aide ?",
+      "theme": "Psychologie",
+      "answer": "Un adolescent peut traverser une période de souffrance importante sans en parler à ses parents, à ses amis ou à son médecin. Ce silence ne signifie pas nécessairement qu'il refuse d'être aidé.",
+      "html": "<article><h1>Pourquoi certains adolescents ne demandent-ils pas d'aide ?</h1><p>Un adolescent peut traverser une période de souffrance importante sans en parler à ses parents, à ses amis ou à son médecin. Ce silence ne signifie pas nécessairement qu'il refuse d'être aidé.</p><h2>Qu'est-ce qui freine la demande d'aide ?</h2><p>Une revue systématique regroupant 53 études a identifié plusieurs obstacles : la peur du regard des autres, la difficulté à reconnaître ses propres symptômes, les inquiétudes concernant la confidentialité et les difficultés d'accès aux professionnels.</p><p>Certains adolescents souhaitent également résoudre seuls leurs problèmes, par besoin d'autonomie.</p><h2>Pourquoi est-il parfois plus facile de parler à un inconnu ?</h2><p>Un adolescent peut craindre de décevoir ses proches, de les inquiéter ou de modifier l'image qu'ils ont de lui. Un professionnel extérieur peut offrir un espace de parole différent.</p><h2>Comment faciliter le dialogue ?</h2><p>Évitez de minimiser ses difficultés ou de multiplier les interrogatoires. Proposez plusieurs possibilités : médecin généraliste, psychologue, infirmière scolaire ou Maison des adolescents.</p><p>Vous pouvez également lui proposer de rencontrer seul un professionnel de santé.</p><h2>Que peut-on lui dire ?</h2><p>« J'ai remarqué que tu semblais moins bien ces derniers temps. Tu n'es pas obligé de tout me raconter, mais je voudrais que tu puisses trouver quelqu'un avec qui en parler. »</p><p>En cas d'idées suicidaires, une évaluation rapide est nécessaire, indépendamment de sa volonté initiale de consulter.</p><p><strong>À retenir :</strong> aider un adolescent, c'est aussi lui permettre de choisir à qui il souhaite parler.</p><h2>Sources</h2><ul><li><a href=\"https://doi.org/10.1007/s00787-019-01469-4\">Radez et al., 2021</a></li><li><a href=\"https://doi.org/10.1186/1471-244X-10-113\">Gulliver et al., 2010</a></li></ul></article>",
+      "url": "article-mag-0412-08-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "Radez et al., 2021",
+          "url": "https://doi.org/10.1007/s00787-019-01469-4"
+        },
+        {
+          "label": "Gulliver et al., 2010",
+          "url": "https://doi.org/10.1186/1471-244X-10-113"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 8 — Validé"
+      }
+    },
+    {
+      "id": "mag-0412-10-20261204",
+      "date": "2026-12-04",
+      "title": "Comment améliorer son équilibre après 65 ans ?",
+      "theme": "Gériatrie",
+      "answer": "L'équilibre n'est pas une capacité définitivement acquise. Il peut être entretenu et amélioré, y compris à un âge avancé.",
+      "html": "<article><h1>Comment améliorer son équilibre après 65 ans ?</h1><p>L'équilibre n'est pas une capacité définitivement acquise. Il peut être entretenu et amélioré, y compris à un âge avancé.</p><h2>Les exercices sont-ils réellement efficaces ?</h2><p>Une revue Cochrane montre que les programmes d'activité physique réduisent d'environ 23 % le taux de chutes chez les personnes âgées vivant à domicile.</p><p>Les exercices travaillant l'équilibre et les mouvements fonctionnels sont particulièrement intéressants.</p><h2>Quatre exercices simples à découvrir</h2><h3>Se lever d'une chaise</h3><p>Utilisez une chaise stable. Levez-vous puis rasseyez-vous lentement, avec l'aide des accoudoirs si nécessaire.</p><h3>Monter sur la pointe des pieds</h3><p>En tenant un support fixe, soulevez doucement les talons puis reposez-les.</p><h3>Tenir sur une jambe</h3><p>Avec un appui solide à portée de main, soulevez légèrement un pied pendant quelques secondes. Alternez les côtés.</p><h3>Faire des pas latéraux</h3><p>Déplacez-vous lentement sur le côté, le long d'un plan de travail stable.</p><h2>À quelle fréquence ?</h2><p>L'idéal est de pratiquer régulièrement, notamment trois fois par semaine ou davantage, selon ses capacités et avec une progression adaptée.</p><p>En cas de chutes répétées, de vertiges ou de difficultés importantes à la marche, un bilan médical et un accompagnement par un kinésithérapeute sont préférables avant de commencer seul.</p><p><strong>À retenir :</strong> la marche est bénéfique pour la santé générale, mais des exercices spécifiques d'équilibre et de renforcement apportent un bénéfice supplémentaire.</p><h2>Sources</h2><ul><li><a href=\"https://doi.org/10.1002/14651858.CD012424.pub2\">Sherrington et al., Cochrane 2019</a></li><li><a href=\"https://doi.org/10.1093/ageing/afac205\">World Guidelines for Falls Prevention, 2022</a></li></ul></article>",
+      "url": "article-mag-0412-10-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "Sherrington et al., Cochrane 2019",
+          "url": "https://doi.org/10.1002/14651858.CD012424.pub2"
+        },
+        {
+          "label": "World Guidelines for Falls Prevention, 2022",
+          "url": "https://doi.org/10.1093/ageing/afac205"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 10 — Validé"
+      }
+    },
+    {
+      "id": "mag-0412-11-20261204",
+      "date": "2026-12-04",
+      "title": "Pourquoi les chutes deviennent-elles plus fréquentes avec l'âge ?",
+      "theme": "Gériatrie",
+      "answer": "Une chute n'est pas toujours un simple accident. Elle résulte souvent de plusieurs facteurs qui s'associent progressivement avec l'âge.",
+      "html": "<article><h1>Pourquoi les chutes deviennent-elles plus fréquentes avec l'âge ?</h1><p>Une chute n'est pas toujours un simple accident. Elle résulte souvent de plusieurs facteurs qui s'associent progressivement avec l'âge.</p><h2>Cinq mécanismes principaux</h2><h3>La diminution de la force musculaire</h3><p>Les muscles des jambes réagissent moins efficacement lorsqu'un déséquilibre survient.</p><h3>Les modifications sensorielles</h3><p>La vision, l'oreille interne et la perception de la position des pieds peuvent devenir moins performantes.</p><h3>Les variations de pression artérielle</h3><p>Une hypotension orthostatique peut provoquer un vertige ou un malaise lors du passage en position debout.</p><h3>Les médicaments</h3><p>Certains somnifères, psychotropes ou traitements cardiovasculaires peuvent contribuer au risque de chute.</p><h3>L'environnement</h3><p>Un éclairage insuffisant, des tapis instables ou des chaussures inadaptées peuvent accentuer les difficultés.</p><h2>Pourquoi une première chute peut-elle en entraîner d'autres ?</h2><p>La peur de tomber peut conduire à limiter ses déplacements. Cette réduction d'activité favorise ensuite le déconditionnement musculaire et la perte d'autonomie.</p><h2>Faut-il consulter après une chute ?</h2><p>Une chute inexpliquée ou répétée mérite une évaluation médicale, même en l'absence de blessure apparente.</p><p>Un choc à la tête sous anticoagulants nécessite une évaluation urgente. En cas de perte de connaissance, de symptômes neurologiques, de douleur intense ou d'impossibilité de se relever, appelez le 15 ou le 112.</p><p><strong>À retenir :</strong> les chutes ne sont pas une conséquence inévitable du vieillissement. De nombreux facteurs de risque peuvent être identifiés et corrigés.</p><h2>Sources</h2><ul><li><a href=\"https://doi.org/10.1093/ageing/afac205\">World Guidelines for Falls Prevention, 2022</a></li><li><a href=\"https://www.who.int/fr/news-room/fact-sheets/detail/falls\">OMS, Chutes</a></li></ul></article>",
+      "url": "article-mag-0412-11-20261204.html",
+      "format": "article",
+      "sources": [
+        {
+          "label": "World Guidelines for Falls Prevention, 2022",
+          "url": "https://doi.org/10.1093/ageing/afac205"
+        },
+        {
+          "label": "OMS, Chutes",
+          "url": "https://www.who.int/fr/news-room/fact-sheets/detail/falls"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04",
+        "evidence": "Décisions médicales MAG-0412 : 11 — Validé"
+      }
     }
   ],
   "editions": [
