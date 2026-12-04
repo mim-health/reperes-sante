@@ -13011,6 +13011,32 @@
         "evidence": "Décisions médicales MAG-0412 : 9 — Validé",
         "contentHash": "b02dbe1adb9538a5020f7577e4aa38a69ba409c1d2220f7ebfe4bcdf90415d13"
       }
+    },
+    {
+      "id": "mag-0412-04-20261204",
+      "title": "Bronchiolite : comment surveiller la respiration de bébé ?",
+      "answer": "Lorsqu'un nourrisson présente une bronchiolite, la surveillance à domicile repose principalement sur sa respiration, son alimentation et son comportement.",
+      "html": "<article><h1>Bronchiolite : comment surveiller la respiration de bébé ?</h1><p>Lorsqu'un nourrisson présente une bronchiolite, la surveillance à domicile repose principalement sur sa respiration, son alimentation et son comportement.</p><h2>Comment observer sa respiration ?</h2><p>Observez votre bébé lorsqu'il est calme. Regardez si sa poitrine se soulève normalement, si sa respiration semble plus rapide qu'habituellement ou s'il doit fournir un effort inhabituel pour respirer.</p><p>Certains signes nécessitent une réaction rapide :</p><ul><li>Creusement marqué sous les côtes ou à la base du cou.</li><li>Narines qui s'écartent à chaque inspiration.</li><li>Pauses respiratoires.</li><li>Coloration bleutée des lèvres.</li><li>Épuisement ou difficulté à rester éveillé.</li></ul><h2>Pourquoi surveiller les biberons ?</h2><p>Un bébé qui respire difficilement peut avoir du mal à boire. Des repas fractionnés et un lavage nasal avant les repas peuvent l'aider.</p><p>Une diminution importante des quantités bues, notamment moins de la moitié de ses apports habituels pendant trois repas successifs, doit conduire à appeler le 15.</p><h2>Quand consulter ?</h2><p>Tout nourrisson présentant des symptômes de bronchiolite doit bénéficier d'un examen médical, même s'il continue à s'alimenter et semble en bon état général.</p><p>En l'absence de signe de gravité ou de facteur de vulnérabilité, une consultation dans la journée est nécessaire.</p><h2>Quand appeler le 15 ou le 112 ?</h2><ul><li>Nourrisson âgé de moins de 2 mois.</li><li>Prématurité avant 36 semaines d'aménorrhée.</li><li>Maladie cardiaque, respiratoire ou déficit immunitaire.</li><li>Difficultés respiratoires importantes ou pauses respiratoires.</li><li>Coloration bleutée des lèvres.</li><li>Diminution importante de l'alimentation, impossibilité de téter ou vomissements systématiques.</li><li>Somnolence inhabituelle, manque de tonus ou comportement inquiétant.</li></ul><p>La surveillance doit être particulièrement attentive durant les deux à trois premiers jours.</p><p>Pour dormir, le nourrisson doit rester couché sur le dos, à plat, sans oreiller.</p><p><strong>À retenir :</strong> la surveillance de la respiration et de l'alimentation est plus utile que celle de la toux seule.</p><h2>Sources</h2><ul><li><a href=\"https://www.ameli.fr/assure/sante/themes/bronchiolite/bons-reflexes\">Assurance maladie — Bronchiolite : que faire ?, 2026</a></li></ul></article>",
+      "sources": [
+        {
+          "label": "Assurance maladie — Bronchiolite : que faire ?, 2026",
+          "url": "https://www.ameli.fr/assure/sante/themes/bronchiolite/bons-reflexes"
+        }
+      ],
+      "url": "article-mag-0412-04-20261204.html",
+      "date": "2026-12-04",
+      "format": "article",
+      "theme": "Pédiatrie",
+      "category": "Prévention",
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-04T15:09:00+01:00",
+        "evidence": "Je valide la correction médicale de l'article Bronchiolite MAG-0412. Effectue immédiatement son intégration et son commit avec empreinte de validation et rattachement à l'édition du 4 décembre.",
+        "contentHash": "b028eedb6e30c7ffda00bff88c57867602bbc0c2331cef6940c0a312aa09a8ac"
+      }
     }
   ],
   "editions": [
@@ -14969,6 +14995,11 @@
         },
         {
           "contentId": "mag-0412-09-20261204",
+          "slot": "DONNÉES",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-04-20261204",
           "slot": "DONNÉES",
           "icon": "•"
         }
