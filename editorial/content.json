@@ -12346,7 +12346,8 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-02",
-        "evidence": "MACA-VASC-01 : Grand dossier Rétention d'eau V2 validé le 02/12/2026 ; texte intégral transmis le 03/12/2026 et ordre explicite de mise à jour."
+        "evidence": "MACA-VASC-01 : Grand dossier Rétention d'eau V2 validé le 02/12/2026 ; texte intégral transmis le 03/12/2026 et ordre explicite de mise à jour.",
+        "contentHash": "ea2e5cf1f1eac3bb70f75c5ecfba4e673f5daa8214cea6646a3634d0cd6011ae"
       },
       "keywords": [
         "retention-eau"
@@ -12655,13 +12656,15 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-03",
-        "evidence": "Validation explicite : ok publication sur site et faire fiche reseau"
+        "evidence": "Validation explicite : ok publication sur site et faire fiche reseau",
+        "contentHash": "32c9bd81bb7f6db839d504b2d5dcd23b333cb628b0edd09293685e774a37bbc5"
       },
       "keywords": [
         "drainage-lymphatique",
         "retention-eau",
         "amaigrissement"
-      ]
+      ],
+      "standalone": true
     },
     {
       "id": "mag-0412-03-20261204",
@@ -12683,8 +12686,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 3 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 3 — Validé",
+        "contentHash": "614cbdabea8e3cec389042b93f1786a7680abea24856c0de2321ca5ee6990a05"
+      },
+      "standalone": true
     },
     {
       "id": "mag-0412-05-20261204",
@@ -12706,8 +12711,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 5 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 5 — Validé",
+        "contentHash": "db7b23b0ed355840062a05512fc2c11c8bc830cfc7cc8fd674d6014c73c1f87a"
+      },
+      "standalone": true
     },
     {
       "id": "mag-0412-06-20261204",
@@ -12729,8 +12736,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 6 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 6 — Validé",
+        "contentHash": "12923ff877becf2e66576e8166299883af29901c6aa365f48a8390f4d26ad8f5"
+      },
+      "standalone": true
     },
     {
       "id": "mag-0412-12-20261204",
@@ -12752,8 +12761,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 12 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 12 — Validé",
+        "contentHash": "613156dd8bd792af8b19b6666bb82d1e2adff63bdf6312743f0108e114f72f76"
+      },
+      "standalone": true
     },
     {
       "id": "mag-0412-13-20261204",
@@ -12787,8 +12798,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 13 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 13 — Validé",
+        "contentHash": "cfa98624e6d5820ce6b568b614820f3fe554d5fefa1352c2d190039e0b43f861"
+      },
+      "standalone": true
     },
     {
       "id": "mag-0412-07-20261204",
@@ -12814,8 +12827,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 7 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 7 — Validé",
+        "contentHash": "b0764b227c9423ef0aa6e36e06593224557710e01a8f0d06910bef751e2a7ad8"
+      },
+      "standalone": true
     },
     {
       "id": "mag-0412-08-20261204",
@@ -12841,8 +12856,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 8 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 8 — Validé",
+        "contentHash": "cf397493682b94c234eb02e1c58abce972da0be8ef6125bf2b4da0c222ad1950"
+      },
+      "standalone": true
     },
     {
       "id": "mag-0412-10-20261204",
@@ -12868,8 +12885,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 10 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 10 — Validé",
+        "contentHash": "f7f2a9419650ef75a2cb851ba10949c7b22250bd5d7ba364026e5c16b0d5c578"
+      },
+      "standalone": true
     },
     {
       "id": "mag-0412-11-20261204",
@@ -12895,8 +12914,10 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "Décisions médicales MAG-0412 : 11 — Validé"
-      }
+        "evidence": "Décisions médicales MAG-0412 : 11 — Validé",
+        "contentHash": "60cf1b381889c6c026418ad36a39ed9c2c0e5087d80d95ab68fd6b8a9b6216bb"
+      },
+      "standalone": true
     },
     {
       "id": "daily-hypertension-arret-traitement-20261204",
@@ -12926,14 +12947,16 @@
       "validation": {
         "validator": "Dr Romain BEDDOK",
         "validatedAt": "2026-12-04",
-        "evidence": "article validé"
+        "evidence": "article validé",
+        "contentHash": "ce7a1073cfc57a780850ddbf4e3d4b1d3aae41133ecacf608f31b87973c6a478"
       },
       "keywords": [
         "hypertension",
         "antihypertenseurs",
         "arrêt traitement",
         "tension artérielle"
-      ]
+      ],
+      "standalone": true
     }
   ],
   "editions": [
@@ -14825,6 +14848,64 @@
         {
           "contentId": "daily-vitamine-d-hiver-20261201",
           "slot": "À LIRE EN 3 MIN",
+          "icon": "•"
+        }
+      ]
+    },
+    {
+      "id": "edition-2026-12-04",
+      "date": "2026-12-04",
+      "publishAt": "2026-12-04T13:00:00+01:00",
+      "complete": true,
+      "items": [
+        {
+          "contentId": "mag-0412-03-20261204",
+          "slot": "À LIRE EN 3 MIN",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-05-20261204",
+          "slot": "À LIRE EN 3 MIN",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-06-20261204",
+          "slot": "À LIRE EN 3 MIN",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-12-20261204",
+          "slot": "DONNÉES",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-13-20261204",
+          "slot": "DONNÉES",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-07-20261204",
+          "slot": "DONNÉES",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-08-20261204",
+          "slot": "DONNÉES",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-10-20261204",
+          "slot": "DONNÉES",
+          "icon": "•"
+        },
+        {
+          "contentId": "mag-0412-11-20261204",
+          "slot": "DONNÉES",
+          "icon": "•"
+        },
+        {
+          "contentId": "daily-hypertension-arret-traitement-20261204",
+          "slot": "À LA UNE",
           "icon": "•"
         }
       ]
