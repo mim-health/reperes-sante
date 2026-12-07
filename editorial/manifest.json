@@ -1,15 +1,99 @@
 {
   "schemaVersion": 1,
-  "editionId": "edition-2026-12-01",
-  "editionDate": "2026-12-01",
-  "sourceFingerprint": "b83083a105fc0817561e52ad28650ea62548fe418bb8b9c89c0f944788fcaeb3",
+  "editionId": "edition-2026-12-04",
+  "editionDate": "2026-12-04",
+  "sourceFingerprint": "8996432404183560e1989df04cc1fac85fa40e33952b774dd5b98651114503bd",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
     {
+      "id": "mag-mag-0412-03-20261204",
+      "version": "614cbdabea8e3cec389042b93f1786a7680abea24856c0de2321ca5ee6990a05",
+      "url": "article-mag-0412-03-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-05-20261204",
+      "version": "db7b23b0ed355840062a05512fc2c11c8bc830cfc7cc8fd674d6014c73c1f87a",
+      "url": "article-mag-0412-05-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-06-20261204",
+      "version": "12923ff877becf2e66576e8166299883af29901c6aa365f48a8390f4d26ad8f5",
+      "url": "article-mag-0412-06-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-12-20261204",
+      "version": "613156dd8bd792af8b19b6666bb82d1e2adff63bdf6312743f0108e114f72f76",
+      "url": "article-mag-0412-12-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-13-20261204",
+      "version": "cfa98624e6d5820ce6b568b614820f3fe554d5fefa1352c2d190039e0b43f861",
+      "url": "article-mag-0412-13-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-07-20261204",
+      "version": "b0764b227c9423ef0aa6e36e06593224557710e01a8f0d06910bef751e2a7ad8",
+      "url": "article-mag-0412-07-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-08-20261204",
+      "version": "cf397493682b94c234eb02e1c58abce972da0be8ef6125bf2b4da0c222ad1950",
+      "url": "article-mag-0412-08-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-10-20261204",
+      "version": "f7f2a9419650ef75a2cb851ba10949c7b22250bd5d7ba364026e5c16b0d5c578",
+      "url": "article-mag-0412-10-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-11-20261204",
+      "version": "60cf1b381889c6c026418ad36a39ed9c2c0e5087d80d95ab68fd6b8a9b6216bb",
+      "url": "article-mag-0412-11-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-daily-hypertension-arret-traitement-20261204",
+      "version": "ce7a1073cfc57a780850ddbf4e3d4b1d3aae41133ecacf608f31b87973c6a478",
+      "url": "article-daily-hypertension-arret-traitement-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-02-20261204",
+      "version": "b84c79f65c72a2b0c540cb37ef3c3a4143d4d358437576c3c4276c8fc51bd8a0",
+      "url": "article-mag-0412-02-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-09-20261204",
+      "version": "b02dbe1adb9538a5020f7577e4aa38a69ba409c1d2220f7ebfe4bcdf90415d13",
+      "url": "article-mag-0412-09-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-mag-0412-04-20261204",
+      "version": "b028eedb6e30c7ffda00bff88c57867602bbc0c2331cef6940c0a312aa09a8ac",
+      "url": "article-mag-0412-04-20261204.html",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "mag-drainage-lymphatique-maigrir-20261203",
+      "version": "32c9bd81bb7f6db839d504b2d5dcd23b333cb628b0edd09293685e774a37bbc5",
+      "url": "article-drainage-lymphatique-maigrir-20261203.html",
+      "date": "2026-12-03"
+    },
+    {
       "id": "mag-daily-retention-eau-20261201",
-      "version": "0e8a815576602115dfb89cb3dfe0c57bb4a6bb7d1fc070c827108d7d94ab0351",
+      "version": "ea2e5cf1f1eac3bb70f75c5ecfba4e673f5daa8214cea6646a3634d0cd6011ae",
       "url": "article-daily-retention-eau-20261201.html",
       "date": "2026-12-01"
     },

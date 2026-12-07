@@ -6648,7 +6648,7 @@ window.MACA_MAGAZINE_ARTICLES=[
   {
     "id": "daily-retention-eau-20261201",
     "url": "article-daily-retention-eau-20261201.html",
-    "title": "Rétention d'eau : pourquoi gonfle-t-on et comment agir efficacement ?",
+    "title": "Rétention d'eau et jambes gonflées : comprendre les causes, reconnaître les signes et choisir les bons traitements",
     "format": "article",
     "category": "Actualité santé",
     "theme": "Grand dossier",
@@ -6662,7 +6662,7 @@ window.MACA_MAGAZINE_ARTICLES=[
     ],
     "medicalStatus": "VALIDATED",
     "referenceFicheId": null,
-    "version": "0e8a815576602115dfb89cb3dfe0c57bb4a6bb7d1fc070c827108d7d94ab0351"
+    "version": "ea2e5cf1f1eac3bb70f75c5ecfba4e673f5daa8214cea6646a3634d0cd6011ae"
   },
   {
     "id": "daily-jambes-gonflees-20261201",
@@ -6834,5 +6834,302 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": null,
     "version": "8b57f713d39178026eda64f279f3e54675656c0862eae799645ab9eab0ce5dd9"
+  },
+  {
+    "id": "drainage-lymphatique-maigrir-20261203",
+    "url": "article-drainage-lymphatique-maigrir-20261203.html",
+    "title": "Le drainage lymphatique fait-il maigrir ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Vrai/Faux",
+    "date": "2026-12-03",
+    "status": "PUBLISHED",
+    "excerpt": "Non, son effet amincissant n'est pas démontré. Le drainage lymphatique peut contribuer à réduire certains gonflements en favorisant la circulation de la lymphe. Une silhouette moins gonflée ne signifie pas nécessairement une diminution de la masse graisseuse.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "drainage-lymphatique",
+      "retention-eau",
+      "amaigrissement"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "32c9bd81bb7f6db839d504b2d5dcd23b333cb628b0edd09293685e774a37bbc5"
+  },
+  {
+    "id": "mag-0412-03-20261204",
+    "url": "article-mag-0412-03-20261204.html",
+    "title": "Grippe, Covid ou rhume : comment les distinguer ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Infectiologie",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Nez bouché, toux, fièvre, fatigue : les infections respiratoires hivernales peuvent se ressembler. Certains symptômes permettent néanmoins d'orienter le diagnostic.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "grippe",
+      "covid",
+      "rhume",
+      "infection respiratoire"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "614cbdabea8e3cec389042b93f1786a7680abea24856c0de2321ca5ee6990a05"
+  },
+  {
+    "id": "mag-0412-05-20261204",
+    "url": "article-mag-0412-05-20261204.html",
+    "title": "Palpitations pendant la marche : faut-il s'inquiéter ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Cardiologie",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Il est normal que le cœur accélère lorsque l'on marche rapidement, que l'on monte une côte ou que l'on porte une charge. Mais certaines sensations de battements cardiaques inhabituels méritent une attention particulière.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "palpitations",
+      "marche",
+      "cœur"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "db7b23b0ed355840062a05512fc2c11c8bc830cfc7cc8fd674d6014c73c1f87a"
+  },
+  {
+    "id": "mag-0412-06-20261204",
+    "url": "article-mag-0412-06-20261204.html",
+    "title": "Pourquoi faire baisser rapidement le cholestérol après un infarctus ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Cardiologie",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Après un infarctus du myocarde, les médecins prescrivent généralement un traitement destiné à réduire fortement le LDL-cholestérol, même lorsque celui-ci ne paraît pas particulièrement élevé.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "cholestérol",
+      "infarctus",
+      "LDL",
+      "prévention secondaire"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "12923ff877becf2e66576e8166299883af29901c6aa365f48a8390f4d26ad8f5"
+  },
+  {
+    "id": "mag-0412-12-20261204",
+    "url": "article-mag-0412-12-20261204.html",
+    "title": "Peut-on encore se faire vacciner contre le HPV à l'âge adulte ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Prévention",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "La vaccination contre les papillomavirus humains est généralement proposée à l'adolescence. Mais il est désormais possible de bénéficier d'un rattrapage vaccinal plus tardivement.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "HPV",
+      "vaccination",
+      "adulte"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "613156dd8bd792af8b19b6666bb82d1e2adff63bdf6312743f0108e114f72f76"
+  },
+  {
+    "id": "mag-0412-13-20261204",
+    "url": "article-mag-0412-13-20261204.html",
+    "title": "Information médicale en ligne : comment reconnaître une source fiable ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Éducation à la santé",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Internet permet d'accéder rapidement à une quantité considérable d'informations médicales. Mais une vidéo très regardée, un témoignage convaincant ou un article bien présenté ne constituent pas nécessairement une preuve scientifique.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "information médicale",
+      "sources",
+      "fiabilité"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "cfa98624e6d5820ce6b568b614820f3fe554d5fefa1352c2d190039e0b43f861"
+  },
+  {
+    "id": "mag-0412-07-20261204",
+    "url": "article-mag-0412-07-20261204.html",
+    "title": "Comment reconnaître une dépression chez un adolescent ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Psychologie",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "La dépression adolescente ne se manifeste pas toujours par de la tristesse ou des pleurs. Elle peut prendre la forme d'une irritabilité inhabituelle, d'un isolement ou d'un désinvestissement progressif.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "dépression",
+      "adolescent",
+      "santé mentale"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "b0764b227c9423ef0aa6e36e06593224557710e01a8f0d06910bef751e2a7ad8"
+  },
+  {
+    "id": "mag-0412-08-20261204",
+    "url": "article-mag-0412-08-20261204.html",
+    "title": "Pourquoi certains adolescents ne demandent-ils pas d'aide ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Psychologie",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Un adolescent peut traverser une période de souffrance importante sans en parler à ses parents, à ses amis ou à son médecin. Ce silence ne signifie pas nécessairement qu'il refuse d'être aidé.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "adolescent",
+      "aide",
+      "santé mentale"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "cf397493682b94c234eb02e1c58abce972da0be8ef6125bf2b4da0c222ad1950"
+  },
+  {
+    "id": "mag-0412-10-20261204",
+    "url": "article-mag-0412-10-20261204.html",
+    "title": "Comment améliorer son équilibre après 65 ans ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Gériatrie",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "L'équilibre n'est pas une capacité définitivement acquise. Il peut être entretenu et amélioré, y compris à un âge avancé.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "équilibre",
+      "senior",
+      "prévention des chutes"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "f7f2a9419650ef75a2cb851ba10949c7b22250bd5d7ba364026e5c16b0d5c578"
+  },
+  {
+    "id": "mag-0412-11-20261204",
+    "url": "article-mag-0412-11-20261204.html",
+    "title": "Pourquoi les chutes deviennent-elles plus fréquentes avec l'âge ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Gériatrie",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Une chute n'est pas toujours un simple accident. Elle résulte souvent de plusieurs facteurs qui s'associent progressivement avec l'âge.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "chutes",
+      "vieillissement",
+      "fragilité"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "60cf1b381889c6c026418ad36a39ed9c2c0e5087d80d95ab68fd6b8a9b6216bb"
+  },
+  {
+    "id": "daily-hypertension-arret-traitement-20261204",
+    "url": "article-daily-hypertension-arret-traitement-20261204.html",
+    "title": "Ma tension est normale : puis-je arrêter mon traitement ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Médicaments",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Une hypertension contrôlée n'est pas nécessairement une hypertension guérie. La diminution ou l'arrêt du traitement doit être décidé avec votre médecin.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "hypertension",
+      "antihypertenseurs",
+      "arrêt traitement",
+      "tension artérielle"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "ce7a1073cfc57a780850ddbf4e3d4b1d3aae41133ecacf608f31b87973c6a478"
+  },
+  {
+    "id": "mag-0412-02-20261204",
+    "url": "article-mag-0412-02-20261204.html",
+    "title": "Le jeûne de 72 heures est-il vraiment bénéfique ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Nutrition",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Détoxification, régénération cellulaire, perte de poids, amélioration des capacités cérébrales : les promesses du jeûne prolongé sont nombreuses. Mais toutes ne reposent pas sur des preuves cliniques solides.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "jeûne",
+      "72 heures",
+      "nutrition"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "b84c79f65c72a2b0c540cb37ef3c3a4143d4d358437576c3c4276c8fc51bd8a0"
+  },
+  {
+    "id": "mag-0412-09-20261204",
+    "url": "article-mag-0412-09-20261204.html",
+    "title": "Les assistants IA peuvent-ils aider à gérer l'anxiété ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Santé mentale",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Les assistants conversationnels sont désormais utilisés pour exprimer ses inquiétudes, mieux comprendre ses émotions ou rechercher des exercices de relaxation. Mais leur efficacité est-elle démontrée ?",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "intelligence artificielle",
+      "anxiété",
+      "santé mentale"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "b02dbe1adb9538a5020f7577e4aa38a69ba409c1d2220f7ebfe4bcdf90415d13"
+  },
+  {
+    "id": "mag-0412-04-20261204",
+    "url": "article-mag-0412-04-20261204.html",
+    "title": "Bronchiolite : comment surveiller la respiration de bébé ?",
+    "format": "article",
+    "category": "Prévention",
+    "theme": "Pédiatrie",
+    "date": "2026-12-04",
+    "status": "PUBLISHED",
+    "excerpt": "Lorsqu'un nourrisson présente une bronchiolite, la surveillance à domicile repose principalement sur sa respiration, son alimentation et son comportement.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "bronchiolite",
+      "bébé",
+      "respiration"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "b028eedb6e30c7ffda00bff88c57867602bbc0c2331cef6940c0a312aa09a8ac"
   }
 ];
