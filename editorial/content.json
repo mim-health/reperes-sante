@@ -12689,7 +12689,13 @@
         "evidence": "Décisions médicales MAG-0412 : 3 — Validé",
         "contentHash": "614cbdabea8e3cec389042b93f1786a7680abea24856c0de2321ca5ee6990a05"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "grippe",
+        "covid",
+        "rhume",
+        "infection respiratoire"
+      ]
     },
     {
       "id": "mag-0412-05-20261204",
@@ -12714,7 +12720,12 @@
         "evidence": "Décisions médicales MAG-0412 : 5 — Validé",
         "contentHash": "db7b23b0ed355840062a05512fc2c11c8bc830cfc7cc8fd674d6014c73c1f87a"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "palpitations",
+        "marche",
+        "cœur"
+      ]
     },
     {
       "id": "mag-0412-06-20261204",
@@ -12739,7 +12750,13 @@
         "evidence": "Décisions médicales MAG-0412 : 6 — Validé",
         "contentHash": "12923ff877becf2e66576e8166299883af29901c6aa365f48a8390f4d26ad8f5"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "cholestérol",
+        "infarctus",
+        "LDL",
+        "prévention secondaire"
+      ]
     },
     {
       "id": "mag-0412-12-20261204",
@@ -12764,7 +12781,12 @@
         "evidence": "Décisions médicales MAG-0412 : 12 — Validé",
         "contentHash": "613156dd8bd792af8b19b6666bb82d1e2adff63bdf6312743f0108e114f72f76"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "HPV",
+        "vaccination",
+        "adulte"
+      ]
     },
     {
       "id": "mag-0412-13-20261204",
@@ -12801,7 +12823,12 @@
         "evidence": "Décisions médicales MAG-0412 : 13 — Validé",
         "contentHash": "cfa98624e6d5820ce6b568b614820f3fe554d5fefa1352c2d190039e0b43f861"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "information médicale",
+        "sources",
+        "fiabilité"
+      ]
     },
     {
       "id": "mag-0412-07-20261204",
@@ -12830,7 +12857,12 @@
         "evidence": "Décisions médicales MAG-0412 : 7 — Validé",
         "contentHash": "b0764b227c9423ef0aa6e36e06593224557710e01a8f0d06910bef751e2a7ad8"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "dépression",
+        "adolescent",
+        "santé mentale"
+      ]
     },
     {
       "id": "mag-0412-08-20261204",
@@ -12859,7 +12891,12 @@
         "evidence": "Décisions médicales MAG-0412 : 8 — Validé",
         "contentHash": "cf397493682b94c234eb02e1c58abce972da0be8ef6125bf2b4da0c222ad1950"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "adolescent",
+        "aide",
+        "santé mentale"
+      ]
     },
     {
       "id": "mag-0412-10-20261204",
@@ -12888,7 +12925,12 @@
         "evidence": "Décisions médicales MAG-0412 : 10 — Validé",
         "contentHash": "f7f2a9419650ef75a2cb851ba10949c7b22250bd5d7ba364026e5c16b0d5c578"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "équilibre",
+        "senior",
+        "prévention des chutes"
+      ]
     },
     {
       "id": "mag-0412-11-20261204",
@@ -12917,7 +12959,12 @@
         "evidence": "Décisions médicales MAG-0412 : 11 — Validé",
         "contentHash": "60cf1b381889c6c026418ad36a39ed9c2c0e5087d80d95ab68fd6b8a9b6216bb"
       },
-      "standalone": true
+      "standalone": true,
+      "keywords": [
+        "chutes",
+        "vieillissement",
+        "fragilité"
+      ]
     },
     {
       "id": "daily-hypertension-arret-traitement-20261204",
@@ -12981,7 +13028,12 @@
         "validatedAt": "2026-12-04",
         "evidence": "Décisions médicales MAG-0412 : 2 — Validé",
         "contentHash": "b84c79f65c72a2b0c540cb37ef3c3a4143d4d358437576c3c4276c8fc51bd8a0"
-      }
+      },
+      "keywords": [
+        "jeûne",
+        "72 heures",
+        "nutrition"
+      ]
     },
     {
       "id": "mag-0412-09-20261204",
@@ -13010,7 +13062,12 @@
         "validatedAt": "2026-12-04",
         "evidence": "Décisions médicales MAG-0412 : 9 — Validé",
         "contentHash": "b02dbe1adb9538a5020f7577e4aa38a69ba409c1d2220f7ebfe4bcdf90415d13"
-      }
+      },
+      "keywords": [
+        "intelligence artificielle",
+        "anxiété",
+        "santé mentale"
+      ]
     },
     {
       "id": "mag-0412-04-20261204",
@@ -13036,7 +13093,12 @@
         "validatedAt": "2026-12-04T15:09:00+01:00",
         "evidence": "Je valide la correction médicale de l'article Bronchiolite MAG-0412. Effectue immédiatement son intégration et son commit avec empreinte de validation et rattachement à l'édition du 4 décembre.",
         "contentHash": "b028eedb6e30c7ffda00bff88c57867602bbc0c2331cef6940c0a312aa09a8ac"
-      }
+      },
+      "keywords": [
+        "bronchiolite",
+        "bébé",
+        "respiration"
+      ]
     }
   ],
   "editions": [
