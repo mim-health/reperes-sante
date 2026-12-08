@@ -7,7 +7,7 @@ Date : 2026-12-08
 | Fiches canoniques | 433 |
 | Échéances dépassées | 161 |
 | Échéances inconnues | 34 |
-| Fiches sensibles non clôturées | 121 |
+| Fiches sensibles non clôturées | 122 |
 | Audits V2 documentés et recevables | 0 |
 | Réévaluations V2 clôturées | 0 |
 | TO_REVIEW | 433 |
