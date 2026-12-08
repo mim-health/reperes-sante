@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-03",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 432,
+  "count": 433,
   "overdue": 189,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -7444,6 +7444,22 @@
       "historicalDate": "2026-11-24",
       "deadline": "2027-02-24",
       "sensitive": false,
+      "sourceCount": 6,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "embolie-pulmonaire",
+      "title": "Embolie pulmonaire : symptômes, causes, diagnostic et traitements",
+      "category": "Cœur & circulation",
+      "revision": "3e7d3d21b82b6a2d26bdcbcb3c27dbe528463ce022561d6f371d8f0182b2b671",
+      "historicalDate": "2026-12-08",
+      "deadline": "2027-03-08",
+      "sensitive": true,
       "sourceCount": 6,
       "flags": [],
       "status": "TO_REVIEW",
