@@ -58,7 +58,7 @@ function build(cards,previous={},today=new Date().toISOString().slice(0,10)){
  const verified=closed?date(reviewed.medicalApproval.date):null;
  const deadline=verified?due(verified):date(c.nextAuditAt)||due(historicalDate);
  const sources=(c.sources||[]).filter(s=>/^https?:\/\//.test(s.url||''));
- const sensitive=/enfant|nourrisson|grossesse|urgence|cancer|medicament|médicament|suicid|vaccin/i.test(c.title+' '+c.category);
+ const sensitive=c.id==='embolie-pulmonaire'||/enfant|nourrisson|grossesse|urgence|cancer|medicament|médicament|suicid|vaccin/i.test(c.title+' '+c.category);
  return {id:c.id,title:c.title,category:c.publicCategory||c.category,revision,historicalDate,deadline,sensitive,sourceCount:sources.length,flags:[...(!c.detail?['NO_DETAIL']:[]),...(sources.length<3?['REVIEW_SOURCE_DIVERSITY']:[]),...(sources.length&&sources.every(s=>/ameli\.fr/i.test(s.url))?['AMELI_ONLY']:[])],status,reviewErrors:errors,review:reviewed||null};
  });
  const queue=entries.filter(e=>e.status==='TO_REVIEW'||(e.status==='REVALIDATED'&&(!e.deadline||e.deadline<=today))).sort((a,b)=>Number(b.sensitive)-Number(a.sensitive)||(a.deadline||'0000').localeCompare(b.deadline||'0000')||a.id.localeCompare(b.id)).slice(0,10).map(e=>e.id);
