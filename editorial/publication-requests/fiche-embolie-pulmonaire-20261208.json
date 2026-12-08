@@ -1,0 +1,93 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "fiche-embolie-pulmonaire-20261208",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "embolie-pulmonaire",
+          "category": "Cœur & circulation",
+          "title": "Embolie pulmonaire : symptômes, causes, diagnostic et traitements",
+          "keywords": "embolie pulmonaire phlébite thrombose veineuse profonde dyspnée essoufflement douleur thoracique caillot MTEV anticoagulants",
+          "answer": "L'embolie pulmonaire est l'obstruction d'une ou plusieurs artères pulmonaires, généralement par un caillot provenant d'une veine profonde des jambes ou du bassin. Elle peut provoquer un essoufflement, une douleur thoracique ou un malaise. Dans les formes graves, elle peut entraîner une défaillance aiguë du cœur droit et mettre en jeu le pronostic vital. Une prise en charge rapide permet de traiter efficacement de nombreux patients.",
+          "detail": "Comment se forme une embolie pulmonaire ?\n\nUn caillot sanguin peut se former dans une veine profonde, généralement au niveau d'une jambe ou du bassin : c'est la thrombose veineuse profonde, également appelée phlébite profonde.\n\nUne partie du caillot peut se détacher, traverser le cœur droit et obstruer une ou plusieurs artères pulmonaires.\n\nLa thrombose veineuse profonde et l'embolie pulmonaire constituent la maladie thromboembolique veineuse (MTEV).\n\nPourquoi peut-elle être mortelle ?\n\nL'obstruction des artères pulmonaires peut perturber l'oxygénation du sang, mais également augmenter brutalement la résistance à laquelle le cœur droit doit faire face.\n\nDans les formes graves, le ventricule droit peut se dilater et devenir incapable d'assurer correctement sa fonction. Le débit sanguin vers les organes diminue, pouvant entraîner une chute de la pression artérielle, un état de choc circulatoire, voire un arrêt cardiaque.\n\nLa gravité dépend donc non seulement de l'obstruction vasculaire, mais également de son retentissement cardiaque et circulatoire.\n\nQuels sont les symptômes ?\n\n- Essoufflement nouveau et inexpliqué, brutal ou progressif.\n- Douleur thoracique, parfois accentuée par l'inspiration.\n- Accélération du rythme cardiaque.\n- Malaise ou perte de connaissance.\n- Toux, parfois accompagnée de sang.\n- Douleur ou gonflement inhabituel d'une seule jambe.\n\nTous ces symptômes ne sont pas nécessairement présents. Une saturation en oxygène normale ou l'absence de douleur au mollet ne permettent pas d'exclure une embolie pulmonaire.\n\nQuels sont les facteurs de risque ?\n\n- Chirurgie, fracture ou hospitalisation récente.\n- Immobilisation ou voyage prolongé.\n- Contraception hormonale contenant des œstrogènes.\n- Grossesse et période suivant l'accouchement.\n- Antécédents personnels ou familiaux de thrombose.\n- Cancer et certaines maladies inflammatoires.\n- Anomalies de la coagulation.\n- Obésité et avancée en âge.\n\nUne embolie pulmonaire peut également survenir chez une personne jeune, sans facteur déclenchant identifié.\n\nComment établit-on le diagnostic ?\n\nLe médecin évalue la probabilité clinique et la gravité de la situation avant de choisir les examens nécessaires.\n\nLes D-dimères : lorsque la probabilité clinique n'est pas élevée, un résultat inférieur au seuil approprié peut permettre d'écarter le diagnostic. Un résultat élevé ne suffit pas à confirmer une embolie pulmonaire.\n\nL'angioscanner pulmonaire : il permet de rechercher directement un caillot dans les artères pulmonaires.\n\nLa scintigraphie pulmonaire : elle constitue une alternative dans certaines situations.\n\nL'écho-Doppler veineux : il recherche une thrombose veineuse profonde. Un résultat normal n'exclut pas une embolie pulmonaire.\n\nL'échographie cardiaque : elle permet notamment d'évaluer le retentissement sur le ventricule droit.\n\nQuels sont les traitements ?\n\nLes anticoagulants constituent le traitement de référence. Ils limitent l'extension du caillot et préviennent la formation de nouveaux caillots, pendant que l'organisme participe progressivement à sa résorption.\n\nLe traitement dure généralement au moins trois mois, parfois davantage selon le risque de récidive et de saignement.\n\nDans les formes graves, une thrombolyse, une intervention par cathéter ou, plus rarement, une chirurgie peuvent être nécessaires.\n\nCertains patients à faible risque peuvent être traités à domicile après une évaluation médicale rigoureuse.\n\nComment réduire le risque ?\n\nUne activité physique régulière, la mobilisation lors des voyages prolongés et le respect des mesures préventives après une opération contribuent à réduire le risque.\n\nUne prévention par anticoagulants ou compression médicale peut être indiquée dans certaines situations, après évaluation individuelle.\n\nIl ne faut pas prendre d'aspirine ou d'anticoagulants de sa propre initiative pour prévenir une thrombose.\n\nQuelles sont les conséquences à long terme ?\n\nDe nombreux patients récupèrent une bonne capacité respiratoire. Cependant, un essoufflement ou une fatigue peuvent persister.\n\nPlus rarement, une obstruction persistante des artères pulmonaires peut entraîner une maladie thromboembolique pulmonaire chronique, avec ou sans hypertension pulmonaire.\n\nUn suivi médical est indispensable pour adapter le traitement, évaluer le risque de récidive et rechercher d'éventuelles complications.",
+          "usefulInfo": "- Une embolie pulmonaire peut survenir à tout âge.\n- Une saturation normale ne permet pas d'exclure le diagnostic.\n- Toutes les embolies pulmonaires ne présentent pas la même gravité.\n- Les anticoagulants ne doivent jamais être interrompus de sa propre initiative.\n- En présence de symptômes évocateurs, appelez le 15 ou le 112.",
+          "watch": "En cas d'essoufflement nouveau et inexpliqué, de douleur thoracique inhabituelle ou de malaise évocateur, appelez immédiatement le 15 ou le 112.",
+          "sources": [
+            {
+              "label": "Société française de médecine vasculaire (SFMV). Ressources et recommandations relatives à la maladie thromboembolique veineuse.",
+              "url": "https://ex.sfmv.fr/etiquettes/maladie-thromboembolique-veineuse"
+            },
+            {
+              "label": "Sanchez O et al. Recommandations de bonne pratique pour la prise en charge de la maladie veineuse thromboembolique chez l'adulte. Revue des Maladies Respiratoires, 2019.",
+              "url": "https://doi.org/10.1016/j.rmr.2019.01.003"
+            },
+            {
+              "label": "European Society of Cardiology (ESC/ERS). Guidelines for the diagnosis and management of acute pulmonary embolism.",
+              "url": "https://doi.org/10.1093/eurheartj/ehz405"
+            },
+            {
+              "label": "European Society for Vascular Surgery (ESVS). Clinical Practice Guidelines on the Management of Venous Thrombosis, 2021.",
+              "url": "https://doi.org/10.1016/j.ejvs.2020.09.023"
+            },
+            {
+              "label": "CHEST. Antithrombotic Therapy for VTE Disease, 2021.",
+              "url": "https://doi.org/10.1016/j.chest.2021.07.055"
+            },
+            {
+              "label": "American Society of Hematology. Guidelines for management of venous thromboembolism: treatment of deep vein thrombosis and pulmonary embolism, 2020.",
+              "url": "https://doi.org/10.1182/bloodadvances.2020001830"
+            }
+          ],
+          "readingTime": "5 min"
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "11d46c0ade92ea8f856b173fbf06d4262191542c2b5874130c1e2298c12cd4d7",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "approval": {
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-08T14:46:20Z",
+    "evidence": "Validation médicale de la fiche canonique Embolie pulmonaire, 8 décembre 2026.",
+    "snapshotHash": "11d46c0ade92ea8f856b173fbf06d4262191542c2b5874130c1e2298c12cd4d7",
+    "action": "je valide et publie"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "embolie-pulmonaire",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "ed172824209bb240e6b9938f402afdff7fabd343bb3cc8da2fbeb5e4887d71fe",
+      "url": "fiches-seo/embolie-pulmonaire.html",
+      "version": "3474c286ecd40d205cc6c5a94590c1d7eb7c391791fc30aa46f8ac9d814e565f"
+    }
+  ],
+  "history": [
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-08T14:50:39.523Z",
+      "approval": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-08T14:46:20Z",
+        "evidence": "Validation médicale de la fiche canonique Embolie pulmonaire, 8 décembre 2026.",
+        "snapshotHash": "11d46c0ade92ea8f856b173fbf06d4262191542c2b5874130c1e2298c12cd4d7",
+        "action": "je valide et publie"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "embolie-pulmonaire",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "ed172824209bb240e6b9938f402afdff7fabd343bb3cc8da2fbeb5e4887d71fe",
+          "url": "fiches-seo/embolie-pulmonaire.html",
+          "version": "3474c286ecd40d205cc6c5a94590c1d7eb7c391791fc30aa46f8ac9d814e565f"
+        }
+      ]
+    }
+  ]
+}
