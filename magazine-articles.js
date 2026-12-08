@@ -1,5 +1,29 @@
 window.MACA_MAGAZINE_ARTICLES=[
   {
+    "id": "vasc-ep-01-v2",
+    "url": "article-vasc-ep-01-v2.html",
+    "title": "Qu’est-ce qu’une embolie pulmonaire et pourquoi peut-on en mourir ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Santé veineuse",
+    "date": "2026-12-08",
+    "status": "PUBLISHED",
+    "excerpt": "Un essoufflement soudain, une douleur dans la poitrine ou un malaise peuvent révéler une embolie pulmonaire. Le plus souvent, un caillot formé dans une veine profonde vient bloquer une artère des poumons. Dans les formes graves, cette obstruction peut faire chuter brutalement la quantité de sang que le cœur envoie aux organes. Une prise en charge rapide permet de traiter efficacement de nombreux patients.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "embolie pulmonaire",
+      "phlébite",
+      "thrombose veineuse profonde",
+      "ventricule droit",
+      "choc circulatoire",
+      "anticoagulants"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "embolie-pulmonaire",
+    "version": "01f3eaec97518c463ed24d2278e87f9bedcae905efc8eda0a9b7d6903db91efa"
+  },
+  {
     "id": "daily-cannabis-sommeil-20261010",
     "url": "article-cannabis-sommeil.html",
     "title": "Le cannabis aide-t-il vraiment à mieux dormir ?",

@@ -2,11 +2,17 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-04",
   "editionDate": "2026-12-04",
-  "sourceFingerprint": "8996432404183560e1989df04cc1fac85fa40e33952b774dd5b98651114503bd",
+  "sourceFingerprint": "8f11add710511045631b7c7c2c6952dc33788f50733e556757b1cb9e541574e0",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-vasc-ep-01-v2",
+      "version": "01f3eaec97518c463ed24d2278e87f9bedcae905efc8eda0a9b7d6903db91efa",
+      "url": "article-vasc-ep-01-v2.html",
+      "date": "2026-12-08"
+    },
     {
       "id": "mag-mag-0412-03-20261204",
       "version": "614cbdabea8e3cec389042b93f1786a7680abea24856c0de2321ca5ee6990a05",
