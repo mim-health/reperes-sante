@@ -3,6 +3,53 @@
   "timezone": "Europe/Paris",
   "contents": [
     {
+      "id": "vasc-ep-01-v2",
+      "title": "Qu’est-ce qu’une embolie pulmonaire et pourquoi peut-on en mourir ?",
+      "answer": "Un essoufflement soudain, une douleur dans la poitrine ou un malaise peuvent révéler une embolie pulmonaire. Le plus souvent, un caillot formé dans une veine profonde vient bloquer une artère des poumons. Dans les formes graves, cette obstruction peut faire chuter brutalement la quantité de sang que le cœur envoie aux organes. Une prise en charge rapide permet de traiter efficacement de nombreux patients.",
+      "html": "<p><a href=\"magazine.html\">← Le MAG</a></p><article><div class=\"inside\"><p class=\"eyebrow\">LE MAG · SANTÉ VEINEUSE · 8 DÉCEMBRE 2026</p><h1>Qu’est-ce qu’une embolie pulmonaire et pourquoi peut-on en mourir ?</h1>\n<p class=\"lead\">Un essoufflement soudain, une douleur dans la poitrine ou un malaise peuvent révéler une embolie pulmonaire. Le plus souvent, un caillot formé dans une veine profonde vient bloquer une artère des poumons. Dans les formes graves, cette obstruction peut faire chuter brutalement la quantité de sang que le cœur envoie aux organes. Une prise en charge rapide permet de traiter efficacement de nombreux patients.</p>\n<p><strong>En cas d’essoufflement nouveau et inexpliqué, de douleur thoracique inhabituelle ou de malaise évocateur, appelez immédiatement le 15 ou le 112.</strong></p>\n<h2>Comment un caillot arrive-t-il jusqu’aux poumons ?</h2>\n<p>Le plus souvent, tout commence dans une veine profonde d’une jambe ou du bassin. Un caillot s’y forme. C’est une <strong>thrombose veineuse profonde</strong>, aussi appelée phlébite profonde. Si un fragment du caillot se détache, il remonte avec le sang jusqu’au côté droit du cœur. De là, le cœur le propulse vers les poumons, où il peut se coincer dans une artère pulmonaire ou l’une de ses branches. C’est l’embolie pulmonaire.</p>\n<h2>Pourquoi le cœur peut-il lâcher ?</h2>\n<p>Le ventricule droit est la partie du cœur qui envoie le sang vers les poumons. Quand une partie importante des artères pulmonaires est obstruée, le sang rencontre soudain plus de résistance. Le ventricule droit doit forcer pour continuer à le faire circuler. S’il n’y parvient plus, il peut se dilater et s’épuiser.</p>\n<p>Moins de sang traverse alors les poumons et revient au côté gauche du cœur, qui alimente le reste du corps. La pression artérielle peut chuter. Le cerveau et les autres organes reçoivent trop peu de sang. C’est ce qu’on appelle un <strong>choc circulatoire</strong>, qui peut aller jusqu’à l’arrêt cardiaque. L’oxygénation du sang peut aussi se dégrader. Pour évaluer la gravité, les médecins examinent donc les conséquences du caillot sur le cœur et la circulation.</p>\n<h2>Quels signes doivent alerter ?</h2>\n<p>L’essoufflement peut apparaître brutalement ou s’installer progressivement. La douleur thoracique peut s’accentuer quand on inspire. Un cœur qui bat vite, une toux avec du sang, un malaise ou une perte de connaissance peuvent aussi survenir. Une jambe douloureuse ou gonflée d’un seul côté peut évoquer une phlébite associée.</p>\n<p><strong>Une saturation en oxygène normale ou l’absence de douleur au mollet ne permettent pas d’écarter une embolie pulmonaire.</strong> Les signes méritent une attention particulière après une opération ou une immobilisation, pendant la grossesse ou après l’accouchement, en cas de cancer ou d’antécédent de thrombose. Une embolie peut aussi survenir chez une personne jeune, sans facteur déclenchant identifié.</p>\n<h2>Peut-on la traiter ?</h2>\n<p>Oui. Les <strong>anticoagulants</strong> limitent l’extension du caillot et préviennent la formation de nouveaux caillots pendant que l’organisme résorbe progressivement celui qui est déjà présent. Après évaluation médicale, certains patients à faible risque peuvent être soignés à domicile. Dans les formes graves, l’équipe hospitalière peut devoir rétablir rapidement la circulation en dissolvant le caillot ou en intervenant par cathéter, voire par chirurgie dans certaines situations.</p>\n<p>Pour comprendre les examens, la durée du traitement et le suivi après une embolie, consultez la <strong><a href=\"https://macasante.fr/fiches-seo/embolie-pulmonaire.html\">fiche canonique « Embolie pulmonaire : symptômes, causes, diagnostic et traitements »</a></strong>.</p>\n<h2>Sources</h2><ul><li><a href=\"https://www.ameli.fr/assure/sante/urgence/pathologies/embolie-pulmonaire\">Assurance Maladie — Embolie pulmonaire, symptômes et conduite à tenir</a></li><li><a href=\"https://doi.org/10.1093/eurheartj/ehz405\">Société européenne de cardiologie et Société européenne de pneumologie — Recommandations sur le diagnostic et la prise en charge de l’embolie pulmonaire aiguë</a></li><li><a href=\"https://doi.org/10.1016/j.rmr.2019.01.003\">Sanchez O. et coll. — Recommandations françaises sur la prise en charge de la maladie veineuse thromboembolique chez l’adulte</a></li><li><a href=\"https://doi.org/10.1016/j.jacc.2025.11.005\">AHA/ACC et sociétés partenaires — Recommandations 2026 sur l’embolie pulmonaire aiguë chez l’adulte</a></li></ul></div></article>",
+      "sources": [
+        {
+          "label": "Assurance Maladie — Embolie pulmonaire, symptômes et conduite à tenir",
+          "url": "https://www.ameli.fr/assure/sante/urgence/pathologies/embolie-pulmonaire"
+        },
+        {
+          "label": "Société européenne de cardiologie et Société européenne de pneumologie — Recommandations sur le diagnostic et la prise en charge de l’embolie pulmonaire aiguë",
+          "url": "https://doi.org/10.1093/eurheartj/ehz405"
+        },
+        {
+          "label": "Sanchez O. et coll. — Recommandations françaises sur la prise en charge de la maladie veineuse thromboembolique chez l’adulte",
+          "url": "https://doi.org/10.1016/j.rmr.2019.01.003"
+        },
+        {
+          "label": "AHA/ACC et sociétés partenaires — Recommandations 2026 sur l’embolie pulmonaire aiguë chez l’adulte",
+          "url": "https://doi.org/10.1016/j.jacc.2025.11.005"
+        }
+      ],
+      "url": "article-vasc-ep-01-v2.html",
+      "date": "2026-12-08",
+      "format": "article",
+      "ficheId": "embolie-pulmonaire",
+      "theme": "Santé veineuse",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "embolie pulmonaire",
+        "phlébite",
+        "thrombose veineuse profonde",
+        "ventricule droit",
+        "choc circulatoire",
+        "anticoagulants"
+      ],
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-08T15:26:29.897Z",
+        "evidence": "Validation explicite de la version intégrale VASC-EP-01 V2 présentée dans cette conversation : « ok validation article le mag ».",
+        "contentHash": "01f3eaec97518c463ed24d2278e87f9bedcae905efc8eda0a9b7d6903db91efa"
+      }
+    },
+    {
       "id": "daily-cannabis-sommeil-20261010",
       "date": "2026-10-10",
       "title": "Le cannabis aide-t-il vraiment à mieux dormir ?",
