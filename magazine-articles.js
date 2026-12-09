@@ -7155,5 +7155,27 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": null,
     "version": "b028eedb6e30c7ffda00bff88c57867602bbc0c2331cef6940c0a312aa09a8ac"
+  },
+  {
+    "id": "maca-mag-0912-01",
+    "url": "article-maca-mag-0912-01.html",
+    "title": "Médicaments à écarter en 2027 : faut-il s'inquiéter si l'on en prend un ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Bon usage des médicaments",
+    "date": "2026-12-09",
+    "status": "PUBLISHED",
+    "excerpt": "La revue médicale indépendante Prescrire vient de publier son bilan 2027 des médicaments qu'elle considère comme présentant davantage de risques que de bénéfices. Parmi les 107 médicaments recensés, 87 sont commercialisés en France. Comment interpréter cette liste ? Faut-il modifier son traitement ? MACASANTÉ vous aide à comprendre.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "Prescrire",
+      "médicaments à écarter",
+      "2027",
+      "balance bénéfices-risques"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "maca-med-03",
+    "version": "857c738a53840a965d90168daba17edbe6a9c5dbf2ed11fe697d57cb627197c1"
   }
 ];

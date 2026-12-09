@@ -1,12 +1,18 @@
 {
   "schemaVersion": 1,
-  "editionId": "edition-2026-12-04",
-  "editionDate": "2026-12-04",
-  "sourceFingerprint": "8f11add710511045631b7c7c2c6952dc33788f50733e556757b1cb9e541574e0",
-  "missingEdition": true,
+  "editionId": "edition-2026-12-09",
+  "editionDate": "2026-12-09",
+  "sourceFingerprint": "d025d1c905538abaf0da03ac9dfad90c2d5122ebf81fda002c8e7ce4859b9db8",
+  "missingEdition": false,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-maca-mag-0912-01",
+      "version": "857c738a53840a965d90168daba17edbe6a9c5dbf2ed11fe697d57cb627197c1",
+      "url": "article-maca-mag-0912-01.html",
+      "date": "2026-12-09"
+    },
     {
       "id": "mag-vasc-ep-01-v2",
       "version": "01f3eaec97518c463ed24d2278e87f9bedcae905efc8eda0a9b7d6903db91efa",
