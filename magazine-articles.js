@@ -1,5 +1,29 @@
 window.MACA_MAGAZINE_ARTICLES=[
   {
+    "id": "plaque-carotidienne-statine-20261209",
+    "url": "article-plaque-carotidienne-statine-20261209.html",
+    "title": "Ma plaque est toujours visible au Doppler. Ma statine agit-elle quand même ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Athérome et cholestérol",
+    "date": "2026-12-09",
+    "status": "PUBLISHED",
+    "excerpt": "Oui, une statine peut agir même si la plaque reste visible au Doppler. En abaissant le cholestérol LDL, elle peut réduire la partie de la plaque riche en graisses et contribuer à la stabiliser. Certaines associations de médicaments ont aussi fait diminuer la taille des plaques dans une étude récente. Le but du traitement est de réduire le risque d’AVC et d’infarctus.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "athérome",
+      "plaque carotidienne",
+      "statine",
+      "Doppler",
+      "LDL",
+      "prévention cardiovasculaire"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "atherome-cest-quoi",
+    "version": "6d171c2843f7366f99baef4876399e939e743dedba1a65191b0565e3760d305e"
+  },
+  {
     "id": "vasc-ep-01-v2",
     "url": "article-vasc-ep-01-v2.html",
     "title": "Qu’est-ce qu’une embolie pulmonaire et pourquoi peut-on en mourir ?",

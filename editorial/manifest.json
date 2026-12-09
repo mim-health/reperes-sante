@@ -2,11 +2,17 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "d025d1c905538abaf0da03ac9dfad90c2d5122ebf81fda002c8e7ce4859b9db8",
+  "sourceFingerprint": "e202b8ca945b74ca381a7815488646c898d7368dd46419d1006bb7105b67e9ca",
   "missingEdition": false,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-plaque-carotidienne-statine-20261209",
+      "version": "6d171c2843f7366f99baef4876399e939e743dedba1a65191b0565e3760d305e",
+      "url": "article-plaque-carotidienne-statine-20261209.html",
+      "date": "2026-12-09"
+    },
     {
       "id": "mag-maca-mag-0912-01",
       "version": "857c738a53840a965d90168daba17edbe6a9c5dbf2ed11fe697d57cb627197c1",
