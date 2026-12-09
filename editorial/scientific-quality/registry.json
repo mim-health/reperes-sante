@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 433,
+  "count": 437,
   "overdue": 195,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -7445,6 +7445,72 @@
       "deadline": "2027-03-08",
       "sensitive": true,
       "sourceCount": 6,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "maca-long-01",
+      "title": "Vieillit-on brutalement à 44 et 60 ans ?",
+      "category": "Seniors",
+      "revision": "285ddd799927895134fd9b3986e1e22b12bbb9211bd3ec8bdc3a3375d81e933d",
+      "historicalDate": "2026-12-09",
+      "deadline": "2027-03-09",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "maca-som-02",
+      "title": "Bouger les yeux pour se rendormir : est-ce efficace ?",
+      "category": "Santé mentale",
+      "revision": "eedd0d1a1fa56008b2feaec063d2b7277d336f699982acf887effa793d4fe083",
+      "historicalDate": "2026-12-09",
+      "deadline": "2027-03-09",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "maca-med-03",
+      "title": "Comment savoir si un médicament présente plus de risques que de bénéfices ?",
+      "category": "Santé au quotidien",
+      "revision": "9cd0fc0468ecee2613c7f0dde85fffc3a52709a7badfc8045e43eadae8bfc5f3",
+      "historicalDate": "2026-12-09",
+      "deadline": "2027-03-09",
+      "sensitive": true,
+      "sourceCount": 5,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "maca-prev-04",
+      "title": "Grippe, Covid et infections respiratoires : comment protéger ses proches fragiles ?",
+      "category": "Prévention & dépistage",
+      "revision": "3b11448e902ed8f1abe3d4921ac667058446b88107d743610921784499d5f0d6",
+      "historicalDate": "2026-12-09",
+      "deadline": "2027-03-09",
+      "sensitive": false,
+      "sourceCount": 3,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
