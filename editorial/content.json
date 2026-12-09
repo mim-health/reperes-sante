@@ -3,6 +3,65 @@
   "timezone": "Europe/Paris",
   "contents": [
     {
+      "id": "plaque-carotidienne-statine-20261209",
+      "title": "Ma plaque est toujours visible au Doppler. Ma statine agit-elle quand même ?",
+      "answer": "Oui, une statine peut agir même si la plaque reste visible au Doppler. En abaissant le cholestérol LDL, elle peut réduire la partie de la plaque riche en graisses et contribuer à la stabiliser. Certaines associations de médicaments ont aussi fait diminuer la taille des plaques dans une étude récente. Le but du traitement est de réduire le risque d’AVC et d’infarctus.",
+      "html": "<p><a href=\"magazine.html\">← Le Mag</a></p><article><div class=\"inside\"><p class=\"eyebrow\">LE MAG · CŒUR & CIRCULATION · 9 DÉCEMBRE 2026</p><h1>Ma plaque est toujours visible au Doppler. Ma statine agit-elle quand même ?</h1><p class=\"lead\"><strong>Oui, une statine peut agir même si la plaque reste visible au Doppler.</strong> En abaissant le cholestérol LDL, elle peut réduire la partie de la plaque riche en graisses et contribuer à la stabiliser. Certaines associations de médicaments ont aussi fait diminuer la taille des plaques dans une étude récente. Le but du traitement est de réduire le risque d’AVC et d’infarctus.</p>\n<h2>Une plaque peut changer à l’intérieur</h2>\n<p>Les carotides sont des artères du cou qui apportent du sang au cerveau. Une plaque d’athérome se forme dans leur paroi. En grossissant, elle peut réduire l’espace où circule le sang. Ce rétrécissement s’appelle une <strong>sténose</strong>. Le Doppler permet notamment d’évaluer son importance.</p>\n<p>La taille de la plaque et sa composition peuvent évoluer différemment. Une synthèse d’études en IRM carotidienne a observé qu’après plus d’un an sous statine, la partie riche en graisses pouvait diminuer, alors que le volume de la paroi n’avait pas diminué de façon significative à un an. <strong>Une plaque de même taille au Doppler peut donc avoir changé de composition.</strong></p>\n<h2>En 2026, une étude a vu certaines plaques diminuer</h2>\n<p>Un essai publié en août 2026 a comparé plusieurs traitements chez des patients à haut risque cardiovasculaire. Après douze mois, les groupes qui recevaient de l’<strong>alirocumab</strong> en plus de l’atorvastatine, avec ou sans ézétimibe, avaient la plus forte diminution de taille des plaques carotidiennes. Les chercheurs ont aussi observé une diminution des petits vaisseaux à l’intérieur des plaques à l’échographie de contraste. L’étude portait sur leur évolution à l’imagerie. Pour une plaque découverte fortuitement au Doppler, le bénéfice de cette stratégie sur le risque d’AVC reste à établir.</p>\n<h2>Un autre essai a mesuré les infarctus et les AVC</h2>\n<p>Dans l’essai <strong>VESALIUS-CV</strong>, les participants avaient une athérosclérose ou un diabète à haut risque, sans antécédent d’infarctus ni d’AVC. À cinq ans, le risque combiné de décès coronarien, d’infarctus ou d’AVC ischémique était de <strong>8,0 % avec le placebo contre 6,2 % avec l’évolocumab</strong>. Cela représente environ <strong>18 événements de moins pour 1 000 personnes</strong> dans la population étudiée. Le bénéfice attendu pour une personne donnée dépend de son risque cardiovasculaire de départ.</p>\n<h2>Après la découverte d’une plaque, que surveille-t-on ?</h2>\n<p>Les recommandations européennes de 2025 maintiennent les <strong>statines en première intention lorsqu’un médicament est indiqué</strong>. La présence et l’étendue des plaques aident à évaluer le risque cardiovasculaire et à fixer l’objectif de LDL. Selon le LDL obtenu, la tolérance et le niveau de risque, le médecin peut ajuster le traitement ou ajouter un autre médicament. Les recommandations américaines de 2026 préconisent aussi de doser au moins une fois à l’âge adulte la <strong>lipoprotéine(a)</strong>, un facteur de risque largement héréditaire.</p>\n<p>En consultation, on fait le point sur le <strong>LDL atteint</strong>, la <strong>tolérance du traitement</strong>, la <strong>tension artérielle</strong> et le <strong>tabac</strong>. Lorsque le suivi Doppler est indiqué, il sert à vérifier si le rétrécissement évolue. Deux questions permettent de repartir avec un plan clair <strong>« Quel est mon objectif de LDL ? »</strong> et <strong>« Dans mon cas, faut-il refaire un Doppler ? »</strong></p>\n<h2>Sources</h2><ul><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8578267/\">Revue systématique et méta-analyse — Évolution de la plaque carotidienne sous statines en IRM</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7308544/\">European Atherosclerosis Society — Rôle du LDL dans l’athérosclérose</a></li><li><a href=\"https://academic.oup.com/eurheartj/article/45/36/3538/7738955\">ESC 2024 — Recommandations sur les maladies artérielles périphériques et aortiques</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/42723921/\">Luo et coll., 2026 — Essai randomisé sur la plaque carotidienne</a></li><li><a href=\"https://doi.org/10.1056/NEJMoa2514428\">VESALIUS-CV — Évolocumab chez des patients sans antécédent d’infarctus ni d’AVC</a></li><li><a href=\"https://doi.org/10.1093/eurheartj/ehaf190\">ESC/EAS 2025 — Mise à jour des recommandations sur les dyslipidémies</a></li><li><a href=\"https://doi.org/10.1016/j.jacc.2025.11.016\">ACC/AHA 2026 — Recommandations sur les dyslipidémies</a></li></ul></div></article>",
+      "sources": [
+        {
+          "label": "Revue systématique et méta-analyse — Évolution de la plaque carotidienne sous statines en IRM",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578267/"
+        },
+        {
+          "label": "European Atherosclerosis Society — Rôle du LDL dans l’athérosclérose",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7308544/"
+        },
+        {
+          "label": "ESC 2024 — Recommandations sur les maladies artérielles périphériques et aortiques",
+          "url": "https://academic.oup.com/eurheartj/article/45/36/3538/7738955"
+        },
+        {
+          "label": "Luo et coll., 2026 — Essai randomisé sur la plaque carotidienne",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42723921/"
+        },
+        {
+          "label": "VESALIUS-CV — Évolocumab chez des patients sans antécédent d’infarctus ni d’AVC",
+          "url": "https://doi.org/10.1056/NEJMoa2514428"
+        },
+        {
+          "label": "ESC/EAS 2025 — Mise à jour des recommandations sur les dyslipidémies",
+          "url": "https://doi.org/10.1093/eurheartj/ehaf190"
+        },
+        {
+          "label": "ACC/AHA 2026 — Recommandations sur les dyslipidémies",
+          "url": "https://doi.org/10.1016/j.jacc.2025.11.016"
+        }
+      ],
+      "url": "article-plaque-carotidienne-statine-20261209.html",
+      "date": "2026-12-09",
+      "format": "article",
+      "ficheId": "atherome-cest-quoi",
+      "theme": "Athérome et cholestérol",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "athérome",
+        "plaque carotidienne",
+        "statine",
+        "Doppler",
+        "LDL",
+        "prévention cardiovasculaire"
+      ],
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-09T14:17:24.679Z",
+        "evidence": "Validation et autorisation de publier la version intégrale présentée dans cette conversation : « parfait met en ligne ».",
+        "contentHash": "6d171c2843f7366f99baef4876399e939e743dedba1a65191b0565e3760d305e"
+      }
+    },
+    {
       "id": "vasc-ep-01-v2",
       "title": "Qu’est-ce qu’une embolie pulmonaire et pourquoi peut-on en mourir ?",
       "answer": "Un essoufflement soudain, une douleur dans la poitrine ou un malaise peuvent révéler une embolie pulmonaire. Le plus souvent, un caillot formé dans une veine profonde vient bloquer une artère des poumons. Dans les formes graves, cette obstruction peut faire chuter brutalement la quantité de sang que le cœur envoie aux organes. Une prise en charge rapide permet de traiter efficacement de nombreux patients.",
