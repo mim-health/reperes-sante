@@ -3,7 +3,7 @@
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
   "sourceFingerprint": "e202b8ca945b74ca381a7815488646c898d7368dd46419d1006bb7105b67e9ca",
-  "missingEdition": false,
+  "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
