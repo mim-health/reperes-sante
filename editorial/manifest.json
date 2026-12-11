@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "22673c29e33228521ea8049e60cc048e34a1f4e1a6e97e5bbeb299172edcdd4b",
+  "sourceFingerprint": "c5fb583670635d11d6263b4cfa04d4965ecfdccf2e9ff8449f057c61c91d2f2f",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
@@ -23,6 +23,18 @@
       "id": "mag-lumiere-naturelle-sommeil-20261211",
       "version": "ac741a11718acef3210dbef65885b58c5c18bd2c4aa9877ac95e18357f0c9985",
       "url": "article-lumiere-naturelle-sommeil-20261211.html",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "mag-difference-varice-paraphlebite-phlebite",
+      "version": "a8bdfd7a70c2fa5a1c9b9109c87c621dc496eb0c78f289d999dd57852ff5904f",
+      "url": "article-difference-varice-paraphlebite-phlebite.html",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "mag-paraphlebite-anticoagulant-45-jours",
+      "version": "3e806e1ed8d773a9d31f69932efd1fcc2bcda9ef3f8e8467b59a761dfc305baa",
+      "url": "article-paraphlebite-anticoagulant-45-jours.html",
       "date": "2026-12-11"
     },
     {

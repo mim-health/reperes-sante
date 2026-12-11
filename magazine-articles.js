@@ -7252,5 +7252,39 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "lumiere-naturelle-sommeil",
     "version": "ac741a11718acef3210dbef65885b58c5c18bd2c4aa9877ac95e18357f0c9985"
+  },
+  {
+    "id": "difference-varice-paraphlebite-phlebite",
+    "url": "article-difference-varice-paraphlebite-phlebite.html",
+    "title": "Varice, paraphlébite, phlébite : quelle différence ?",
+    "format": "article",
+    "category": "Décryptage",
+    "theme": "Santé veineuse",
+    "date": "2026-12-11",
+    "status": "PUBLISHED",
+    "excerpt": "Une veine apparente sur la jambe, une varice douloureuse ou un mollet qui gonfle peuvent susciter de nombreuses interrogations. S'agit-il d'un problème de circulation chronique ou d'un caillot sanguin ? Le risque est-il le même ?",
+    "image": "",
+    "imageAlt": "",
+    "keywords": "différence varice phlébite, paraphlébite, insuffisance veineuse, thrombose profonde, varice rouge, varice douloureuse, embolie pulmonaire",
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "thrombose-veineuse-superficielle",
+    "version": "a8bdfd7a70c2fa5a1c9b9109c87c621dc496eb0c78f289d999dd57852ff5904f"
+  },
+  {
+    "id": "paraphlebite-anticoagulant-45-jours",
+    "url": "article-paraphlebite-anticoagulant-45-jours.html",
+    "title": "Pourquoi certaines paraphlébites nécessitent-elles 45 jours d'anticoagulants ?",
+    "format": "article",
+    "category": "Recherche",
+    "theme": "Santé veineuse",
+    "date": "2026-12-11",
+    "status": "PUBLISHED",
+    "excerpt": "Lorsqu'un patient présente une thrombose veineuse superficielle, il peut être surpris de recevoir un traitement anticoagulant pendant plusieurs semaines. Pourquoi traiter aussi longtemps un caillot situé dans une veine superficielle ? Et pourquoi d'autres patients ne reçoivent-ils aucun anticoagulant ?",
+    "image": "",
+    "imageAlt": "",
+    "keywords": "paraphlébite anticoagulant, fondaparinux 45 jours, durée traitement thrombose superficielle, CALISTO, écho-Doppler, thrombose saphène",
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "thrombose-veineuse-superficielle",
+    "version": "3e806e1ed8d773a9d31f69932efd1fcc2bcda9ef3f8e8467b59a761dfc305baa"
   }
 ];
