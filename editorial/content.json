@@ -13254,6 +13254,39 @@
         "contentHash": "857c738a53840a965d90168daba17edbe6a9c5dbf2ed11fe697d57cb627197c1",
         "snapshotHash": "6d83f8f8f54e035a9c6ea3105987975d4580eaf661020099ee5eb03088265483"
       }
+    },
+    {
+      "id": "melatonine-pharmacie-20261211",
+      "title": "Mélatonine en pharmacie : pourquoi le naturel n'est pas toujours sans danger",
+      "answer": "Gélules, sprays, gommes à mâcher : la mélatonine est devenue un produit facilement identifiable dans les rayons consacrés au sommeil. Sa présence naturelle dans l'organisme lui donne une image rassurante. Mais cette hormone mérite d'être utilisée avec discernement.",
+      "html": "<article><h1>Mélatonine en pharmacie : pourquoi le naturel n&#39;est pas toujours sans danger</h1>\n<p>Gélules, sprays, gommes à mâcher : la mélatonine est devenue un produit facilement identifiable dans les rayons consacrés au sommeil. Sa présence naturelle dans l&#39;organisme lui donne une image rassurante. Mais cette hormone mérite d&#39;être utilisée avec discernement.</p>\n<h2>Une hormone n&#39;est pas un simple complément nutritionnel</h2>\n<p>La mélatonine intervient dans la régulation de l&#39;horloge biologique. Elle transmet notamment à l&#39;organisme des informations relatives à la période nocturne.</p>\n<p>En consommer revient donc à intervenir sur un mécanisme physiologique, et pas simplement à compléter son alimentation.</p>\n<p>Contrairement à certaines vitamines, sa prise ne répond pas habituellement à la correction d&#39;une carence nutritionnelle.</p>\n<h2>Pourquoi les résultats varient-ils autant ?</h2>\n<p>Une personne qui se couche systématiquement très tard et une personne qui se réveille plusieurs fois pendant la nuit ne présentent pas nécessairement le même trouble.</p>\n<p>La mélatonine peut être pertinente dans certaines situations de décalage horaire biologique, mais elle ne traite pas directement une douleur chronique, une apnée du sommeil ou une anxiété persistante.</p>\n<p>La formulation et l&#39;heure de prise peuvent également modifier les résultats.</p>\n<h2>Complément alimentaire ou médicament : quelle différence ?</h2>\n<table><thead><tr><th>Critère</th><th>Complément alimentaire</th><th>Médicament</th></tr></thead><tbody><tr><td>Statut</td><td>Alimentaire</td><td>Pharmaceutique</td></tr><tr><td>Indication thérapeutique</td><td>Pas d&#39;AMM thérapeutique</td><td>Indication définie par l&#39;autorisation</td></tr><tr><td>Évaluation</td><td>Réglementation alimentaire</td><td>Évaluation pharmaceutique</td></tr><tr><td>Efficacité</td><td>Variable selon les données disponibles</td><td>Évaluée pour l&#39;indication autorisée</td></tr><tr><td>Effets indésirables</td><td>Possibles</td><td>Possibles</td></tr></tbody></table>\n<p>Les recommandations concernant une préparation médicamenteuse ne s&#39;appliquent pas automatiquement à tous les compléments contenant la même substance.</p>\n<h2>Que montrent les recommandations européennes ?</h2>\n<p>Les experts européens distinguent les formulations de mélatonine et les populations concernées.</p>\n<p>La forme à libération immédiate n&#39;est pas recommandée comme traitement habituel de l&#39;insomnie chronique de l&#39;adulte.</p>\n<p>La forme à libération prolongée peut présenter un intérêt chez certains patients de 55 ans ou plus.</p>\n<h2>Les gommes sont-elles plus sûres ?</h2>\n<p>Le format du produit ne détermine pas sa sécurité.</p>\n<p>Une gomme à mâcher contenant de la mélatonine reste un produit biologiquement actif. Son apparence proche d&#39;une confiserie peut également banaliser son utilisation.</p>\n<p>Ces produits doivent être conservés hors de portée des enfants.</p>\n<h2>Peut-on en donner à un enfant qui dort mal ?</h2>\n<p>Les compléments alimentaires contenant de la mélatonine sont déconseillés aux enfants par l&#39;Anses.</p>\n<p>Il existe néanmoins certaines indications médicales pédiatriques précises pour des médicaments contenant de la mélatonine, dans un cadre spécialisé.</p>\n<p>Ces deux situations ne doivent pas être confondues.</p>\n<h2>Que faire si la mélatonine ne fonctionne pas ?</h2>\n<p>Avant de changer de marque ou d&#39;augmenter la dose, il est préférable de comprendre la nature de ses difficultés de sommeil.</p>\n<p>Une insomnie persistante peut justifier une évaluation médicale et une prise en charge spécifique.</p>\n<p><strong>Le bon traitement du sommeil n&#39;est pas nécessairement celui qui paraît le plus naturel. C&#39;est celui qui correspond au trouble réellement rencontré.</strong></p>\n<h2>Sources</h2><ul><li><a href=\"https://www.anses.fr/fr/actualite/lanses-recommande-certaines-populations-deviter-consommation-complements-alimentaires\">Anses</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/38016484/\">Recommandations européennes 2023</a></li></ul></article>",
+      "sources": [
+        {
+          "label": "Anses",
+          "url": "https://www.anses.fr/fr/actualite/lanses-recommande-certaines-populations-deviter-consommation-complements-alimentaires"
+        },
+        {
+          "label": "Recommandations européennes 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38016484/"
+        }
+      ],
+      "url": "article-melatonine-pharmacie-20261211.html",
+      "date": "2026-12-11",
+      "format": "article",
+      "ficheId": "melatonine-complements",
+      "theme": "Sommeil et médicaments",
+      "category": "Décryptage",
+      "keywords": "mélatonine pharmacie sommeil insomnie complément alimentaire",
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-11T09:20:45Z",
+        "evidence": "Décisions médicales MACA-1112 V1 du 11/12/2026 : F01, F02, F03 et MAG01 validés. Ordre MACA-1112 V1 : « Statut : VALIDATED — Publication immédiate autorisée ». Instruction de publication pour ce périmètre : « publier tout sauf ce qui bloque ».",
+        "contentHash": "91c3c57d6923e158fa710706f598c8cbbe4bb1fe8fd47c802cf924805528f4b1",
+        "snapshotHash": "76c8897033a29feb8a7fe85568cc346c4c6c8a7eceb2c2b448329caf91c58ebd"
+      }
     }
   ],
   "editions": [
