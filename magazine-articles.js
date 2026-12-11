@@ -7201,5 +7201,22 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "maca-med-03",
     "version": "857c738a53840a965d90168daba17edbe6a9c5dbf2ed11fe697d57cb627197c1"
+  },
+  {
+    "id": "melatonine-pharmacie-20261211",
+    "url": "article-melatonine-pharmacie-20261211.html",
+    "title": "Mélatonine en pharmacie : pourquoi le naturel n'est pas toujours sans danger",
+    "format": "article",
+    "category": "Décryptage",
+    "theme": "Sommeil et médicaments",
+    "date": "2026-12-11",
+    "status": "PUBLISHED",
+    "excerpt": "Gélules, sprays, gommes à mâcher : la mélatonine est devenue un produit facilement identifiable dans les rayons consacrés au sommeil. Sa présence naturelle dans l'organisme lui donne une image rassurante. Mais cette hormone mérite d'être utilisée avec discernement.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": "mélatonine pharmacie sommeil insomnie complément alimentaire",
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "melatonine-complements",
+    "version": "91c3c57d6923e158fa710706f598c8cbbe4bb1fe8fd47c802cf924805528f4b1"
   }
 ];
