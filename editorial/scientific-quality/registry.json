@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-11",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 437,
-  "overdue": 195,
+  "count": 438,
+  "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -130,14 +130,12 @@
       "id": "sommeil-bebe",
       "title": "Mon bébé ne s’endort jamais seul : est-ce anormal ?",
       "category": "Enfants & parents",
-      "revision": "aeea7d5bedb4f51b26c44d1a14e3b286d0055799fffaf940205ec4cff77c681c",
+      "revision": "545e77d5bbb94c99a231dc96ed4ca500fc79932e2765b430d5481eace60aa474",
       "historicalDate": null,
       "deadline": null,
       "sensitive": true,
-      "sourceCount": 0,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
+      "sourceCount": 4,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
@@ -257,15 +255,12 @@
       "id": "boissons-sucrees",
       "title": "Boissons sucrées chez l’enfant : quels risques et comment les limiter ?",
       "category": "Enfants & parents",
-      "revision": "4506677dea2deb774d493803534084c5a56d12ff9df28270abdbc6a6b93b80a3",
+      "revision": "6ee4c6f18be185ba1cb7e49419870ea1612b316030661f92e9bc128cbf425508",
       "historicalDate": null,
       "deadline": null,
       "sensitive": true,
-      "sourceCount": 0,
-      "flags": [
-        "NO_DETAIL",
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
+      "sourceCount": 5,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
@@ -4035,11 +4030,11 @@
       "id": "telephone-myopie-sommeil-enfant",
       "title": "Téléphone, myopie et sommeil : que sait-on vraiment chez l’enfant ?",
       "category": "Enfants & parents",
-      "revision": "f4774f4d18343f2a06a38e841ffb94e976bc434a3dd69b908fd16c9506084049",
+      "revision": "1b7ecdedef1050ba997c837992a4a48071de39dfc622d9c7c7b976c6b775a39c",
       "historicalDate": null,
       "deadline": null,
       "sensitive": true,
-      "sourceCount": 4,
+      "sourceCount": 8,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -6434,24 +6429,6 @@
       "review": null
     },
     {
-      "id": "sante-mentale-benzodiazepines-dependance",
-      "title": "Somnifères et anxiolytiques : comment éviter la dépendance ?",
-      "category": "Santé mentale",
-      "revision": "9e2f1cba64d5dd584217b1f3f0ba3117226a11885c57762ad9b4c1a7a6ae3da1",
-      "historicalDate": "2026-10-23",
-      "deadline": "2027-01-23",
-      "sensitive": false,
-      "sourceCount": 1,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "sante-mentale-solitude-isolement",
       "title": "Je me sens seul : la solitude peut-elle affecter ma santé ?",
       "category": "Santé mentale",
@@ -7216,11 +7193,11 @@
       "id": "melatonine-complements",
       "title": "La mélatonine est-elle efficace et sans danger pour dormir ?",
       "category": "Santé mentale",
-      "revision": "f2cad0413804b7d0505622a252db7f8eec90e5e7acdbcbbe44e3aa22dea7ebfa",
-      "historicalDate": "2026-11-25",
-      "deadline": "2027-02-25",
+      "revision": "337f6520fb1668f6c4c387e5585266e265399e782896dd6caa4e631cb0b7daf9",
+      "historicalDate": "2026-12-11",
+      "deadline": "2027-06-11",
       "sensitive": false,
-      "sourceCount": 4,
+      "sourceCount": 6,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -7509,6 +7486,38 @@
       "revision": "3b11448e902ed8f1abe3d4921ac667058446b88107d743610921784499d5f0d6",
       "historicalDate": "2026-12-09",
       "deadline": "2027-03-09",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "sante-mentale-benzodiazepines-dependance",
+      "title": "Pourquoi devient-on dépendant des somnifères ?",
+      "category": "Santé mentale",
+      "revision": "228ad0b61e75a649cecbe78ad82378631b4aff17a1af7b3305ca26e24162fef5",
+      "historicalDate": "2026-12-11",
+      "deadline": "2027-01-23",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "lumiere-naturelle-sommeil",
+      "title": "La lumière du matin peut-elle améliorer le sommeil ?",
+      "category": "Santé mentale",
+      "revision": "461bfee56a60d35dbdf6446432e1514df0a409a0ccc3bc96eded4811cdd35f87",
+      "historicalDate": "2026-12-11",
+      "deadline": "2027-12-11",
       "sensitive": false,
       "sourceCount": 3,
       "flags": [],
