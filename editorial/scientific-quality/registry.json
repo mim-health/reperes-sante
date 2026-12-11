@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-11",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 438,
+  "count": 439,
   "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -7520,6 +7520,22 @@
       "deadline": "2027-12-11",
       "sensitive": false,
       "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "thrombose-veineuse-superficielle",
+      "title": "Thrombose veineuse superficielle : symptômes, risques et traitements",
+      "category": "Cœur & circulation",
+      "revision": "5c112a1d3eb26dc8fdb907b7de7b0891d0c940c9d40e7736af1d3e8cdfa5c3b6",
+      "historicalDate": "2026-12-11",
+      "deadline": "2027-06-11",
+      "sensitive": false,
+      "sourceCount": 6,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
