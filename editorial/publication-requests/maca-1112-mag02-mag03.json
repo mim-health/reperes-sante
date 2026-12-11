@@ -1,0 +1,145 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-1112-mag02-mag03",
+    "items": [
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "arreter-somniferes-20261211",
+          "title": "Je prends un somnifère depuis dix ans : est-il trop tard pour arrêter ?",
+          "answer": "Un arrêt peut rester possible après des années de prise. Si vous prenez régulièrement une benzodiazépine ou un médicament apparenté comme le zolpidem ou la zopiclone, discutez avec votre médecin d’une diminution progressive et évitez tout arrêt brutal.",
+          "html": "<article><h1>Je prends un somnifère depuis dix ans : est-il trop tard pour arrêter ?</h1>\n<p class=\"lead\">Un arrêt peut rester possible après des années de prise. Si vous prenez régulièrement une benzodiazépine ou un médicament apparenté comme le zolpidem ou la zopiclone, discutez avec votre médecin d’une diminution progressive et évitez tout arrêt brutal.</p>\n<h2>Pourquoi est-ce si difficile de s’en passer ?</h2>\n<p>Avec le temps, le bénéfice sur le sommeil peut diminuer. Si l’on réduit trop vite la dose, l’insomnie peut s’accentuer temporairement. De l’anxiété ou des tremblements peuvent aussi apparaître. Cette dépendance physique peut survenir même quand on suit exactement son ordonnance.</p>\n<h2>Que montrent les essais après des années de prise ?</h2>\n<p>Dans un essai randomisé de 76 personnes souffrant d’insomnie chronique, les participants prenaient une benzodiazépine pour dormir depuis <strong>19 ans en moyenne</strong>. À la fin du programme, <strong>85 %</strong> des participants qui avaient associé une diminution supervisée à une thérapie cognitivo-comportementale de l’insomnie (TCC-I) avaient arrêté le médicament, contre <strong>48 %</strong> avec la diminution supervisée seule. <a href=\"https://pubmed.ncbi.nlm.nih.gov/14754783/\">Voir l’essai de Morin et al.</a></p>\n<p>Dans un second essai, <strong>70 %</strong> des participants ayant suivi les deux approches étaient sans benzodiazépine à un an, contre <strong>24 %</strong> avec la diminution seule. Ces petits essais portaient sur des personnes souffrant d’insomnie et prenant des benzodiazépines. Leurs résultats donnent des repères sur l’intérêt d’un accompagnement. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC236226/\">Voir l’essai de Baillargeon et al.</a></p>\n<h2>Pourquoi en reparler après 65 ans ?</h2>\n<p>La somnolence et la baisse de vigilance peuvent avoir plus de conséquences avec l’âge, notamment en cas de lever nocturne. Si vous avez chuté, si vous vous sentez somnolent au réveil ou si votre mémoire vous inquiète, signalez-le lors de la réévaluation du traitement.</p>\n<h2>Par quoi commencer ?</h2>\n<p>Apportez à votre médecin le nom du médicament, la dose que vous prenez réellement et la liste de vos autres traitements. La diminution peut prendre de quelques semaines à plusieurs mois. Si le sommeil se dégrade ou si d’autres symptômes apparaissent, contactez le prescripteur pour adapter le rythme.</p>\n<p>La TCC-I peut être engagée en parallèle. Elle aide à agir sur les habitudes et les réactions qui entretiennent l’insomnie. Le premier rendez-vous sert à choisir une démarche adaptée à votre sommeil et à votre situation.</p>\n<h2>Sources</h2>\n<ol><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/14754783/\">Morin et al. — Essai randomisé, American Journal of Psychiatry, 2004</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC236226/\">Baillargeon et al. — Essai randomisé, CMAJ, 2003. Texte intégral</a></li><li><a href=\"https://www.has-sante.fr/jcms/c_2038262/fr/arret-des-benzodiazepines-et-autres-agonistes-des-recepteurs-aux-benzodiazepines\">Haute Autorité de santé — Diminution progressive et signes de sevrage</a></li><li><a href=\"https://www.has-sante.fr/jcms/c_2015058\">Haute Autorité de santé — Place des benzodiazépines dans l’insomnie</a></li></ol></article>",
+          "sources": [
+            {
+              "label": "Morin et al. — Essai randomisé, American Journal of Psychiatry, 2004",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/14754783/"
+            },
+            {
+              "label": "Baillargeon et al. — Essai randomisé, CMAJ, 2003. Texte intégral",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC236226/"
+            },
+            {
+              "label": "Haute Autorité de santé — Diminution progressive et signes de sevrage",
+              "url": "https://www.has-sante.fr/jcms/c_2038262/fr/arret-des-benzodiazepines-et-autres-agonistes-des-recepteurs-aux-benzodiazepines"
+            },
+            {
+              "label": "Haute Autorité de santé — Place des benzodiazépines dans l’insomnie",
+              "url": "https://www.has-sante.fr/jcms/c_2015058"
+            }
+          ],
+          "url": "article-arreter-somniferes-20261211.html",
+          "date": "2026-12-11",
+          "format": "article",
+          "ficheId": "sante-mentale-benzodiazepines-dependance",
+          "theme": "Sommeil et médicaments",
+          "category": "Décryptage",
+          "keywords": "somnifères sommeil insomnie benzodiazépines dépendance sevrage TCC-I",
+          "standalone": true
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "lumiere-naturelle-sommeil-20261211",
+          "title": "Et si votre sommeil se préparait dès le matin ?",
+          "answer": "La lumière du jour donne un repère à notre horloge biologique. Sortir le matin et garder une heure de lever assez régulière sont deux gestes simples pour aider à stabiliser ses horaires de sommeil.",
+          "html": "<article><h1>Et si votre sommeil se préparait dès le matin ?</h1>\n<p class=\"lead\">La lumière du jour donne un repère à notre horloge biologique. Sortir le matin et garder une heure de lever assez régulière sont deux gestes simples pour aider à stabiliser ses horaires de sommeil.</p>\n<h2>Pourquoi le matin compte-t-il ?</h2>\n<p>La lumière perçue par les yeux aide l’organisme à se synchroniser avec l’alternance du jour et de la nuit. Reçue le matin au bon moment pour l’horloge biologique, elle peut avancer un rythme de sommeil décalé. Une lumière intense en soirée peut au contraire le retarder.</p>\n<h2>Comment trouver plus de lumière dans une journée ordinaire ?</h2>\n<p>Commencez par garder une heure de lever assez régulière. Si vous passez la journée à l’intérieur, profitez d’un trajet à pied ou d’une promenade pour sortir le matin. Le soir, réduisez les éclairages intenses à l’approche du coucher.</p>\n<h2>Que montrent les études sur les lampes de luminothérapie ?</h2>\n<p>Une revue de <strong>22 études, réunissant 685 participants</strong>, a surtout retrouvé un effet sur le temps passé éveillé après l’endormissement. Elle n’a pas montré d’amélioration claire du délai d’endormissement ou de la durée totale du sommeil. Les résultats concernent des protocoles de luminothérapie dont les horaires et les intensités variaient. <a href=\"https://pubmed.ncbi.nlm.nih.gov/37002704/\">Lire la revue de Chambe et al.</a></p>\n<p>Si vous avez un trouble bipolaire, une maladie de la rétine ou un traitement qui rend sensible à la lumière, demandez un avis médical avant d’utiliser une lampe de luminothérapie.</p>\n<h2>Et si les nuits restent difficiles ?</h2>\n<p>Si les difficultés durent et retentissent sur vos journées, parlez-en à votre médecin. Pour l’insomnie chronique, la thérapie cognitivo-comportementale de l’insomnie reste le traitement de première intention.</p>\n<h2>Sources</h2>\n<ol><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/37002704/\">Chambe et al. — Revue systématique et méta-analyse, Journal of Sleep Research, 2023</a></li><li><a href=\"https://doi.org/10.1007/s11325-024-03204-z\">Revue systématique et méta-analyse, Sleep and Breathing, 2025</a></li><li><a href=\"https://doi.org/10.1111/jsr.14035\">Riemann et al. — Recommandations européennes sur l’insomnie, Journal of Sleep Research, 2023</a></li><li><a href=\"https://doi.org/10.1080/19585969.2025.2533806\">International Society for Bipolar Disorders — Luminothérapie et précautions, 2025</a></li></ol></article>",
+          "sources": [
+            {
+              "label": "Chambe et al. — Revue systématique et méta-analyse, Journal of Sleep Research, 2023",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37002704/"
+            },
+            {
+              "label": "Revue systématique et méta-analyse, Sleep and Breathing, 2025",
+              "url": "https://doi.org/10.1007/s11325-024-03204-z"
+            },
+            {
+              "label": "Riemann et al. — Recommandations européennes sur l’insomnie, Journal of Sleep Research, 2023",
+              "url": "https://doi.org/10.1111/jsr.14035"
+            },
+            {
+              "label": "International Society for Bipolar Disorders — Luminothérapie et précautions, 2025",
+              "url": "https://doi.org/10.1080/19585969.2025.2533806"
+            }
+          ],
+          "url": "article-lumiere-naturelle-sommeil-20261211.html",
+          "date": "2026-12-11",
+          "format": "article",
+          "ficheId": "lumiere-naturelle-sommeil",
+          "theme": "Sommeil et médicaments",
+          "category": "Décryptage",
+          "keywords": "lumière naturelle matin soleil luminothérapie sommeil insomnie rythme circadien",
+          "standalone": true
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "890f15b58a5a418a0c29d4954b7647649e4c972145910acec8a4c77c4f7c8006",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-11T09:48:49.053Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-11T09:48:49.432Z",
+      "approval": {
+        "action": "je valide et publie",
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-11T09:48:49Z",
+        "snapshotHash": "890f15b58a5a418a0c29d4954b7647649e4c972145910acec8a4c77c4f7c8006",
+        "evidence": "Décisions médicales MACA-1112 V1 : MAG02 et MAG03 validés. Instruction après présentation des corrections et des sources : « Ok rerédige donc MAG02 et MAG03 et intègre alors »."
+      },
+      "targets": [
+        {
+          "kind": "magazine",
+          "id": "arreter-somniferes-20261211",
+          "assistantPolicy": null,
+          "ficheId": "sante-mentale-benzodiazepines-dependance",
+          "textHash": null,
+          "url": "article-arreter-somniferes-20261211.html",
+          "version": "4ad6c2aab38370ca3369c494d70e75c0570290298b19968ad6ff7b8e3ecbf409"
+        },
+        {
+          "kind": "magazine",
+          "id": "lumiere-naturelle-sommeil-20261211",
+          "assistantPolicy": null,
+          "ficheId": "lumiere-naturelle-sommeil",
+          "textHash": null,
+          "url": "article-lumiere-naturelle-sommeil-20261211.html",
+          "version": "ac741a11718acef3210dbef65885b58c5c18bd2c4aa9877ac95e18357f0c9985"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "action": "je valide et publie",
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-11T09:48:49Z",
+    "snapshotHash": "890f15b58a5a418a0c29d4954b7647649e4c972145910acec8a4c77c4f7c8006",
+    "evidence": "Décisions médicales MACA-1112 V1 : MAG02 et MAG03 validés. Instruction après présentation des corrections et des sources : « Ok rerédige donc MAG02 et MAG03 et intègre alors »."
+  },
+  "targets": [
+    {
+      "kind": "magazine",
+      "id": "arreter-somniferes-20261211",
+      "assistantPolicy": null,
+      "ficheId": "sante-mentale-benzodiazepines-dependance",
+      "textHash": null,
+      "url": "article-arreter-somniferes-20261211.html",
+      "version": "4ad6c2aab38370ca3369c494d70e75c0570290298b19968ad6ff7b8e3ecbf409"
+    },
+    {
+      "kind": "magazine",
+      "id": "lumiere-naturelle-sommeil-20261211",
+      "assistantPolicy": null,
+      "ficheId": "lumiere-naturelle-sommeil",
+      "textHash": null,
+      "url": "article-lumiere-naturelle-sommeil-20261211.html",
+      "version": "ac741a11718acef3210dbef65885b58c5c18bd2c4aa9877ac95e18357f0c9985"
+    }
+  ]
+}
