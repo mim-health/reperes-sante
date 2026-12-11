@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "b7a4a03ed8c043e701fcee9a5174dd793dd96fcab898cf45a19f1e23264546ea",
+  "sourceFingerprint": "22673c29e33228521ea8049e60cc048e34a1f4e1a6e97e5bbeb299172edcdd4b",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
@@ -11,6 +11,18 @@
       "id": "mag-melatonine-pharmacie-20261211",
       "version": "91c3c57d6923e158fa710706f598c8cbbe4bb1fe8fd47c802cf924805528f4b1",
       "url": "article-melatonine-pharmacie-20261211.html",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "mag-arreter-somniferes-20261211",
+      "version": "4ad6c2aab38370ca3369c494d70e75c0570290298b19968ad6ff7b8e3ecbf409",
+      "url": "article-arreter-somniferes-20261211.html",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "mag-lumiere-naturelle-sommeil-20261211",
+      "version": "ac741a11718acef3210dbef65885b58c5c18bd2c4aa9877ac95e18357f0c9985",
+      "url": "article-lumiere-naturelle-sommeil-20261211.html",
       "date": "2026-12-11"
     },
     {

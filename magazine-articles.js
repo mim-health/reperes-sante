@@ -7218,5 +7218,39 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "melatonine-complements",
     "version": "91c3c57d6923e158fa710706f598c8cbbe4bb1fe8fd47c802cf924805528f4b1"
+  },
+  {
+    "id": "arreter-somniferes-20261211",
+    "url": "article-arreter-somniferes-20261211.html",
+    "title": "Je prends un somnifère depuis dix ans : est-il trop tard pour arrêter ?",
+    "format": "article",
+    "category": "Décryptage",
+    "theme": "Sommeil et médicaments",
+    "date": "2026-12-11",
+    "status": "PUBLISHED",
+    "excerpt": "Un arrêt peut rester possible après des années de prise. Si vous prenez régulièrement une benzodiazépine ou un médicament apparenté comme le zolpidem ou la zopiclone, discutez avec votre médecin d’une diminution progressive et évitez tout arrêt brutal.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": "somnifères sommeil insomnie benzodiazépines dépendance sevrage TCC-I",
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "sante-mentale-benzodiazepines-dependance",
+    "version": "4ad6c2aab38370ca3369c494d70e75c0570290298b19968ad6ff7b8e3ecbf409"
+  },
+  {
+    "id": "lumiere-naturelle-sommeil-20261211",
+    "url": "article-lumiere-naturelle-sommeil-20261211.html",
+    "title": "Et si votre sommeil se préparait dès le matin ?",
+    "format": "article",
+    "category": "Décryptage",
+    "theme": "Sommeil et médicaments",
+    "date": "2026-12-11",
+    "status": "PUBLISHED",
+    "excerpt": "La lumière du jour donne un repère à notre horloge biologique. Sortir le matin et garder une heure de lever assez régulière sont deux gestes simples pour aider à stabiliser ses horaires de sommeil.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": "lumière naturelle matin soleil luminothérapie sommeil insomnie rythme circadien",
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "lumiere-naturelle-sommeil",
+    "version": "ac741a11718acef3210dbef65885b58c5c18bd2c4aa9877ac95e18357f0c9985"
   }
 ];
