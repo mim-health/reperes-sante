@@ -1,0 +1,19 @@
+{
+  "id": "MACA-1312-V1",
+  "date": "2026-12-13",
+  "validator": "Dr Romain BEDDOK",
+  "approved": [
+    "F01 — Rebond acide après arrêt des IPP",
+    "F02 — Protection gastrique et médicaments",
+    "MAG01 — L'oméprazole rend-il dépendant ?",
+    "MAG02 — Oméprazole et démence",
+    "MAG03 — Selles noires : quand s'inquiéter ?"
+  ],
+  "rejected": [
+    "RS01",
+    "RS02",
+    "RS03"
+  ],
+  "publicationAuthorization": "Mets en ligne tout ce que tu peux et ce que tu ne peux pas, que ce ne soit pas un blocage pour le reste.",
+  "status": "APPROVED_PENDING_INTEGRATION"
+}
