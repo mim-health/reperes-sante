@@ -2,11 +2,35 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "c5fb583670635d11d6263b4cfa04d4965ecfdccf2e9ff8449f057c61c91d2f2f",
+  "sourceFingerprint": "b4d63779c2436964d3bda2dda7388925feaa2ad9c347fd29e9e3801c383c302b",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-omeprazole-osteoporose-fractures",
+      "version": "b4d482bcf71aeb7b014a871883c43756325baaa91b606dbb40143cc463a41ccf",
+      "url": "article-omeprazole-osteoporose-fractures.html",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "mag-ventre-gonfle-apres-repas-mecanismes",
+      "version": "6f430906090356940848cfc007f39a6a773257cfd54bdddb17e96ea0066b8da9",
+      "url": "article-ventre-gonfle-apres-repas-mecanismes.html",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "mag-gaviscon-omeprazole-differences",
+      "version": "c0568e3f750e1a499817f6b380c0e225f8de7d31d0412da06dd1a7a55905364b",
+      "url": "article-gaviscon-omeprazole-differences.html",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "mag-omeprazole-cinq-ans-trois-questions",
+      "version": "96d09fc0541fb123a729afce949d0c265443671c14c839759d0f66946382837f",
+      "url": "article-omeprazole-cinq-ans-trois-questions.html",
+      "date": "2026-12-14"
+    },
     {
       "id": "mag-melatonine-pharmacie-20261211",
       "version": "91c3c57d6923e158fa710706f598c8cbbe4bb1fe8fd47c802cf924805528f4b1",

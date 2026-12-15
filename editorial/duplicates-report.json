@@ -577,6 +577,19 @@
     },
     {
       "left": {
+        "id": "helicobacter-pylori-diagnostic-prevention",
+        "title": "Helicobacter pylori : faut-il rechercher cette bactérie lorsqu'on souffre de l'estomac ?",
+        "type": "fiche"
+      },
+      "right": {
+        "id": "daily-hpylori-20261010",
+        "title": "Helicobacter pylori : faut-il traiter cette bactérie de l’estomac ?",
+        "type": "Mag"
+      },
+      "score": 0.56
+    },
+    {
+      "left": {
         "id": "aspirine-protection-coeur-risques",
         "title": "Prendre de l’aspirine tous les jours protège-t-il le cœur ?",
         "type": "fiche"
@@ -639,12 +652,25 @@
         "type": "Mag"
       },
       "score": 1
+    },
+    {
+      "left": {
+        "id": "daily-ventre-gonfle-apres-repas-20261110",
+        "title": "Pourquoi a-t-on le ventre gonflé après les repas ?",
+        "type": "Mag"
+      },
+      "right": {
+        "id": "ventre-gonfle-apres-repas-mecanismes",
+        "title": "Pourquoi mon ventre gonfle-t-il après chaque repas ?",
+        "type": "Mag"
+      },
+      "score": 0.67
     }
   ],
   "counts": {
     "manifestFiles": 159,
-    "rawFiches": 470,
-    "canonicalFiches": 447,
-    "magContents": 380
+    "rawFiches": 475,
+    "canonicalFiches": 452,
+    "magContents": 384
   }
 }

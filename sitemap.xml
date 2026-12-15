@@ -390,6 +390,10 @@
   <url><loc>https://macasante.fr/article-lumiere-naturelle-sommeil-20261211.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://macasante.fr/article-difference-varice-paraphlebite-phlebite.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://macasante.fr/article-paraphlebite-anticoagulant-45-jours.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://macasante.fr/article-omeprazole-osteoporose-fractures.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://macasante.fr/article-ventre-gonfle-apres-repas-mecanismes.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://macasante.fr/article-gaviscon-omeprazole-differences.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://macasante.fr/article-omeprazole-cinq-ans-trois-questions.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://macasante.fr/video-proteines-v8.html</loc><lastmod>2026-10-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://macasante.fr/video-max-cortisol.html</loc><lastmod>2026-10-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://macasante.fr/video-max-sciatique-irm.html</loc><lastmod>2026-10-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -494,7 +498,6 @@
   <url><loc>https://macasante.fr/fiches-seo/jambe-gonflee-adulte.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/jambes-lourdes-varices.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/voyage-thrombose.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://macasante.fr/fiches-seo/reflux-adulte.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/vaccins-adulte.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/depistages-organises-adulte.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/menopause.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -839,10 +842,11 @@
   <url><loc>https://macasante.fr/fiches-seo/sang-dans-urines-hematurie.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/kyste-renal-echographie.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/boule-testicule.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://macasante.fr/fiches-seo/aspirine-protection-coeur-risques.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://macasante.fr/fiches-seo/omeprazole-duree-traitement.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://macasante.fr/fiches-seo/omeprazole-prise-avant-repas.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/omeprazole-carence-vitamine-b12.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/omeprazole-hypomagnesemie.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://macasante.fr/fiches-seo/helicobacter-pylori-diagnostic-prevention.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://macasante.fr/fiches-seo/omeprazole-duree-traitement.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://macasante.fr/fiches-seo/omeprazole-prise-avant-repas.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://macasante.fr/fiches-seo/reflux-adulte.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://macasante.fr/fiches-seo/aspirine-protection-coeur-risques.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
