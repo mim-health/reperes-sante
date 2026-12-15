@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-15",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 439,
-  "overdue": 197,
+  "count": 444,
+  "overdue": 200,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -761,11 +761,11 @@
       "id": "polymedication-deprescription-senior",
       "title": "Je prends beaucoup de médicaments : faut-il essayer d’en supprimer certains ?",
       "category": "Seniors",
-      "revision": "b8c4905a7a417527df8a779bc03ccba5f2f664967e0f059e8f83761e0f047d2a",
+      "revision": "20db9b4d217c390311565decdff041011ca599c57bdc84a7e3785056f5c4f7cf",
       "historicalDate": "2026-09-01",
       "deadline": "2026-12-01",
       "sensitive": true,
-      "sourceCount": 3,
+      "sourceCount": 5,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -831,14 +831,12 @@
       "id": "saignement-apres-rapport",
       "title": "Je saigne après les rapports sexuels : est-ce normal ?",
       "category": "Santé des femmes & grossesse",
-      "revision": "b6060a2785a5c461b54d795d19a51f18282bd2516e5228c8248de5b39e9ded86",
+      "revision": "4aceb5e69344bc7639deb9e409b095e1ef3230631e9757975ff4e3302515ec43",
       "historicalDate": "2026-09-01",
       "deadline": "2026-12-01",
       "sensitive": true,
-      "sourceCount": 2,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
+      "sourceCount": 5,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
@@ -2149,14 +2147,12 @@
       "id": "contraception-urgence",
       "title": "Après un rapport mal protégé, jusqu’à quand peut-on utiliser une contraception d’urgence ?",
       "category": "Santé des femmes & grossesse",
-      "revision": "cb12d7a4c2c55d5df0005d33736df012da91badd7b46b53f21639322441b0ec1",
+      "revision": "4bea7c9c4084698652c042bcbacb0dd001f892b2645f1616ea0153c15f2c6020",
       "historicalDate": "2026-08-21",
       "deadline": "2026-11-21",
       "sensitive": true,
-      "sourceCount": 2,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
+      "sourceCount": 5,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
@@ -2311,15 +2307,12 @@
       "id": "intoxication-produit-menager-enfant",
       "title": "Mon enfant a avalé un produit ménager : que faire ?",
       "category": "Enfants & parents",
-      "revision": "0cf66834a489b7c61091a7c7cc35fd6c4a743bb1b390895136bb2df65d952526",
+      "revision": "e2c123c8f1dae3d4043e94801863bf88c04a3827e8f7480698f8ff92dbf70c98",
       "historicalDate": "2026-08-21",
       "deadline": "2026-11-21",
       "sensitive": true,
-      "sourceCount": 2,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY",
-        "AMELI_ONLY"
-      ],
+      "sourceCount": 4,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
@@ -7536,6 +7529,86 @@
       "deadline": "2027-06-11",
       "sensitive": false,
       "sourceCount": 6,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "jet-urinaire-faible-prostate",
+      "title": "Mon jet urinaire devient faible : est-ce forcément la prostate ?",
+      "category": "Digestion & urinaire",
+      "revision": "11fc257e7bbc13d86db37da243f1330967a97541042fb0e1ae15ae26b1da47eb",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "volume-prostate-echographie-gravite",
+      "title": "Une grosse prostate est-elle forcément grave ?",
+      "category": "Digestion & urinaire",
+      "revision": "db2bba434eb58528e261e8e1964aa4e3c5fe7cf4ce6715e1cc89e4895c6509d1",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "medicaments-prostate-effets-sexualite",
+      "title": "Les médicaments pour la prostate peuvent-ils perturber la sexualité ?",
+      "category": "Digestion & urinaire",
+      "revision": "8da60ba38d57a4af58fd1ec91409148fb6204e5053bf636afdaa3775b0cace80",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": true,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "adenome-prostate-quand-operer",
+      "title": "Troubles urinaires : quand les médicaments ne suffisent plus, faut-il opérer ?",
+      "category": "Digestion & urinaire",
+      "revision": "c74e387662536fdc779c49cba05352828173f58a4a187b2ab5ae95a68c3b43b1",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": true,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "operation-adenome-prostate-recuperation",
+      "title": "Après une opération de l'adénome de la prostate, combien de temps faut-il pour retrouver une vie normale ?",
+      "category": "Digestion & urinaire",
+      "revision": "ff4e071750f0985bf8b1ba4d6b620f771089da898d61e04ba66ddd69c76622ae",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 4,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
