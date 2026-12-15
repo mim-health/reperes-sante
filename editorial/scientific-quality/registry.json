@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "asOf": "2026-12-15",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 447,
-  "overdue": 199,
+  "count": 452,
+  "overdue": 198,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -1772,24 +1772,6 @@
       "title": "Voyage long : comment réduire le risque de thrombose ?",
       "category": "Cœur & circulation",
       "revision": "f9c29a2f83882a427f44281042c7cbc08fcc29c84f6ed02b05a102feef821e53",
-      "historicalDate": "2026-08-20",
-      "deadline": "2026-11-20",
-      "sensitive": false,
-      "sourceCount": 0,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
-      "id": "reflux-adulte",
-      "title": "Reflux et brûlures d’estomac : quels conseils simples ?",
-      "category": "Santé au quotidien",
-      "revision": "ae855053203575f0cb6f59aac41a46a67597d250dd9dce89138e8f2114bd0b87",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
@@ -7618,7 +7600,7 @@
       "id": "sang-dans-urines-hematurie",
       "title": "Du sang dans les urines, même une seule fois : faut-il rechercher un cancer ?",
       "category": "Digestion & urinaire",
-      "revision": "b85424ab567e2995871a017234ad8cabaf1c18937593948058a719fadee203d8",
+      "revision": "97c420c0aee2721899af559287ad8a04416d137beb11f75402709f1eaf7cd4f3",
       "historicalDate": "2026-12-15",
       "deadline": "2027-03-15",
       "sensitive": true,
@@ -7653,6 +7635,102 @@
       "revision": "7db6b5d8cd27c66dc9bf053e56e12049e37a70ad9cd2aa16b5e32a7749783613",
       "historicalDate": "2026-12-15",
       "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "omeprazole-carence-vitamine-b12",
+      "title": "L'oméprazole peut-il provoquer une carence en vitamine B12 ?",
+      "category": "Digestion & urinaire",
+      "revision": "5fb81967668e2fc9fbb4411b7e162e97540a05be0a9e2f1084daddec3226bc8f",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 5,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "omeprazole-hypomagnesemie",
+      "title": "Faut-il surveiller son magnésium lorsqu'on prend de l'oméprazole ?",
+      "category": "Digestion & urinaire",
+      "revision": "af967717ecb734ef3e3f822d311912460249974bf42eb671088459b66bc9d1fa",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 5,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "helicobacter-pylori-diagnostic-prevention",
+      "title": "Helicobacter pylori : faut-il rechercher cette bactérie lorsqu'on souffre de l'estomac ?",
+      "category": "Digestion & urinaire",
+      "revision": "3879d62d518804f650a1fe98e03ac5a6730c305ebb06a84f082bf8f7338ce648",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 6,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "omeprazole-duree-traitement",
+      "title": "Combien de temps faut-il prendre de l'oméprazole ?",
+      "category": "Digestion & urinaire",
+      "revision": "289208dcdea55e840d79f0990bb3ff73b9d29867e006e3db575223272ddf34b4",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-14",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "omeprazole-prise-avant-repas",
+      "title": "Pourquoi faut-il prendre l'oméprazole avant de manger ?",
+      "category": "Digestion & urinaire",
+      "revision": "d3e119a252968e30f63552131c0e5420e4d386927b4c1fc9f19b899c6e14aea4",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-14",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "reflux-adulte",
+      "title": "Quand faut-il consulter pour des brûlures d'estomac ?",
+      "category": "Digestion & urinaire",
+      "revision": "f297ed484e7d907fd89617ec650203efd6fb4460c3805cc9ffcb6d4d12342378",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-14",
       "sensitive": false,
       "sourceCount": 4,
       "flags": [],
