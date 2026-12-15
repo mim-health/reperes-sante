@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-17T14:45:00+01:00",
+  "checkedAt": "2026-12-15T12:36:15Z",
   "timezone": "Europe/Paris",
-  "controlId": "publish-approved-edition-2026-11-17-latest-source",
-  "reason": "Explicit user request: launch immediate publication of validated Nov 17 edition using latest medically validated sources and updated workflow"
+  "controlId": "publish-uro-01-20261215-v1",
+  "reason": "Relance de la publication groupée des cinq fiches validées URO-01, commit f8ff68ba26be4806058bd47445487f103b49643e"
 }
