@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-15",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 452,
+  "count": 453,
   "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -7322,13 +7322,13 @@
     },
     {
       "id": "creatine-apres-50-ans-muscles",
-      "title": "Créatine après 50 ans : peut-elle aider à préserver ses muscles ?",
+      "title": "La créatine présente-t-elle un véritable intérêt après 50 ans ?",
       "category": "Seniors",
-      "revision": "0ff37b15ac87c7acb1b88ba6daf26faf38f5e5859150840f27375ef5c7964025",
-      "historicalDate": "2026-12-03",
-      "deadline": "2027-03-03",
+      "revision": "a70a182e053c181c58c931d46ee9460da53a1cb52c932e0fd60807c5bb4a4dc3",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
       "sensitive": false,
-      "sourceCount": 4,
+      "sourceCount": 6,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -7731,6 +7731,22 @@
       "deadline": "2027-03-15",
       "sensitive": false,
       "sourceCount": 5,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "proteines-apres-60-ans-masse-musculaire",
+      "title": "Combien de protéines faut-il consommer après 60 ans pour préserver ses muscles ?",
+      "category": "Seniors",
+      "revision": "e9ad8138136a96fd84785625fe230a444182a69aaaf84fa4ee8bd94d955daeaf",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 6,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
