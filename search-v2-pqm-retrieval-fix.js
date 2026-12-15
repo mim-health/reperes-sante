@@ -14,6 +14,7 @@ const byId=id=>corpus().find(x=>x&&x.id===id)||null;
 function has(q,re){return re.test(q);}
 function route(query){
  const q=norm(query);
+ if(/^(?:perte (?:de |d )?(?:force|muscle)(?: musculaire)?|je perds (?:du muscle et )?de la force) avec (?:l ?)?age(?: est ce normal)?$/.test(q))return ['sarcopenie-perte-force-age','pqm-sarcopenie-force'];
  if(has(q,/\b(glycemie|hypoglycemie|hypoglycemique)\b/)&&has(q,/\b(activite|sport|effort|exercice)\b/))return ['diabete-activite-physique-glycemie','pqm-glycemie-activite'];
  const mici=has(q,/\b(mici|crohn|rch|rectocolite)\b/), diab=has(q,/\b(diabete|diabetique|diabetiques)\b/), alz=has(q,/\b(alzheimer|demence|trouble neurocognitif)\b/);
  if(mici){
