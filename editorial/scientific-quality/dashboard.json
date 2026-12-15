@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "asOf": "2026-12-15",
-  "total": 453,
-  "overdue": 163,
+  "total": 456,
+  "overdue": 162,
   "missingDeadline": 34,
   "sensitive": 127,
   "sensitiveOpen": 127,
   "counts": {
-    "TO_REVIEW": 453
+    "TO_REVIEW": 456
   },
   "flags": {
-    "REVIEW_SOURCE_DIVERSITY": 226,
+    "REVIEW_SOURCE_DIVERSITY": 224,
     "NO_DETAIL": 13,
     "AMELI_ONLY": 28
   },

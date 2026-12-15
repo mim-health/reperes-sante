@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "asOf": "2026-12-15",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 453,
-  "overdue": 197,
+  "count": 456,
+  "overdue": 196,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -749,24 +749,6 @@
       "sensitive": true,
       "sourceCount": 5,
       "flags": [],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
-      "id": "hypotension-orthostatique-lever",
-      "title": "J’ai la tête qui tourne quand je me lève : est-ce ma tension ?",
-      "category": "Seniors",
-      "revision": "1b5ceb3efe35725d472a356a0475937ed2bd0fc600268e4744ca66b27ebf25d9",
-      "historicalDate": "2026-09-01",
-      "deadline": "2026-12-01",
-      "sensitive": false,
-      "sourceCount": 1,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
@@ -5758,24 +5740,6 @@
       "review": null
     },
     {
-      "id": "deprescription-medicaments-apres-75-ans",
-      "title": "Trop de médicaments après 75 ans : lesquels peut-on arrêter ?",
-      "category": "Seniors",
-      "revision": "dfcc7e24530e6a185f4a835d08164376327ec1c690d6c1e2e51809292db5b4fc",
-      "historicalDate": "2026-10-10",
-      "deadline": "2027-01-10",
-      "sensitive": true,
-      "sourceCount": 2,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "depistage-cancer-poumon-scanner-faible-dose",
       "title": "Dépistage du cancer du poumon : qui peut bénéficier d’un scanner ?",
       "category": "Cancer",
@@ -7747,6 +7711,86 @@
       "deadline": "2027-03-15",
       "sensitive": false,
       "sourceCount": 6,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "perte-autonomie-brutale-decompensation-geriatrique",
+      "title": "Pourquoi une personne âgée peut-elle perdre brutalement son autonomie ?",
+      "category": "Seniors",
+      "revision": "df7189a84e1535fba157cbe700e97f1b090f1248524930ef12b50c8b379ab46f",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "denutrition-personne-agee-surpoids",
+      "title": "Une personne âgée peut-elle être dénutrie sans être maigre ?",
+      "category": "Seniors",
+      "revision": "eda0203120737777c65bc9c6b69a4147b0174adc5ae8b6bb6048f84e8b7b8449",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "hypotension-orthostatique-lever",
+      "title": "Pourquoi la tension artérielle chute-t-elle lorsqu'on se lève ?",
+      "category": "Seniors",
+      "revision": "d59d85a9e67496369e89f50ba477e0a38db85e7b566869578261cb3d89e9aca6",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "deprescription-medicaments-apres-75-ans",
+      "title": "Faut-il continuer à prendre autant de médicaments après 80 ans ?",
+      "category": "Seniors",
+      "revision": "ce9356b82d1133f473fd3b99c3147e28f76535246a05bb99089bb3942ed6c8e8",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": true,
+      "sourceCount": 5,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "infection-sans-fievre-personne-agee",
+      "title": "Pourquoi une personne âgée peut-elle avoir une infection sans fièvre ?",
+      "category": "Seniors",
+      "revision": "f89d7a448aaa349554b74b36d3568111f4f59dc854227fe59e7a57c70623f6a4",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 5,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
