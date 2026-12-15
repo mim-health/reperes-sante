@@ -213,19 +213,6 @@
     },
     {
       "left": {
-        "id": "sang-dans-urines-hematurie",
-        "title": "J’ai du sang dans les urines : est-ce forcément grave ?",
-        "type": "fiche"
-      },
-      "right": {
-        "id": "sang-urines-hematurie",
-        "title": "J’ai du sang dans les urines : est-ce grave ?",
-        "type": "fiche"
-      },
-      "score": 0.75
-    },
-    {
-      "left": {
         "id": "audition-apres-60-ans",
         "title": "Après 60 ans, faut-il faire tester son audition ?",
         "type": "fiche"
@@ -236,6 +223,19 @@
         "type": "Mag"
       },
       "score": 1
+    },
+    {
+      "left": {
+        "id": "dmla-depistage-apres-50-ans",
+        "title": "Après 50 ans, faut-il faire dépister la DMLA ?",
+        "type": "fiche"
+      },
+      "right": {
+        "id": "psa-depistage-prostate",
+        "title": "Cancer de la prostate : faut-il se faire dépister après 50 ans ?",
+        "type": "fiche"
+      },
+      "score": 0.57
     },
     {
       "left": {
@@ -643,8 +643,8 @@
   ],
   "counts": {
     "manifestFiles": 159,
-    "rawFiches": 467,
-    "canonicalFiches": 444,
+    "rawFiches": 470,
+    "canonicalFiches": 447,
     "magContents": 380
   }
 }
