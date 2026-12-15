@@ -3,7 +3,7 @@
   "asOf": "2026-12-15",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
   "count": 452,
-  "overdue": 198,
+  "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -835,24 +835,6 @@
       "sensitive": true,
       "sourceCount": 3,
       "flags": [],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
-      "id": "sarcopenie-perte-force-age",
-      "title": "Je perds du muscle et de la force avec l’âge : est-ce normal ?",
-      "category": "Seniors",
-      "revision": "bc50daa6d9a1912dc2623ae2114ea5741ae368576f23019428f0b31f8e37eb52",
-      "historicalDate": "2026-09-01",
-      "deadline": "2026-12-01",
-      "sensitive": false,
-      "sourceCount": 2,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
@@ -7733,6 +7715,22 @@
       "deadline": "2027-03-14",
       "sensitive": false,
       "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "sarcopenie-perte-force-age",
+      "title": "Pourquoi perd-on du muscle en vieillissant, même sans perdre de poids ?",
+      "category": "Seniors",
+      "revision": "17c2080472445f52e5be4b511a68be64f55f587d43a4789faf3bca81d12b06ed",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
+      "sourceCount": 5,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
