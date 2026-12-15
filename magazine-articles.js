@@ -7354,5 +7354,36 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "ipp-long-cours-omeprazole",
     "version": "96d09fc0541fb123a729afce949d0c265443671c14c839759d0f66946382837f"
+  },
+  {
+    "id": "mag-creatine-1512-v1",
+    "url": "article-creatine-apres-50-ans-bien-vieillir.html",
+    "title": "Après le collagène, place à la créatine : faut-il vraiment en prendre après 50 ans ?",
+    "format": "article",
+    "category": "Prévention",
+    "theme": "Nutrition, ménopause et vieillissement",
+    "date": "2026-12-15",
+    "status": "PUBLISHED",
+    "excerpt": "Faut-il prendre de la créatine après 50 ans ou après la ménopause ? Force musculaire, mémoire, ostéoporose, reins : MACASANTÉ fait le point sur les preuves scientifiques.",
+    "image": "mag-creatine-renforcement-1512.webp",
+    "imageAlt": "Une femme d’une cinquantaine d’années effectue un exercice de renforcement avec deux haltères.",
+    "keywords": [
+      "Créatine",
+      "créatine après 50 ans",
+      "créatine ménopause",
+      "créatine femme",
+      "créatine monohydrate",
+      "sarcopénie",
+      "masse musculaire",
+      "longévité",
+      "vieillissement",
+      "mémoire",
+      "ostéoporose",
+      "créatinine",
+      "fonction rénale."
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "creatine-apres-50-ans-muscles",
+    "version": "1a91f22519abb82f56bd73243d92e9de5b9c2db5180a53714f1ae38a7edb2e99"
   }
 ];
