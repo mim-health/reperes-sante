@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "asOf": "2026-12-15",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 444,
-  "overdue": 200,
+  "count": 447,
+  "overdue": 199,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -570,16 +570,14 @@
     },
     {
       "id": "sang-dans-urines-hematurie",
-      "title": "J’ai du sang dans les urines : est-ce forcément grave ?",
+      "title": "Du sang dans les urines, même une seule fois : faut-il rechercher un cancer ?",
       "category": "Digestion & urinaire",
-      "revision": "3b584a995d265aa1f6fb8b199f7924edffaaf47677bc4dfd27610f88de2ec7dd",
-      "historicalDate": "2026-09-01",
-      "deadline": "2026-12-01",
-      "sensitive": false,
-      "sourceCount": 2,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
+      "revision": "edb1d21b3a3c4c86b02849de8a6be7ba921e84ebd295717d42b748383f40af31",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": true,
+      "sourceCount": 5,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
@@ -6940,13 +6938,13 @@
     },
     {
       "id": "psa-depistage-prostate",
-      "title": "Faut-il doser le PSA pour dépister le cancer de la prostate ?",
-      "category": "Santé au quotidien",
-      "revision": "f76acd7550ca5164bb5ed288a7f406f5e1bc28225829458b687efa3ebc2450af",
-      "historicalDate": "2026-11-25",
-      "deadline": "2027-02-25",
+      "title": "Cancer de la prostate : faut-il se faire dépister après 50 ans ?",
+      "category": "Digestion & urinaire",
+      "revision": "fe141a8402f9d9b9c48da9663459b924443f73652d07703ded3d4f652758abdd",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
       "sensitive": true,
-      "sourceCount": 3,
+      "sourceCount": 4,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -7625,6 +7623,54 @@
       "deadline": "2027-02-24",
       "sensitive": false,
       "sourceCount": 6,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "psa-eleve-cancer-prostate",
+      "title": "Mon PSA est élevé, est-ce forcément un cancer de la prostate ?",
+      "category": "Digestion & urinaire",
+      "revision": "52344814ddce07750523a8c96e9ad7f29a3f378342f57c171b9f3c0237fc5014",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": true,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "kyste-renal-echographie",
+      "title": "On m'a découvert un kyste au rein à l'échographie, est-ce grave ?",
+      "category": "Digestion & urinaire",
+      "revision": "2d5d3ff9d255146f41ad72a734a999dd20267b83928e3b51009e602dba28b7d9",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": true,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "boule-testicule",
+      "title": "Une boule sur un testicule, faut-il s'inquiéter ?",
+      "category": "Digestion & urinaire",
+      "revision": "b5a031a976b46b2625ab45094e77381b5a42fe15c15d3d88a3d0e1761d99a910",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": true,
+      "sourceCount": 4,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
