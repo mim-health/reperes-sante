@@ -1,0 +1,297 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-1512-v2",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "omeprazole-carence-vitamine-b12",
+          "title": "L'oméprazole peut-il provoquer une carence en vitamine B12 ?",
+          "category": "Digestion & urinaire",
+          "keywords": "oméprazole, pantoprazole, IPP, vitamine B12, carence, anémie, absorption, vieillissement, metformine.",
+          "answer": "La prise prolongée d'oméprazole peut contribuer à une diminution de l'absorption de la vitamine B12 présente dans les aliments.\n\nCependant, toutes les personnes prenant ce médicament ne développent pas de carence.\n\nLe risque dépend notamment de la durée du traitement, de l'âge, de l'alimentation et de l'existence d'autres facteurs favorisant une mauvaise absorption de cette vitamine.\n\nUn dosage sanguin systématique n'est pas nécessaire chez tous les patients.",
+          "sources": [
+            {
+              "label": "Lam JR et al. Proton pump inhibitor and histamine 2 receptor antagonist use and vitamin B12 deficiency. JAMA. 2013;310(22):2435-2442.",
+              "url": "https://doi.org/10.1001/jama.2013.280490"
+            },
+            {
+              "label": "NICE. Vitamin B12 deficiency in over 16s: diagnosis and management. NG239. 2024.",
+              "url": "https://www.nice.org.uk/guidance/ng239"
+            },
+            {
+              "label": "Katz PO et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. 2022.",
+              "url": "https://doi.org/10.14309/ajg.0000000000001538"
+            },
+            {
+              "label": "À lire aussi — Les IPP au long cours sont-ils dangereux ?",
+              "url": "https://macasante.fr/fiches-seo/ipp-long-cours-omeprazole.html"
+            },
+            {
+              "label": "À lire aussi — Oméprazole, pantoprazole : peut-on arrêter un médicament contre l’acidité ?",
+              "url": "https://macasante.fr/fiches-seo/arreter-omeprazole-pantoprazole-ipp.html"
+            }
+          ],
+          "nextAuditAt": "2027-03-15",
+          "detail": "À quoi sert la vitamine B12 ?\n\nLa vitamine B12 intervient dans la fabrication des globules rouges, le fonctionnement du système nerveux et la synthèse de l'ADN.\n\nElle est principalement apportée par les aliments d'origine animale : viande, poisson, œufs et produits laitiers.\n\nL'organisme dispose de réserves, notamment dans le foie, ce qui explique qu'une carence puisse apparaître progressivement.\n\nPourquoi l'oméprazole peut-il modifier son absorption ?\n\nDans les aliments, la vitamine B12 est généralement liée à des protéines.\n\nL'acidité gastrique et les enzymes digestives contribuent à la libérer avant son absorption intestinale.\n\nEn diminuant durablement la production d'acide, les inhibiteurs de la pompe à protons peuvent perturber cette première étape.\n\nQue montrent les études scientifiques ?\n\nUne grande étude observationnelle publiée dans le JAMA en 2013 a comparé plus de 25 000 personnes présentant une carence en vitamine B12 à des personnes sans carence diagnostiquée.\n\nLa prise d'IPP pendant au moins deux ans était associée à une probabilité plus élevée de carence, avec un odds ratio de 1,65.\n\nCe résultat indique une association statistique. Il ne signifie pas que 65 % des utilisateurs développeront une carence, ni que le médicament en est toujours directement responsable.\n\nQuelles personnes sont particulièrement concernées ?\n\nLa vigilance est notamment pertinente chez les personnes âgées, celles ayant une alimentation pauvre en vitamine B12, les patients traités par metformine ou présentant une maladie digestive susceptible d'altérer son absorption.\n\nPlusieurs facteurs peuvent se cumuler.\n\nQuels symptômes peuvent évoquer une carence ?\n\nUne carence peut notamment se manifester par :\n\n• Une fatigue inhabituelle.\n• Une anémie.\n• Des fourmillements.\n• Une diminution de la sensibilité des pieds.\n• Des troubles de l'équilibre.\n• Des difficultés cognitives.\n\nLes manifestations neurologiques peuvent parfois apparaître sans anémie.\n\nCes symptômes ne sont toutefois pas spécifiques d'une carence en vitamine B12.",
+          "usefulInfo": "Faut-il prendre systématiquement des compléments ?\n\nNon. La supplémentation doit être adaptée au risque individuel et, lorsque cela est nécessaire, aux résultats du bilan biologique.\n\nUne carence confirmée nécessite également d'en rechercher la cause, sans attribuer automatiquement celle-ci à l'oméprazole.",
+          "watch": "À retenir\n\nL'oméprazole peut constituer un facteur favorisant une carence en vitamine B12, mais il ne justifie pas une supplémentation systématique ni un arrêt automatique du traitement.\n\nNiveau de preuve : mécanisme physiologique plausible, études observationnelles et recommandations cliniques. Le risque individuel absolu reste difficile à quantifier."
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "omeprazole-hypomagnesemie",
+          "title": "Faut-il surveiller son magnésium lorsqu'on prend de l'oméprazole ?",
+          "category": "Digestion & urinaire",
+          "keywords": "oméprazole, IPP, magnésium, hypomagnésémie, crampes, palpitations, diurétiques, effets indésirables.",
+          "answer": "Les inhibiteurs de la pompe à protons peuvent, dans de rares situations, provoquer une diminution importante du magnésium sanguin.\n\nCet effet indésirable concerne principalement les traitements prolongés.\n\nUne surveillance biologique peut être pertinente chez certains patients, notamment lorsqu'ils prennent également des médicaments susceptibles de diminuer le magnésium.",
+          "sources": [
+            {
+              "label": "FDA. Drug Safety Communication: Low magnesium levels can be associated with long-term use of proton pump inhibitors.",
+              "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-low-magnesium-levels-can-be-associated-long-term-use-proton-pump"
+            },
+            {
+              "label": "Gommers LMM et al. Mechanisms of proton pump inhibitor-induced hypomagnesemia. Acta Physiologica. 2022.",
+              "url": "https://doi.org/10.1111/apha.13846"
+            },
+            {
+              "label": "MHRA — Proton pump inhibitors in long-term use, reports of hypomagnesaemia",
+              "url": "https://www.gov.uk/drug-safety-update/proton-pump-inhibitors-in-long-term-use-reports-of-hypomagnesaemia"
+            },
+            {
+              "label": "À lire aussi — Les IPP au long cours sont-ils dangereux ?",
+              "url": "https://macasante.fr/fiches-seo/ipp-long-cours-omeprazole.html"
+            },
+            {
+              "label": "À lire aussi — Magnésium : fatigue, stress et crampes, faut-il en prendre ?",
+              "url": "https://macasante.fr/fiches-seo/magnesium-sante.html"
+            }
+          ],
+          "nextAuditAt": "2027-03-15",
+          "detail": "Pourquoi le magnésium est-il indispensable ?\n\nLe magnésium participe au fonctionnement des muscles, du système nerveux et du cœur.\n\nIl intervient également dans de nombreuses réactions enzymatiques nécessaires au fonctionnement des cellules.\n\nUne diminution importante du magnésium sanguin, appelée hypomagnésémie, peut donc avoir des conséquences médicales.\n\nComment les IPP peuvent-ils diminuer le magnésium ?\n\nLes données disponibles suggèrent principalement une perturbation de son absorption intestinale.\n\nLes mécanismes précis restent imparfaitement compris.\n\nContrairement à certains diurétiques, qui peuvent augmenter les pertes urinaires, les IPP semblent principalement agir sur la quantité de magnésium absorbée par l'intestin.\n\nAprès combien de temps ce risque apparaît-il ?\n\nDes cas ont été rapportés après quelques mois de traitement, mais la majorité des cas décrits dans les documents réglementaires concernent des traitements d'au moins un an.\n\nIl ne s'agit pas d'une complication systématique des traitements prolongés.\n\nQuels symptômes peuvent apparaître ?\n\nUne hypomagnésémie peut être asymptomatique ou provoquer :\n\n• Des crampes.\n• Des tremblements.\n• Une faiblesse musculaire.\n• Des palpitations.\n\nLes formes sévères peuvent entraîner des troubles du rythme cardiaque ou des convulsions.\n\nUne diminution du potassium ou du calcium sanguin peut également être associée.\n\nQui doit être particulièrement surveillé ?\n\nUne surveillance peut notamment être discutée chez les patients présentant :\n\n• Un traitement prolongé par IPP associé à certains diurétiques.\n• Des antécédents d'hypomagnésémie.\n• Des pertes digestives chroniques.\n• Un traitement par digoxine.\n• Des symptômes compatibles avec un trouble électrolytique.\n\nFaut-il prendre du magnésium en prévention ?\n\nUne supplémentation systématique n'est pas justifiée chez tous les utilisateurs d'IPP.\n\nDans certaines hypomagnésémies induites par ces médicaments, la supplémentation seule peut être insuffisante et une modification du traitement doit être envisagée médicalement.",
+          "usefulInfo": "Quand consulter ?\n\nDes crampes persistantes, une faiblesse inhabituelle ou des palpitations répétées justifient une consultation.\n\nEn cas de malaise grave, de perte de connaissance ou de convulsion, appelez le 15.",
+          "watch": "À retenir\n\nLe manque de magnésium sous IPP est un effet indésirable reconnu, mais rare. La surveillance doit être adaptée aux facteurs de risque du patient.\n\nNiveau de preuve : pharmacovigilance, données mécanistiques et études observationnelles. La fréquence exacte varie selon les populations étudiées."
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "helicobacter-pylori-diagnostic-prevention",
+          "title": "Helicobacter pylori : faut-il rechercher cette bactérie lorsqu'on souffre de l'estomac ?",
+          "category": "Digestion & urinaire",
+          "keywords": "Helicobacter pylori, bactérie, estomac, gastrite, ulcère, cancer gastrique, test respiratoire, gastroscopie, antibiotiques.",
+          "answer": "Helicobacter pylori est une bactérie capable de coloniser durablement la muqueuse de l'estomac.\n\nElle peut provoquer une gastrite chronique, favoriser l'apparition d'un ulcère et augmenter le risque de cancer gastrique.\n\nSa recherche est indiquée dans certaines situations médicales, mais toutes les douleurs d'estomac ne sont pas liées à cette infection.",
+          "sources": [
+            {
+              "label": "HAS. Diagnostic de l'infection à Helicobacter pylori chez l'adulte. 2017.",
+              "url": "https://www.has-sante.fr/jcms/c_2774280/fr/helicobacter-fiche-pertinence-diagnostic"
+            },
+            {
+              "label": "HAS. Traitement de l'infection par Helicobacter pylori chez l'adulte : traitement guidé. Actualisation du 13 mai 2025.",
+              "url": "https://www.has-sante.fr/jcms/p_3282789/fr/choix-et-durees-d-antibiotherapies-traitement-guide-de-l-infection-par-helicobacter-pylori-chez-l-adulte"
+            },
+            {
+              "label": "HAS. Traitement de l'infection par Helicobacter pylori chez l'adulte : traitement probabiliste. Actualisation du 13 mai 2025.",
+              "url": "https://www.has-sante.fr/jcms/p_3282793/"
+            },
+            {
+              "label": "Malfertheiner P et al. Management of Helicobacter pylori infection: the Maastricht VI/Florence consensus report. Gut. 2022.",
+              "url": "https://doi.org/10.1136/gutjnl-2022-327745"
+            },
+            {
+              "label": "Centre national de référence des Campylobacters et Hélicobacters :",
+              "url": "https://www.cnrch.fr/"
+            },
+            {
+              "label": "À lire aussi — Helicobacter pylori — Le Mag",
+              "url": "https://macasante.fr/article-helicobacter-pylori.html"
+            }
+          ],
+          "nextAuditAt": "2027-03-15",
+          "detail": "Comment une bactérie peut-elle survivre dans l'estomac ?\n\nHelicobacter pylori possède notamment une enzyme appelée uréase, qui lui permet de modifier localement son environnement acide.\n\nElle peut ainsi survivre dans le mucus gastrique et provoquer une réaction inflammatoire persistante.\n\nL'infection est souvent acquise pendant l'enfance et peut persister pendant plusieurs décennies en l'absence de traitement.\n\nPeut-on être infecté sans avoir mal à l'estomac ?\n\nOui. De nombreuses personnes infectées ne présentent aucun symptôme particulier.\n\nL'absence de douleur n'exclut donc pas une infection.\n\nInversement, des brûlures ou des douleurs gastriques ne prouvent pas la présence de la bactérie.\n\nQuelles complications peut-elle provoquer ?\n\nL'infection chronique peut favoriser :\n\n• Une gastrite chronique.\n• Un ulcère gastrique ou duodénal.\n• Une atrophie de la muqueuse gastrique.\n• Une métaplasie intestinale.\n• Un cancer gastrique.\n• Plus rarement, un lymphome gastrique du MALT.\n\nCes complications ne sont pas systématiques.\n\nDans quelles situations faut-il rechercher Helicobacter pylori ?\n\nLa recherche peut notamment être indiquée devant un ulcère gastroduodénal, des symptômes dyspeptiques chroniques selon le bilan, certaines carences inexpliquées en fer ou en vitamine B12, ou des antécédents familiaux de cancer gastrique au premier degré.\n\nD'autres indications existent dans des situations médicales particulières.\n\nComment savoir si l'on est infecté ?\n\n• Test respiratoire à l'urée — Recherche indirecte d'une infection active\n• Analyse des selles — Détection d'antigènes bactériens\n• Sérologie — Recherche d'anticorps\n• Gastroscopie avec biopsies — Recherche de la bactérie et de lésions gastriques\n\nLe choix dépend des symptômes, de l'âge, des facteurs de risque et des recommandations françaises.\n\nUne sérologie positive ne permet pas toujours de distinguer une infection active d'une infection ancienne.\n\nPourquoi l'oméprazole peut-il fausser certains examens ?\n\nLes IPP peuvent réduire temporairement la quantité de bactéries détectables et favoriser des résultats faussement négatifs.\n\nUne interruption temporaire peut être nécessaire avant certains tests, selon les instructions médicales.\n\nComment traite-t-on l'infection ?\n\nLe traitement repose sur une association de médicaments comprenant un IPP et plusieurs agents antibactériens.\n\nLe choix dépend notamment des résistances bactériennes, des traitements antérieurs et des éventuelles allergies.\n\nL'efficacité doit être contrôlée après le traitement, généralement par un test respiratoire réalisé au moins quatre semaines après les antibiotiques et deux semaines après les IPP.",
+          "usefulInfo": "Peut-on prévenir un cancer de l'estomac en traitant cette bactérie ?\n\nL'éradication d'Helicobacter pylori réduit le risque de cancer gastrique, sans le supprimer complètement.\n\nLe bénéfice préventif est particulièrement important lorsque l'infection est identifiée avant l'apparition de lésions précancéreuses avancées.\n\nCertains patients doivent continuer à bénéficier d'une surveillance endoscopique malgré l'éradication.",
+          "watch": "À retenir\n\nHelicobacter pylori n'est pas seulement une cause de douleurs gastriques. Sa recherche et son traitement peuvent avoir un véritable intérêt préventif.\n\nNiveau de preuve : recommandations nationales et internationales, essais thérapeutiques et données de prévention du cancer gastrique."
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "omeprazole-osteoporose-fractures",
+          "title": "L'oméprazole fragilise-t-il réellement les os ?",
+          "category": "Digestion & urinaire",
+          "keywords": "oméprazole, IPP, ostéoporose, fracture, calcium, vitamine D, ménopause, vieillissement.",
+          "answer": "Prendre de l'oméprazole pendant plusieurs années augmente-t-il le risque d'ostéoporose ou de fracture du col du fémur ?",
+          "sources": [
+            {
+              "label": "Moayyedi P et al. Safety of Proton Pump Inhibitors Based on a Large, Multi-Year, Randomized Trial of Patients Receiving Rivaroxaban or Aspirin. Gastroenterology. 2019.",
+              "url": "https://doi.org/10.1053/j.gastro.2019.05.056"
+            },
+            {
+              "label": "Nassar Y, Richter S. Proton-pump Inhibitor Use and Fracture Risk: An Updated Systematic Review and Meta-analysis. 2018.",
+              "url": "https://doi.org/10.11005/jbm.2018.25.3.141"
+            },
+            {
+              "label": "Katz PO et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. 2022.",
+              "url": "https://doi.org/10.14309/ajg.0000000000001538"
+            }
+          ],
+          "nextAuditAt": "2027-03-15",
+          "html": "<article><h1>L'oméprazole fragilise-t-il réellement les os ?</h1>\n<p>Prendre de l'oméprazole pendant plusieurs années augmente-t-il le risque d'ostéoporose ou de fracture du col du fémur ?</p>\n<p>Cette question est particulièrement importante après 50 ans, lorsque le risque de fragilité osseuse commence à augmenter.</p>\n<p>Mais les résultats scientifiques sont plus nuancés que certains messages diffusés sur Internet.</p>\n<h2>Pourquoi les chercheurs se sont-ils intéressés aux os ?</h2>\n<p>L'acidité gastrique intervient dans l'absorption de certains nutriments, notamment de certaines formes de calcium.</p>\n<p>En diminuant durablement cette acidité, les IPP pourraient théoriquement modifier l'absorption du calcium et influencer le métabolisme osseux.</p>\n<p>Plusieurs autres mécanismes ont également été proposés.</p>\n<p>Cependant, l'existence d'un mécanisme biologique plausible ne suffit pas à démontrer qu'un médicament provoque réellement des fractures.</p>\n<h2>Que montrent les études observationnelles ?</h2>\n<p>Plusieurs études ont retrouvé une association entre l'utilisation prolongée des IPP et la survenue de fractures, notamment de la hanche.</p>\n<p>Mais les utilisateurs de ces médicaments sont parfois plus âgés, plus fragiles et davantage exposés à d'autres traitements.</p>\n<p>Il est donc difficile d'isoler précisément la responsabilité de l'IPP.</p>\n<h2>Que montrent les essais randomisés ?</h2>\n<p>Un grand essai clinique publié en 2019 a comparé le pantoprazole à un placebo chez 17 598 participants, avec un suivi médian d'environ trois ans.</p>\n<p>Il n'a pas mis en évidence d'augmentation significative du risque de fracture.</p>\n<p>L'odds ratio était de 0,96, avec un intervalle de confiance à 95 % compris entre 0,79 et 1,17.</p>\n<p>L'intervalle de confiance comprend la valeur 1 : aucune différence statistiquement significative n'a été démontrée.</p>\n<p>Ces résultats sont rassurants, mais ils ne permettent pas d'exclure complètement un effet après dix ou vingt années de traitement.</p>\n<h2>Faut-il réaliser une ostéodensitométrie lorsqu'on prend de l'oméprazole ?</h2>\n<p>Pas systématiquement.</p>\n<p>Les recommandations de l'American College of Gastroenterology ne préconisent pas de surveillance systématique de la densité osseuse chez les patients sous IPP ne présentant pas d'autres facteurs de risque osseux.</p>\n<p>La décision doit surtout tenir compte des facteurs habituels de risque d'ostéoporose : âge, ménopause, antécédents de fracture, corticothérapie prolongée, faible poids et autres maladies associées.</p>\n<h2>Faut-il prendre du calcium ou de la vitamine D ?</h2>\n<p>La prise d'un IPP ne justifie pas automatiquement une supplémentation.</p>\n<p>Il est préférable d'évaluer les apports alimentaires, les facteurs de risque de carence et la situation médicale individuelle.</p>\n<h2>Les véritables leviers de prévention des fractures</h2>\n<p>La prévention de la fragilité osseuse repose notamment sur une activité physique régulière, le renforcement musculaire, la prévention des chutes, des apports nutritionnels suffisants et, lorsqu'il est indiqué, un traitement spécifique de l'ostéoporose.</p>\n<h2>Conclusion</h2>\n<p>L'oméprazole ne doit pas être considéré comme un médicament qui détruit les os.</p>\n<p>Les études observationnelles invitent à la vigilance, tandis que les essais randomisés apportent des éléments rassurants à moyen terme.</p>\n<p>La priorité reste de réévaluer les prescriptions inutiles et de prévenir les fractures en tenant compte de l'ensemble des facteurs de risque.</p><h2>À lire aussi</h2><ul><li><a href=\"https://macasante.fr/fiches-seo/osteoporose-osteodensitometrie-apres-50-ans.html\">Ostéoporose : faut-il faire une ostéodensitométrie après 50 ans ?</a></li></ul><h2>Sources scientifiques</h2><ul><li><a href=\"https://doi.org/10.1053/j.gastro.2019.05.056\">Moayyedi P et al. Safety of Proton Pump Inhibitors Based on a Large, Multi-Year, Randomized Trial of Patients Receiving Rivaroxaban or Aspirin. Gastroenterology. 2019.</a></li><li><a href=\"https://doi.org/10.11005/jbm.2018.25.3.141\">Nassar Y, Richter S. Proton-pump Inhibitor Use and Fracture Risk: An Updated Systematic Review and Meta-analysis. 2018.</a></li><li><a href=\"https://doi.org/10.14309/ajg.0000000000001538\">Katz PO et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. 2022.</a></li></ul><p>Niveau de preuve : études observationnelles, méta-analyse et grand essai randomisé. Incertitude résiduelle concernant les expositions très prolongées.</p></article>",
+          "date": "2026-12-15",
+          "format": "article",
+          "url": "article-omeprazole-osteoporose-fractures.html",
+          "ficheId": "ipp-long-cours-omeprazole",
+          "theme": "Digestion & urinaire",
+          "standalone": true
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "ventre-gonfle-apres-repas-mecanismes",
+          "title": "Pourquoi mon ventre gonfle-t-il après chaque repas ?",
+          "category": "Digestion & urinaire",
+          "keywords": "ventre gonflé, ballonnements, gaz, microbiote, constipation, digestion, FODMAP, hypersensibilité viscérale, diaphragme.",
+          "answer": "Le matin, votre ventre est relativement plat. Après le déjeuner, il commence à gonfler. Le soir, vous avez parfois l'impression d'avoir pris plusieurs kilos.",
+          "sources": [
+            {
+              "label": "Moshiree B, Drossman D, Shaukat A. AGA Clinical Practice Update on Evaluation and Management of Belching, Abdominal Bloating, and Distention: Expert Review. Gastroenterology. 2023;165(3):791-800.e3.",
+              "url": "https://doi.org/10.1053/j.gastro.2023.04.039"
+            }
+          ],
+          "nextAuditAt": "2027-03-15",
+          "html": "<article><h1>Pourquoi mon ventre gonfle-t-il après chaque repas ?</h1>\n<p>Le matin, votre ventre est relativement plat. Après le déjeuner, il commence à gonfler. Le soir, vous avez parfois l'impression d'avoir pris plusieurs kilos.</p>\n<p>Est-ce forcément un excès de gaz ? Une intolérance alimentaire ? Un problème de microbiote ?</p>\n<p>Pas nécessairement.</p>\n<h2>Ballonnement et distension abdominale : deux phénomènes différents</h2>\n<p>Le ballonnement correspond à une sensation de pression, de gonflement ou de tension abdominale.</p>\n<p>La distension correspond à une augmentation visible ou mesurable du volume abdominal.</p>\n<p>Ces deux phénomènes peuvent être associés, mais une personne peut ressentir un ballonnement important sans modification majeure du volume de son abdomen.</p>\n<h2>Pourquoi le ventre peut-il gonfler ?</h2>\n<h3>1. La fermentation intestinale</h3>\n<p>Certaines substances alimentaires sont fermentées par les bactéries intestinales. Cette fermentation produit naturellement des gaz. Elle peut être plus importante avec certains aliments.</p>\n<h3>2. Un ralentissement du transit</h3>\n<p>La constipation peut favoriser une accumulation de matières et une sensation de tension abdominale. Elle peut également gêner l'évacuation des gaz.</p>\n<h3>3. Une hypersensibilité digestive</h3>\n<p>Certaines personnes ressentent davantage les variations normales de volume et de pression dans leur intestin.</p>\n<p>Les symptômes sont réels, même en l'absence d'une production excessive de gaz.</p>\n<h3>4. Une mauvaise coordination musculaire</h3>\n<p>Le diaphragme et les muscles abdominaux peuvent réagir de manière inadaptée au contenu digestif.</p>\n<p>Ce mécanisme, appelé dyssynergie abdomino-phrénique, peut entraîner une distension visible sans augmentation majeure du volume des gaz.</p>\n<h2>Pourquoi le ventre est-il parfois plus gonflé le soir ?</h2>\n<p>Au cours de la journée, l'intestin reçoit des aliments, des liquides et des résidus digestifs.</p>\n<p>Les variations du transit, de la fermentation et de l'activité musculaire peuvent progressivement modifier le volume abdominal.</p>\n<p>Cela ne signifie pas que l'on a accumulé de la graisse au cours de la journée.</p>\n<h2>Faut-il supprimer le gluten ou les produits laitiers ?</h2>\n<p>Pas systématiquement.</p>\n<p>Une intolérance au lactose peut expliquer certains symptômes, mais elle ne concerne pas toutes les personnes souffrant de ballonnements.</p>\n<p>La maladie cœliaque doit être recherchée lorsque la situation clinique le justifie. Il est préférable de ne pas supprimer le gluten avant un éventuel bilan diagnostique.</p>\n<p>Des exclusions alimentaires multiples et prolongées peuvent entraîner des déséquilibres nutritionnels sans résoudre le problème.</p>\n<h2>Les probiotiques sont-ils efficaces ?</h2>\n<p>Les résultats des études sont variables et dépendent notamment des souches utilisées et des populations étudiées.</p>\n<p>L'American Gastroenterological Association ne recommande pas leur utilisation systématique pour traiter les ballonnements et la distension abdominale.</p>\n<p>Il n'existe pas de probiotique universel capable de corriger tous les troubles digestifs.</p>\n<h2>Que peut-on faire concrètement ?</h2>\n<p>Manger plus lentement, identifier les aliments réellement associés aux symptômes, maintenir une activité physique et prendre en charge une éventuelle constipation constituent des premières pistes.</p>\n<p>Dans certaines situations, une adaptation temporaire de l'alimentation, notamment un régime pauvre en FODMAP encadré par un professionnel, peut être proposée.</p>\n<p>Des exercices respiratoires peuvent également être utiles lorsque les mécanismes musculaires participent à la distension.</p>\n<h2>Quand faut-il consulter ?</h2>\n<p>Un ballonnement récent, persistant ou progressivement croissant mérite une évaluation, particulièrement lorsqu'il s'accompagne d'un amaigrissement, de douleurs inhabituelles, de sang dans les selles, d'une modification durable du transit ou d'une satiété précoce.</p>\n<p>Chez une femme, une distension abdominale nouvelle et persistante peut également justifier une évaluation gynécologique.</p>\n<p>Une douleur abdominale intense associée à des vomissements répétés et à un arrêt des selles et des gaz nécessite une évaluation urgente.</p>\n<h2>Conclusion</h2>\n<p>Un ventre gonflé n'est pas forcément un intestin rempli de gaz.</p>\n<p>Comprendre les mécanismes du ballonnement permet d'éviter les régimes inutiles, les compléments alimentaires injustifiés et les traitements inadaptés.</p><h2>À lire aussi</h2><ul></ul><h2>Sources scientifiques</h2><ul><li><a href=\"https://doi.org/10.1053/j.gastro.2023.04.039\">Moshiree B, Drossman D, Shaukat A. AGA Clinical Practice Update on Evaluation and Management of Belching, Abdominal Bloating, and Distention: Expert Review. Gastroenterology. 2023;165(3):791-800.e3.</a></li></ul><p>Niveau de preuve : études physiologiques, essais cliniques et synthèse d'experts. L'efficacité des interventions dépend du mécanisme responsable des symptômes.</p></article>",
+          "date": "2026-12-15",
+          "format": "article",
+          "url": "article-ventre-gonfle-apres-repas-mecanismes.html",
+          "ficheId": "ballonnements-ventre-gonfle",
+          "theme": "Digestion & urinaire",
+          "standalone": true
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "08dcb4773deb95279106bea5bbaa6a24b317f734176ac499549eb7799364cc2f",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-15T13:23:53.244Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-15T13:23:53.335Z",
+      "approval": {
+        "action": "validé",
+        "validator": "Dr Romain BEDDOK",
+        "evidence": "maca-1512-v2 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
+        "validatedAt": "2026-12-15T13:20:26Z",
+        "snapshotHash": "08dcb4773deb95279106bea5bbaa6a24b317f734176ac499549eb7799364cc2f"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "omeprazole-carence-vitamine-b12",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "ded9a4aec4917017789be849f859d8912b749c0ad55e39107cbcde5dd6a0fe01",
+          "url": "fiches-seo/omeprazole-carence-vitamine-b12.html",
+          "version": "16607a34f07a5e1b9b88c8fc4c8b3b471460f2c8b3f78e564c235a5e25525408"
+        },
+        {
+          "kind": "fiche",
+          "id": "omeprazole-hypomagnesemie",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "160cd16711e20a152b42369a82f98349a0a3a657743d05fe108bb549e3a5737c",
+          "url": "fiches-seo/omeprazole-hypomagnesemie.html",
+          "version": "279a8ecb5159b36209ec6d754e21566d6bf656a65472c1aad5370450c8179454"
+        },
+        {
+          "kind": "fiche",
+          "id": "helicobacter-pylori-diagnostic-prevention",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "4eaddcfe55b6c49dec52ad1f7168d22e026e3ff0b01ba1a11383474c699ef88f",
+          "url": "fiches-seo/helicobacter-pylori-diagnostic-prevention.html",
+          "version": "3f90268565c33de84a1b7f926c83c2cd6e0225131506cc0c94cdeeffd1b9f122"
+        },
+        {
+          "kind": "magazine",
+          "id": "omeprazole-osteoporose-fractures",
+          "assistantPolicy": null,
+          "ficheId": "ipp-long-cours-omeprazole",
+          "textHash": null,
+          "url": "article-omeprazole-osteoporose-fractures.html",
+          "version": "b4d482bcf71aeb7b014a871883c43756325baaa91b606dbb40143cc463a41ccf"
+        },
+        {
+          "kind": "magazine",
+          "id": "ventre-gonfle-apres-repas-mecanismes",
+          "assistantPolicy": null,
+          "ficheId": "ballonnements-ventre-gonfle",
+          "textHash": null,
+          "url": "article-ventre-gonfle-apres-repas-mecanismes.html",
+          "version": "6f430906090356940848cfc007f39a6a773257cfd54bdddb17e96ea0066b8da9"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "action": "validé",
+    "validator": "Dr Romain BEDDOK",
+    "evidence": "maca-1512-v2 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
+    "validatedAt": "2026-12-15T13:20:26Z",
+    "snapshotHash": "08dcb4773deb95279106bea5bbaa6a24b317f734176ac499549eb7799364cc2f"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "omeprazole-carence-vitamine-b12",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "ded9a4aec4917017789be849f859d8912b749c0ad55e39107cbcde5dd6a0fe01",
+      "url": "fiches-seo/omeprazole-carence-vitamine-b12.html",
+      "version": "16607a34f07a5e1b9b88c8fc4c8b3b471460f2c8b3f78e564c235a5e25525408"
+    },
+    {
+      "kind": "fiche",
+      "id": "omeprazole-hypomagnesemie",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "160cd16711e20a152b42369a82f98349a0a3a657743d05fe108bb549e3a5737c",
+      "url": "fiches-seo/omeprazole-hypomagnesemie.html",
+      "version": "279a8ecb5159b36209ec6d754e21566d6bf656a65472c1aad5370450c8179454"
+    },
+    {
+      "kind": "fiche",
+      "id": "helicobacter-pylori-diagnostic-prevention",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "4eaddcfe55b6c49dec52ad1f7168d22e026e3ff0b01ba1a11383474c699ef88f",
+      "url": "fiches-seo/helicobacter-pylori-diagnostic-prevention.html",
+      "version": "3f90268565c33de84a1b7f926c83c2cd6e0225131506cc0c94cdeeffd1b9f122"
+    },
+    {
+      "kind": "magazine",
+      "id": "omeprazole-osteoporose-fractures",
+      "assistantPolicy": null,
+      "ficheId": "ipp-long-cours-omeprazole",
+      "textHash": null,
+      "url": "article-omeprazole-osteoporose-fractures.html",
+      "version": "b4d482bcf71aeb7b014a871883c43756325baaa91b606dbb40143cc463a41ccf"
+    },
+    {
+      "kind": "magazine",
+      "id": "ventre-gonfle-apres-repas-mecanismes",
+      "assistantPolicy": null,
+      "ficheId": "ballonnements-ventre-gonfle",
+      "textHash": null,
+      "url": "article-ventre-gonfle-apres-repas-mecanismes.html",
+      "version": "6f430906090356940848cfc007f39a6a773257cfd54bdddb17e96ea0066b8da9"
+    }
+  ]
+}

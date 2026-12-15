@@ -13455,6 +13455,146 @@
         "contentHash": "3e806e1ed8d773a9d31f69932efd1fcc2bcda9ef3f8e8467b59a761dfc305baa",
         "snapshotHash": "ed00c225ff2f5e2dc28c9bbc2ff839d346978ee5b24849d37f9fb8271f4119af"
       }
+    },
+    {
+      "id": "omeprazole-osteoporose-fractures",
+      "title": "L'oméprazole fragilise-t-il réellement les os ?",
+      "category": "Digestion & urinaire",
+      "keywords": "oméprazole, IPP, ostéoporose, fracture, calcium, vitamine D, ménopause, vieillissement.",
+      "answer": "Prendre de l'oméprazole pendant plusieurs années augmente-t-il le risque d'ostéoporose ou de fracture du col du fémur ?",
+      "sources": [
+        {
+          "label": "Moayyedi P et al. Safety of Proton Pump Inhibitors Based on a Large, Multi-Year, Randomized Trial of Patients Receiving Rivaroxaban or Aspirin. Gastroenterology. 2019.",
+          "url": "https://doi.org/10.1053/j.gastro.2019.05.056"
+        },
+        {
+          "label": "Nassar Y, Richter S. Proton-pump Inhibitor Use and Fracture Risk: An Updated Systematic Review and Meta-analysis. 2018.",
+          "url": "https://doi.org/10.11005/jbm.2018.25.3.141"
+        },
+        {
+          "label": "Katz PO et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. 2022.",
+          "url": "https://doi.org/10.14309/ajg.0000000000001538"
+        }
+      ],
+      "nextAuditAt": "2027-03-15",
+      "html": "<article><h1>L'oméprazole fragilise-t-il réellement les os ?</h1>\n<p>Prendre de l'oméprazole pendant plusieurs années augmente-t-il le risque d'ostéoporose ou de fracture du col du fémur ?</p>\n<p>Cette question est particulièrement importante après 50 ans, lorsque le risque de fragilité osseuse commence à augmenter.</p>\n<p>Mais les résultats scientifiques sont plus nuancés que certains messages diffusés sur Internet.</p>\n<h2>Pourquoi les chercheurs se sont-ils intéressés aux os ?</h2>\n<p>L'acidité gastrique intervient dans l'absorption de certains nutriments, notamment de certaines formes de calcium.</p>\n<p>En diminuant durablement cette acidité, les IPP pourraient théoriquement modifier l'absorption du calcium et influencer le métabolisme osseux.</p>\n<p>Plusieurs autres mécanismes ont également été proposés.</p>\n<p>Cependant, l'existence d'un mécanisme biologique plausible ne suffit pas à démontrer qu'un médicament provoque réellement des fractures.</p>\n<h2>Que montrent les études observationnelles ?</h2>\n<p>Plusieurs études ont retrouvé une association entre l'utilisation prolongée des IPP et la survenue de fractures, notamment de la hanche.</p>\n<p>Mais les utilisateurs de ces médicaments sont parfois plus âgés, plus fragiles et davantage exposés à d'autres traitements.</p>\n<p>Il est donc difficile d'isoler précisément la responsabilité de l'IPP.</p>\n<h2>Que montrent les essais randomisés ?</h2>\n<p>Un grand essai clinique publié en 2019 a comparé le pantoprazole à un placebo chez 17 598 participants, avec un suivi médian d'environ trois ans.</p>\n<p>Il n'a pas mis en évidence d'augmentation significative du risque de fracture.</p>\n<p>L'odds ratio était de 0,96, avec un intervalle de confiance à 95 % compris entre 0,79 et 1,17.</p>\n<p>L'intervalle de confiance comprend la valeur 1 : aucune différence statistiquement significative n'a été démontrée.</p>\n<p>Ces résultats sont rassurants, mais ils ne permettent pas d'exclure complètement un effet après dix ou vingt années de traitement.</p>\n<h2>Faut-il réaliser une ostéodensitométrie lorsqu'on prend de l'oméprazole ?</h2>\n<p>Pas systématiquement.</p>\n<p>Les recommandations de l'American College of Gastroenterology ne préconisent pas de surveillance systématique de la densité osseuse chez les patients sous IPP ne présentant pas d'autres facteurs de risque osseux.</p>\n<p>La décision doit surtout tenir compte des facteurs habituels de risque d'ostéoporose : âge, ménopause, antécédents de fracture, corticothérapie prolongée, faible poids et autres maladies associées.</p>\n<h2>Faut-il prendre du calcium ou de la vitamine D ?</h2>\n<p>La prise d'un IPP ne justifie pas automatiquement une supplémentation.</p>\n<p>Il est préférable d'évaluer les apports alimentaires, les facteurs de risque de carence et la situation médicale individuelle.</p>\n<h2>Les véritables leviers de prévention des fractures</h2>\n<p>La prévention de la fragilité osseuse repose notamment sur une activité physique régulière, le renforcement musculaire, la prévention des chutes, des apports nutritionnels suffisants et, lorsqu'il est indiqué, un traitement spécifique de l'ostéoporose.</p>\n<h2>Conclusion</h2>\n<p>L'oméprazole ne doit pas être considéré comme un médicament qui détruit les os.</p>\n<p>Les études observationnelles invitent à la vigilance, tandis que les essais randomisés apportent des éléments rassurants à moyen terme.</p>\n<p>La priorité reste de réévaluer les prescriptions inutiles et de prévenir les fractures en tenant compte de l'ensemble des facteurs de risque.</p><h2>À lire aussi</h2><ul><li><a href=\"https://macasante.fr/fiches-seo/osteoporose-osteodensitometrie-apres-50-ans.html\">Ostéoporose : faut-il faire une ostéodensitométrie après 50 ans ?</a></li></ul><h2>Sources scientifiques</h2><ul><li><a href=\"https://doi.org/10.1053/j.gastro.2019.05.056\">Moayyedi P et al. Safety of Proton Pump Inhibitors Based on a Large, Multi-Year, Randomized Trial of Patients Receiving Rivaroxaban or Aspirin. Gastroenterology. 2019.</a></li><li><a href=\"https://doi.org/10.11005/jbm.2018.25.3.141\">Nassar Y, Richter S. Proton-pump Inhibitor Use and Fracture Risk: An Updated Systematic Review and Meta-analysis. 2018.</a></li><li><a href=\"https://doi.org/10.14309/ajg.0000000000001538\">Katz PO et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. 2022.</a></li></ul><p>Niveau de preuve : études observationnelles, méta-analyse et grand essai randomisé. Incertitude résiduelle concernant les expositions très prolongées.</p></article>",
+      "date": "2026-12-15",
+      "format": "article",
+      "url": "article-omeprazole-osteoporose-fractures.html",
+      "ficheId": "ipp-long-cours-omeprazole",
+      "theme": "Digestion & urinaire",
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-15T13:20:26Z",
+        "evidence": "maca-1512-v2 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
+        "contentHash": "b4d482bcf71aeb7b014a871883c43756325baaa91b606dbb40143cc463a41ccf",
+        "snapshotHash": "08dcb4773deb95279106bea5bbaa6a24b317f734176ac499549eb7799364cc2f"
+      }
+    },
+    {
+      "id": "ventre-gonfle-apres-repas-mecanismes",
+      "title": "Pourquoi mon ventre gonfle-t-il après chaque repas ?",
+      "category": "Digestion & urinaire",
+      "keywords": "ventre gonflé, ballonnements, gaz, microbiote, constipation, digestion, FODMAP, hypersensibilité viscérale, diaphragme.",
+      "answer": "Le matin, votre ventre est relativement plat. Après le déjeuner, il commence à gonfler. Le soir, vous avez parfois l'impression d'avoir pris plusieurs kilos.",
+      "sources": [
+        {
+          "label": "Moshiree B, Drossman D, Shaukat A. AGA Clinical Practice Update on Evaluation and Management of Belching, Abdominal Bloating, and Distention: Expert Review. Gastroenterology. 2023;165(3):791-800.e3.",
+          "url": "https://doi.org/10.1053/j.gastro.2023.04.039"
+        }
+      ],
+      "nextAuditAt": "2027-03-15",
+      "html": "<article><h1>Pourquoi mon ventre gonfle-t-il après chaque repas ?</h1>\n<p>Le matin, votre ventre est relativement plat. Après le déjeuner, il commence à gonfler. Le soir, vous avez parfois l'impression d'avoir pris plusieurs kilos.</p>\n<p>Est-ce forcément un excès de gaz ? Une intolérance alimentaire ? Un problème de microbiote ?</p>\n<p>Pas nécessairement.</p>\n<h2>Ballonnement et distension abdominale : deux phénomènes différents</h2>\n<p>Le ballonnement correspond à une sensation de pression, de gonflement ou de tension abdominale.</p>\n<p>La distension correspond à une augmentation visible ou mesurable du volume abdominal.</p>\n<p>Ces deux phénomènes peuvent être associés, mais une personne peut ressentir un ballonnement important sans modification majeure du volume de son abdomen.</p>\n<h2>Pourquoi le ventre peut-il gonfler ?</h2>\n<h3>1. La fermentation intestinale</h3>\n<p>Certaines substances alimentaires sont fermentées par les bactéries intestinales. Cette fermentation produit naturellement des gaz. Elle peut être plus importante avec certains aliments.</p>\n<h3>2. Un ralentissement du transit</h3>\n<p>La constipation peut favoriser une accumulation de matières et une sensation de tension abdominale. Elle peut également gêner l'évacuation des gaz.</p>\n<h3>3. Une hypersensibilité digestive</h3>\n<p>Certaines personnes ressentent davantage les variations normales de volume et de pression dans leur intestin.</p>\n<p>Les symptômes sont réels, même en l'absence d'une production excessive de gaz.</p>\n<h3>4. Une mauvaise coordination musculaire</h3>\n<p>Le diaphragme et les muscles abdominaux peuvent réagir de manière inadaptée au contenu digestif.</p>\n<p>Ce mécanisme, appelé dyssynergie abdomino-phrénique, peut entraîner une distension visible sans augmentation majeure du volume des gaz.</p>\n<h2>Pourquoi le ventre est-il parfois plus gonflé le soir ?</h2>\n<p>Au cours de la journée, l'intestin reçoit des aliments, des liquides et des résidus digestifs.</p>\n<p>Les variations du transit, de la fermentation et de l'activité musculaire peuvent progressivement modifier le volume abdominal.</p>\n<p>Cela ne signifie pas que l'on a accumulé de la graisse au cours de la journée.</p>\n<h2>Faut-il supprimer le gluten ou les produits laitiers ?</h2>\n<p>Pas systématiquement.</p>\n<p>Une intolérance au lactose peut expliquer certains symptômes, mais elle ne concerne pas toutes les personnes souffrant de ballonnements.</p>\n<p>La maladie cœliaque doit être recherchée lorsque la situation clinique le justifie. Il est préférable de ne pas supprimer le gluten avant un éventuel bilan diagnostique.</p>\n<p>Des exclusions alimentaires multiples et prolongées peuvent entraîner des déséquilibres nutritionnels sans résoudre le problème.</p>\n<h2>Les probiotiques sont-ils efficaces ?</h2>\n<p>Les résultats des études sont variables et dépendent notamment des souches utilisées et des populations étudiées.</p>\n<p>L'American Gastroenterological Association ne recommande pas leur utilisation systématique pour traiter les ballonnements et la distension abdominale.</p>\n<p>Il n'existe pas de probiotique universel capable de corriger tous les troubles digestifs.</p>\n<h2>Que peut-on faire concrètement ?</h2>\n<p>Manger plus lentement, identifier les aliments réellement associés aux symptômes, maintenir une activité physique et prendre en charge une éventuelle constipation constituent des premières pistes.</p>\n<p>Dans certaines situations, une adaptation temporaire de l'alimentation, notamment un régime pauvre en FODMAP encadré par un professionnel, peut être proposée.</p>\n<p>Des exercices respiratoires peuvent également être utiles lorsque les mécanismes musculaires participent à la distension.</p>\n<h2>Quand faut-il consulter ?</h2>\n<p>Un ballonnement récent, persistant ou progressivement croissant mérite une évaluation, particulièrement lorsqu'il s'accompagne d'un amaigrissement, de douleurs inhabituelles, de sang dans les selles, d'une modification durable du transit ou d'une satiété précoce.</p>\n<p>Chez une femme, une distension abdominale nouvelle et persistante peut également justifier une évaluation gynécologique.</p>\n<p>Une douleur abdominale intense associée à des vomissements répétés et à un arrêt des selles et des gaz nécessite une évaluation urgente.</p>\n<h2>Conclusion</h2>\n<p>Un ventre gonflé n'est pas forcément un intestin rempli de gaz.</p>\n<p>Comprendre les mécanismes du ballonnement permet d'éviter les régimes inutiles, les compléments alimentaires injustifiés et les traitements inadaptés.</p><h2>À lire aussi</h2><ul></ul><h2>Sources scientifiques</h2><ul><li><a href=\"https://doi.org/10.1053/j.gastro.2023.04.039\">Moshiree B, Drossman D, Shaukat A. AGA Clinical Practice Update on Evaluation and Management of Belching, Abdominal Bloating, and Distention: Expert Review. Gastroenterology. 2023;165(3):791-800.e3.</a></li></ul><p>Niveau de preuve : études physiologiques, essais cliniques et synthèse d'experts. L'efficacité des interventions dépend du mécanisme responsable des symptômes.</p></article>",
+      "date": "2026-12-15",
+      "format": "article",
+      "url": "article-ventre-gonfle-apres-repas-mecanismes.html",
+      "ficheId": "ballonnements-ventre-gonfle",
+      "theme": "Digestion & urinaire",
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-15T13:20:26Z",
+        "evidence": "maca-1512-v2 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
+        "contentHash": "6f430906090356940848cfc007f39a6a773257cfd54bdddb17e96ea0066b8da9",
+        "snapshotHash": "08dcb4773deb95279106bea5bbaa6a24b317f734176ac499549eb7799364cc2f"
+      }
+    },
+    {
+      "id": "gaviscon-omeprazole-differences",
+      "title": "Gaviscon ou oméprazole : pourquoi ces médicaments ne font-ils pas la même chose ?",
+      "category": "Digestion & urinaire",
+      "keywords": "Gaviscon ou oméprazole : pourquoi ces médicaments ne font-ils pas la même chose ?",
+      "answer": "Vous avez des remontées acides après un repas. On vous conseille parfois un alginate comme Gaviscon, parfois de l'oméprazole.",
+      "sources": [
+        {
+          "label": "Assurance maladie — Diagnostic et traitement du reflux gastro-œsophagien :",
+          "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements"
+        },
+        {
+          "label": "Base de données publique des médicaments — Gaviscon, suspension buvable en sachet",
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66116589/extrait"
+        },
+        {
+          "label": "Pouchain et al. Gaviscon versus omeprazole, essai randomisé comparatif, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22361121/"
+        }
+      ],
+      "nextAuditAt": "2027-03-14",
+      "html": "<article><h1>Gaviscon ou oméprazole : pourquoi ces médicaments ne font-ils pas la même chose ?</h1>\n<p>Vous avez des remontées acides après un repas. On vous conseille parfois un alginate comme Gaviscon, parfois de l'oméprazole.</p>\n<p>Ces médicaments peuvent être utilisés contre des symptômes similaires, mais leurs mécanismes sont très différents.</p>\n<h2>L'alginate agit principalement sur les remontées</h2>\n<p>Lorsqu'il arrive dans l'estomac, l'alginate peut former un gel flottant au-dessus du contenu gastrique.</p>\n<p>Cette barrière limite certaines remontées vers l'œsophage.</p>\n<p>Son action est principalement locale et peut être relativement rapide.</p>\n<h2>L'oméprazole agit sur la fabrication de l'acide</h2>\n<p>L'oméprazole réduit l'activité des pompes à protons responsables de la sécrétion acide.</p>\n<p>Il ne crée pas de barrière mécanique contre les remontées, mais rend le contenu gastrique moins acide.</p>\n<p>Cette action peut permettre la cicatrisation d'une œsophagite.</p>\n<h2>Pourquoi l'un ne remplace-t-il pas toujours l'autre ?</h2>\n<table><tr><th> </th><th> Alginate </th><th> Oméprazole </th></tr><tr><td> Mécanisme </td><td> Barrière locale </td><td> Réduction de la sécrétion acide </td></tr><tr><td> Action </td><td> Généralement rapide </td><td> Progressive </td></tr><tr><td> Symptômes occasionnels </td><td> Peut être adapté </td><td> Pas toujours nécessaire </td></tr><tr><td> Cicatrisation d'une œsophagite </td><td> Non suffisante seule </td><td> Indication possible </td></tr></table>\n<h2>Peut-on les associer ?</h2>\n<p>Dans certaines situations, un alginate peut être utilisé en complément d'un IPP.</p>\n<p>Cependant, les modalités de prise et les éventuelles interactions avec d'autres médicaments doivent être vérifiées.</p>\n<p>Il ne faut pas multiplier les traitements digestifs sans rechercher la cause de symptômes persistants.</p>\n<h2>Ce qu'il faut retenir</h2>\n<p>Un médicament qui soulage rapidement n'est pas nécessairement celui qui traite le mieux une lésion digestive.</p>\n<p>Le choix dépend de la fréquence des symptômes, de leur intensité et de l'existence éventuelle d'une maladie de l'œsophage.</p><h2>À lire aussi</h2><ul><li><a href=\"https://macasante.fr/fiches-seo/ipp-long-cours-omeprazole.html\">Les IPP au long cours sont-ils dangereux ?</a></li></ul><h2>Sources scientifiques</h2><ul><li><a href=\"https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements\">Assurance maladie — Diagnostic et traitement du reflux gastro-œsophagien :</a></li><li><a href=\"https://base-donnees-publique.medicaments.gouv.fr/medicament/66116589/extrait\">Base de données publique des médicaments — Gaviscon, suspension buvable en sachet</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/22361121/\">Pouchain et al. Gaviscon versus omeprazole, essai randomisé comparatif, 2012</a></li></ul></article>",
+      "date": "2026-12-14",
+      "format": "article",
+      "url": "article-gaviscon-omeprazole-differences.html",
+      "ficheId": "reflux-adulte",
+      "theme": "Digestion & urinaire",
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-15T13:20:26Z",
+        "evidence": "maca-1412-v1 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
+        "contentHash": "c0568e3f750e1a499817f6b380c0e225f8de7d31d0412da06dd1a7a55905364b",
+        "snapshotHash": "f7c4ca74f4066015aefcc4cf0093dd34a24b52760c838d398ac211df030d39f6"
+      }
+    },
+    {
+      "id": "omeprazole-cinq-ans-trois-questions",
+      "title": "Je prends de l'oméprazole depuis cinq ans : les trois questions à poser à mon médecin",
+      "category": "Digestion & urinaire",
+      "keywords": "Je prends de l'oméprazole depuis cinq ans : les trois questions à poser à mon médecin",
+      "answer": "Vous prenez de l'oméprazole depuis plusieurs années et votre ordonnance est renouvelée régulièrement.",
+      "sources": [
+        {
+          "label": "HAS — Bon usage des IPP :",
+          "url": "https://www.has-sante.fr/jcms/p_3372966"
+        },
+        {
+          "label": "HAS — Algorithme de déprescription des IPP :",
+          "url": "https://has-sante.fr/upload/docs/application/pdf/2022-09/fiche_bum_-_bon_usage_des_inhibiteurs_de_la_pompe_a_protons_ipp.pdf#page=3"
+        }
+      ],
+      "nextAuditAt": "2027-03-14",
+      "html": "<article><h1>Je prends de l'oméprazole depuis cinq ans : les trois questions à poser à mon médecin</h1>\n<p>Vous prenez de l'oméprazole depuis plusieurs années et votre ordonnance est renouvelée régulièrement.</p>\n<p>Est-ce forcément un problème ? Non.</p>\n<p>Mais comme pour tout traitement prolongé, il est important de vérifier que son bénéfice reste présent.</p>\n<h2>Première question : pourquoi m'a-t-on prescrit ce médicament ?</h2>\n<p>Il peut s'agir d'un reflux, d'une inflammation de l'œsophage, d'un ancien ulcère ou d'une protection digestive liée à un autre traitement.</p>\n<p>Avec le temps, cette indication peut avoir disparu. Elle peut aussi rester parfaitement valable.</p>\n<p>Retrouver la raison initiale de la prescription est donc essentiel.</p>\n<h2>Deuxième question : ai-je toujours besoin de cette dose ?</h2>\n<p>Certains patients ont besoin d'un traitement quotidien prolongé.</p>\n<p>D'autres peuvent bénéficier d'une dose plus faible, d'un traitement intermittent ou d'un arrêt médicalement encadré.</p>\n<p>Il ne s'agit pas de diminuer systématiquement les doses, mais de rechercher le traitement adapté à chaque situation.</p>\n<h2>Troisième question : que faire si mes brûlures reviennent ?</h2>\n<p>La réapparition de brûlures peut correspondre à la maladie initiale ou à une augmentation transitoire de l'acidité après l'arrêt.</p>\n<p>Il est préférable d'anticiper cette possibilité avec son médecin.</p>\n<h2>Pourquoi cette discussion est-elle particulièrement importante après 65 ans ?</h2>\n<p>Avec l'âge, le nombre de médicaments augmente souvent.</p>\n<p>Chaque traitement supplémentaire doit apporter un bénéfice suffisant pour justifier sa poursuite.</p>\n<p>Mais supprimer un médicament utile peut également présenter un risque.</p>\n<p>La bonne médecine ne consiste pas à prendre le moins de médicaments possible. Elle consiste à prendre les médicaments réellement nécessaires.</p><h2>À lire aussi</h2><ul><li><a href=\"https://macasante.fr/fiches-seo/arreter-omeprazole-pantoprazole-ipp.html\">Oméprazole, pantoprazole : peut-on arrêter un médicament contre l’acidité ?</a></li></ul><h2>Sources scientifiques</h2><ul><li><a href=\"https://www.has-sante.fr/jcms/p_3372966\">HAS — Bon usage des IPP :</a></li><li><a href=\"https://has-sante.fr/upload/docs/application/pdf/2022-09/fiche_bum_-_bon_usage_des_inhibiteurs_de_la_pompe_a_protons_ipp.pdf#page=3\">HAS — Algorithme de déprescription des IPP :</a></li></ul></article>",
+      "date": "2026-12-14",
+      "format": "article",
+      "url": "article-omeprazole-cinq-ans-trois-questions.html",
+      "ficheId": "ipp-long-cours-omeprazole",
+      "theme": "Digestion & urinaire",
+      "standalone": true,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-15T13:20:26Z",
+        "evidence": "maca-1412-v1 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
+        "contentHash": "96d09fc0541fb123a729afce949d0c265443671c14c839759d0f66946382837f",
+        "snapshotHash": "f7c4ca74f4066015aefcc4cf0093dd34a24b52760c838d398ac211df030d39f6"
+      }
     }
   ],
   "editions": [

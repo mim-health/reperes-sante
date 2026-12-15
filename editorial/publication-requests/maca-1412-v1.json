@@ -1,0 +1,285 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-1412-v1",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "omeprazole-duree-traitement",
+          "title": "Combien de temps faut-il prendre de l'oméprazole ?",
+          "category": "Digestion & urinaire",
+          "keywords": "oméprazole, IPP, durée du traitement, reflux, estomac, protection gastrique, arrêt du traitement.",
+          "answer": "La durée d'un traitement par oméprazole dépend de la maladie traitée.\n\nDans le reflux gastro-œsophagien sans œsophagite connue, un traitement initial de quatre semaines est généralement recommandé en France.\n\nEn présence d'une inflammation de l'œsophage, un traitement plus long peut être nécessaire.\n\nCertaines maladies ou situations à risque justifient également une prise prolongée.\n\nL'oméprazole ne doit donc être ni renouvelé automatiquement ni arrêté systématiquement.",
+          "sources": [
+            {
+              "label": "HAS — Bon usage des inhibiteurs de la pompe à protons, octobre 2022 :",
+              "url": "https://www.has-sante.fr/jcms/p_3372966"
+            },
+            {
+              "label": "Assurance maladie — Diagnostic et traitement du reflux gastro-œsophagien :",
+              "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements"
+            },
+            {
+              "label": "À lire aussi — Les IPP au long cours sont-ils dangereux ?",
+              "url": "https://macasante.fr/fiches-seo/ipp-long-cours-omeprazole.html"
+            },
+            {
+              "label": "À lire aussi — Oméprazole, pantoprazole : peut-on arrêter un médicament contre l’acidité ?",
+              "url": "https://macasante.fr/fiches-seo/arreter-omeprazole-pantoprazole-ipp.html"
+            }
+          ],
+          "nextAuditAt": "2027-03-14",
+          "detail": "Pourquoi prescrit-on de l'oméprazole ?\n\nL'oméprazole appartient à la famille des inhibiteurs de la pompe à protons, ou IPP.\n\nIl diminue la production d'acide gastrique et peut ainsi soulager les symptômes liés au reflux, permettre la cicatrisation de certaines lésions digestives ou prévenir des complications.\n\nLa durée du traitement dépend de l'objectif recherché.\n\nQuelles sont les durées habituelles ?\n\n• Reflux symptomatique sans œsophagite connue — 4 semaines initialement\n• Œsophagite liée au reflux — Souvent jusqu'à 8 semaines\n• Ulcère gastroduodénal — Selon sa localisation et sa cause\n• Protection gastrique sous AINS — Pendant la période à risque, si indiquée\n• Certaines complications chroniques du reflux — Traitement prolongé possible\n\nCes durées sont des repères médicaux et non des consignes individuelles d'arrêt.\n\nPourquoi certaines personnes en prennent-elles depuis plusieurs années ?\n\nUn traitement prolongé peut être justifié notamment en présence d'une œsophagite sévère, d'un œsophage de Barrett, d'un reflux invalidant insuffisamment contrôlé par un traitement intermittent ou d'un risque digestif élevé.\n\nChez ces patients, les bénéfices de la poursuite peuvent être importants.\n\nQue faire si les symptômes reviennent après l'arrêt ?\n\nLa réapparition des symptômes peut correspondre à la persistance du reflux initial ou à un phénomène transitoire de rebond acide.\n\nElle ne signifie pas automatiquement que le médicament doit être pris à vie.\n\nUne réévaluation médicale permet de déterminer si une reprise, une adaptation ou des examens complémentaires sont nécessaires.",
+          "usefulInfo": "Quand faut-il réévaluer le traitement ?\n\nLors d'un renouvellement, il est utile de vérifier :\n\n• L'indication initiale.\n• L'efficacité actuelle du médicament.\n• La dose nécessaire.\n• Les autres médicaments utilisés.\n• L'existence éventuelle de signes d'alerte.",
+          "watch": "À retenir\n\nLa bonne durée de traitement est celle qui correspond à une indication médicale réelle. Elle peut aller de quelques semaines à plusieurs années selon la situation.\n\nNiveau de preuve : recommandations cliniques françaises. Les durées varient selon les indications, les spécialités et les résultats des examens."
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "omeprazole-prise-avant-repas",
+          "title": "Pourquoi faut-il prendre l'oméprazole avant de manger ?",
+          "category": "Digestion & urinaire",
+          "keywords": "oméprazole, IPP, repas, matin, soir, pompe à protons, efficacité, pharmacologie.",
+          "answer": "L'oméprazole agit sur les mécanismes responsables de la production d'acide dans l'estomac.\n\nLa prise avant un repas permet généralement de mieux faire coïncider la présence du médicament dans l'organisme avec l'activation des pompes à protons.\n\nLe moment de prise peut donc influencer son efficacité.",
+          "sources": [
+            {
+              "label": "Base publique des médicaments — Pharmacologie de l'oméprazole :",
+              "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69036504/extrait"
+            },
+            {
+              "label": "Assurance maladie — Traitement du reflux :",
+              "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements"
+            },
+            {
+              "label": "À lire aussi — Les IPP au long cours sont-ils dangereux ?",
+              "url": "https://macasante.fr/fiches-seo/ipp-long-cours-omeprazole.html"
+            },
+            {
+              "label": "À lire aussi — Reflux et brûlures d’estomac : quels conseils simples ?",
+              "url": "https://macasante.fr/fiches-seo/reflux-adulte.html"
+            }
+          ],
+          "nextAuditAt": "2027-03-14",
+          "detail": "Comment l'estomac fabrique-t-il de l'acide ?\n\nCertaines cellules de la paroi de l'estomac, appelées cellules pariétales, produisent de l'acide chlorhydrique.\n\nCette production fait intervenir une enzyme appelée pompe à protons.\n\nElle participe à la libération d'ions hydrogène dans l'estomac, notamment lorsque la digestion est stimulée.\n\nPourquoi le repas est-il important ?\n\nLe repas stimule la sécrétion gastrique et active une partie des pompes à protons.\n\nLes IPP classiques agissent préférentiellement sur les pompes actives.\n\nUne prise correctement programmée avant le repas peut donc améliorer leur action.\n\nFaut-il le prendre le matin ou le soir ?\n\nCela dépend de la prescription, de la spécialité utilisée et du moment où surviennent les symptômes.\n\nL'Assurance maladie recommande généralement une prise avant le repas, le matin ou le soir.\n\nIl convient de respecter les instructions propres au médicament prescrit.\n\nPourquoi l'effet n'est-il pas toujours immédiat ?\n\nL'oméprazole n'agit pas comme un antiacide qui neutralise directement l'acide déjà présent.\n\nSon effet maximal peut nécessiter plusieurs prises successives.\n\nIl ne constitue donc pas toujours le traitement le plus adapté pour soulager immédiatement une brûlure occasionnelle.",
+          "usefulInfo": "Que faire si le médicament semble inefficace ?\n\nAvant d'augmenter la dose, il est utile de vérifier la régularité des prises, leur horaire et la nature des symptômes.\n\nToutes les brûlures digestives ne sont pas provoquées par un excès d'acidité.\n\nUne persistance des symptômes malgré un traitement correctement suivi justifie une réévaluation médicale.",
+          "watch": "À retenir\n\nBien prendre son médicament peut être aussi important que le choix du médicament lui-même.\n\nNiveau de preuve : pharmacologie établie et recommandations pratiques. Les modalités précises de prise dépendent de la formulation."
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "reflux-adulte",
+          "title": "Quand faut-il consulter pour des brûlures d'estomac ?",
+          "category": "Digestion & urinaire",
+          "keywords": "reflux, brûlures d'estomac, fibroscopie, endoscopie, douleur thoracique, signes d'alerte.",
+          "answer": "Des brûlures occasionnelles après un repas ne nécessitent pas toujours des examens.\n\nEn revanche, des symptômes fréquents, persistants, inhabituels ou associés à certains signes d'alerte doivent être évalués médicalement.\n\nUne douleur thoracique ne doit jamais être automatiquement attribuée à un reflux.",
+          "sources": [
+            {
+              "label": "Assurance maladie — Remontées acides : que faire et quand consulter ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/que-faire-quand-consulter"
+            },
+            {
+              "label": "HAS — Bon usage des IPP :",
+              "url": "https://www.has-sante.fr/jcms/p_3372966"
+            },
+            {
+              "label": "À lire aussi — Les IPP au long cours sont-ils dangereux ?",
+              "url": "https://macasante.fr/fiches-seo/ipp-long-cours-omeprazole.html"
+            },
+            {
+              "label": "À lire aussi — Oméprazole, pantoprazole : peut-on arrêter un médicament contre l’acidité ?",
+              "url": "https://macasante.fr/fiches-seo/arreter-omeprazole-pantoprazole-ipp.html"
+            }
+          ],
+          "nextAuditAt": "2027-03-14",
+          "detail": "Quand peut-on surveiller les symptômes ?\n\nLorsque les brûlures sont occasionnelles, modérées et clairement associées aux repas ou à certaines positions, des adaptations alimentaires et comportementales peuvent suffire.\n\nSi les symptômes persistent, deviennent plus fréquents ou nécessitent régulièrement des médicaments, une consultation est indiquée.\n\nQuels signes nécessitent une consultation rapide ?\n\nUne difficulté progressive à avaler, un amaigrissement involontaire, des vomissements répétés, une anémie inexpliquée ou des signes de saignement digestif doivent faire rechercher une autre cause ou une complication.\n\nFaut-il systématiquement faire une fibroscopie ?\n\nNon. Le diagnostic de reflux peut souvent être évoqué à partir des symptômes.\n\nUne endoscopie digestive haute peut être nécessaire en présence de signes d'alerte, de symptômes résistants au traitement ou d'une suspicion de complication.",
+          "usefulInfo": "Une douleur cardiaque peut-elle ressembler à une brûlure digestive ?\n\nOui. Certaines douleurs d'origine cardiaque peuvent être ressenties comme une brûlure, une oppression ou une gêne dans la partie supérieure de l'abdomen.\n\nEn cas de douleur thoracique inhabituelle, notamment si elle est associée à un essoufflement, un malaise ou des sueurs, appelez le 15.",
+          "watch": "À retenir\n\nLe soulagement obtenu avec un médicament digestif ne suffit pas à prouver que la douleur était d'origine digestive."
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "gaviscon-omeprazole-differences",
+          "title": "Gaviscon ou oméprazole : pourquoi ces médicaments ne font-ils pas la même chose ?",
+          "category": "Digestion & urinaire",
+          "keywords": "Gaviscon ou oméprazole : pourquoi ces médicaments ne font-ils pas la même chose ?",
+          "answer": "Vous avez des remontées acides après un repas. On vous conseille parfois un alginate comme Gaviscon, parfois de l'oméprazole.",
+          "sources": [
+            {
+              "label": "Assurance maladie — Diagnostic et traitement du reflux gastro-œsophagien :",
+              "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements"
+            },
+            {
+              "label": "Base de données publique des médicaments — Gaviscon, suspension buvable en sachet",
+              "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66116589/extrait"
+            },
+            {
+              "label": "Pouchain et al. Gaviscon versus omeprazole, essai randomisé comparatif, 2012",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22361121/"
+            }
+          ],
+          "nextAuditAt": "2027-03-14",
+          "html": "<article><h1>Gaviscon ou oméprazole : pourquoi ces médicaments ne font-ils pas la même chose ?</h1>\n<p>Vous avez des remontées acides après un repas. On vous conseille parfois un alginate comme Gaviscon, parfois de l'oméprazole.</p>\n<p>Ces médicaments peuvent être utilisés contre des symptômes similaires, mais leurs mécanismes sont très différents.</p>\n<h2>L'alginate agit principalement sur les remontées</h2>\n<p>Lorsqu'il arrive dans l'estomac, l'alginate peut former un gel flottant au-dessus du contenu gastrique.</p>\n<p>Cette barrière limite certaines remontées vers l'œsophage.</p>\n<p>Son action est principalement locale et peut être relativement rapide.</p>\n<h2>L'oméprazole agit sur la fabrication de l'acide</h2>\n<p>L'oméprazole réduit l'activité des pompes à protons responsables de la sécrétion acide.</p>\n<p>Il ne crée pas de barrière mécanique contre les remontées, mais rend le contenu gastrique moins acide.</p>\n<p>Cette action peut permettre la cicatrisation d'une œsophagite.</p>\n<h2>Pourquoi l'un ne remplace-t-il pas toujours l'autre ?</h2>\n<table><tr><th> </th><th> Alginate </th><th> Oméprazole </th></tr><tr><td> Mécanisme </td><td> Barrière locale </td><td> Réduction de la sécrétion acide </td></tr><tr><td> Action </td><td> Généralement rapide </td><td> Progressive </td></tr><tr><td> Symptômes occasionnels </td><td> Peut être adapté </td><td> Pas toujours nécessaire </td></tr><tr><td> Cicatrisation d'une œsophagite </td><td> Non suffisante seule </td><td> Indication possible </td></tr></table>\n<h2>Peut-on les associer ?</h2>\n<p>Dans certaines situations, un alginate peut être utilisé en complément d'un IPP.</p>\n<p>Cependant, les modalités de prise et les éventuelles interactions avec d'autres médicaments doivent être vérifiées.</p>\n<p>Il ne faut pas multiplier les traitements digestifs sans rechercher la cause de symptômes persistants.</p>\n<h2>Ce qu'il faut retenir</h2>\n<p>Un médicament qui soulage rapidement n'est pas nécessairement celui qui traite le mieux une lésion digestive.</p>\n<p>Le choix dépend de la fréquence des symptômes, de leur intensité et de l'existence éventuelle d'une maladie de l'œsophage.</p><h2>À lire aussi</h2><ul><li><a href=\"https://macasante.fr/fiches-seo/ipp-long-cours-omeprazole.html\">Les IPP au long cours sont-ils dangereux ?</a></li></ul><h2>Sources scientifiques</h2><ul><li><a href=\"https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements\">Assurance maladie — Diagnostic et traitement du reflux gastro-œsophagien :</a></li><li><a href=\"https://base-donnees-publique.medicaments.gouv.fr/medicament/66116589/extrait\">Base de données publique des médicaments — Gaviscon, suspension buvable en sachet</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/22361121/\">Pouchain et al. Gaviscon versus omeprazole, essai randomisé comparatif, 2012</a></li></ul></article>",
+          "date": "2026-12-14",
+          "format": "article",
+          "url": "article-gaviscon-omeprazole-differences.html",
+          "ficheId": "reflux-adulte",
+          "theme": "Digestion & urinaire",
+          "standalone": true
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "omeprazole-cinq-ans-trois-questions",
+          "title": "Je prends de l'oméprazole depuis cinq ans : les trois questions à poser à mon médecin",
+          "category": "Digestion & urinaire",
+          "keywords": "Je prends de l'oméprazole depuis cinq ans : les trois questions à poser à mon médecin",
+          "answer": "Vous prenez de l'oméprazole depuis plusieurs années et votre ordonnance est renouvelée régulièrement.",
+          "sources": [
+            {
+              "label": "HAS — Bon usage des IPP :",
+              "url": "https://www.has-sante.fr/jcms/p_3372966"
+            },
+            {
+              "label": "HAS — Algorithme de déprescription des IPP :",
+              "url": "https://has-sante.fr/upload/docs/application/pdf/2022-09/fiche_bum_-_bon_usage_des_inhibiteurs_de_la_pompe_a_protons_ipp.pdf#page=3"
+            }
+          ],
+          "nextAuditAt": "2027-03-14",
+          "html": "<article><h1>Je prends de l'oméprazole depuis cinq ans : les trois questions à poser à mon médecin</h1>\n<p>Vous prenez de l'oméprazole depuis plusieurs années et votre ordonnance est renouvelée régulièrement.</p>\n<p>Est-ce forcément un problème ? Non.</p>\n<p>Mais comme pour tout traitement prolongé, il est important de vérifier que son bénéfice reste présent.</p>\n<h2>Première question : pourquoi m'a-t-on prescrit ce médicament ?</h2>\n<p>Il peut s'agir d'un reflux, d'une inflammation de l'œsophage, d'un ancien ulcère ou d'une protection digestive liée à un autre traitement.</p>\n<p>Avec le temps, cette indication peut avoir disparu. Elle peut aussi rester parfaitement valable.</p>\n<p>Retrouver la raison initiale de la prescription est donc essentiel.</p>\n<h2>Deuxième question : ai-je toujours besoin de cette dose ?</h2>\n<p>Certains patients ont besoin d'un traitement quotidien prolongé.</p>\n<p>D'autres peuvent bénéficier d'une dose plus faible, d'un traitement intermittent ou d'un arrêt médicalement encadré.</p>\n<p>Il ne s'agit pas de diminuer systématiquement les doses, mais de rechercher le traitement adapté à chaque situation.</p>\n<h2>Troisième question : que faire si mes brûlures reviennent ?</h2>\n<p>La réapparition de brûlures peut correspondre à la maladie initiale ou à une augmentation transitoire de l'acidité après l'arrêt.</p>\n<p>Il est préférable d'anticiper cette possibilité avec son médecin.</p>\n<h2>Pourquoi cette discussion est-elle particulièrement importante après 65 ans ?</h2>\n<p>Avec l'âge, le nombre de médicaments augmente souvent.</p>\n<p>Chaque traitement supplémentaire doit apporter un bénéfice suffisant pour justifier sa poursuite.</p>\n<p>Mais supprimer un médicament utile peut également présenter un risque.</p>\n<p>La bonne médecine ne consiste pas à prendre le moins de médicaments possible. Elle consiste à prendre les médicaments réellement nécessaires.</p><h2>À lire aussi</h2><ul><li><a href=\"https://macasante.fr/fiches-seo/arreter-omeprazole-pantoprazole-ipp.html\">Oméprazole, pantoprazole : peut-on arrêter un médicament contre l’acidité ?</a></li></ul><h2>Sources scientifiques</h2><ul><li><a href=\"https://www.has-sante.fr/jcms/p_3372966\">HAS — Bon usage des IPP :</a></li><li><a href=\"https://has-sante.fr/upload/docs/application/pdf/2022-09/fiche_bum_-_bon_usage_des_inhibiteurs_de_la_pompe_a_protons_ipp.pdf#page=3\">HAS — Algorithme de déprescription des IPP :</a></li></ul></article>",
+          "date": "2026-12-14",
+          "format": "article",
+          "url": "article-omeprazole-cinq-ans-trois-questions.html",
+          "ficheId": "ipp-long-cours-omeprazole",
+          "theme": "Digestion & urinaire",
+          "standalone": true
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "f7c4ca74f4066015aefcc4cf0093dd34a24b52760c838d398ac211df030d39f6",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-15T13:23:53.336Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-15T13:23:53.421Z",
+      "approval": {
+        "action": "validé",
+        "validator": "Dr Romain BEDDOK",
+        "evidence": "maca-1412-v1 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
+        "validatedAt": "2026-12-15T13:20:26Z",
+        "snapshotHash": "f7c4ca74f4066015aefcc4cf0093dd34a24b52760c838d398ac211df030d39f6"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "omeprazole-duree-traitement",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "dede43ffeb7bda13361b97fe93633a97daa9d031612b70ef5f514abd12e2fa0f",
+          "url": "fiches-seo/omeprazole-duree-traitement.html",
+          "version": "33095751d4828505570c8e445c8d9e2d8e830be3284386b9843b43fd06e12a11"
+        },
+        {
+          "kind": "fiche",
+          "id": "omeprazole-prise-avant-repas",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "8d30a15810f5edf58d52b2c8c811a304c5804806f38898331880770e7975cfc1",
+          "url": "fiches-seo/omeprazole-prise-avant-repas.html",
+          "version": "7c38545f90751437519326d2fda17250c21747416b4ca20c4a4c23a6cee2ead6"
+        },
+        {
+          "kind": "fiche",
+          "id": "reflux-adulte",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "4b64dee117c6f367922b5296c63ce7eb8476eed7dbad345036ffc932af7bedd9",
+          "url": "fiches-seo/reflux-adulte.html",
+          "version": "786006b30adb87e2f2eab33fd417d79879eb3cc492729642b062eead144a0c8c"
+        },
+        {
+          "kind": "magazine",
+          "id": "gaviscon-omeprazole-differences",
+          "assistantPolicy": null,
+          "ficheId": "reflux-adulte",
+          "textHash": null,
+          "url": "article-gaviscon-omeprazole-differences.html",
+          "version": "c0568e3f750e1a499817f6b380c0e225f8de7d31d0412da06dd1a7a55905364b"
+        },
+        {
+          "kind": "magazine",
+          "id": "omeprazole-cinq-ans-trois-questions",
+          "assistantPolicy": null,
+          "ficheId": "ipp-long-cours-omeprazole",
+          "textHash": null,
+          "url": "article-omeprazole-cinq-ans-trois-questions.html",
+          "version": "96d09fc0541fb123a729afce949d0c265443671c14c839759d0f66946382837f"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "action": "validé",
+    "validator": "Dr Romain BEDDOK",
+    "evidence": "maca-1412-v1 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
+    "validatedAt": "2026-12-15T13:20:26Z",
+    "snapshotHash": "f7c4ca74f4066015aefcc4cf0093dd34a24b52760c838d398ac211df030d39f6"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "omeprazole-duree-traitement",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "dede43ffeb7bda13361b97fe93633a97daa9d031612b70ef5f514abd12e2fa0f",
+      "url": "fiches-seo/omeprazole-duree-traitement.html",
+      "version": "33095751d4828505570c8e445c8d9e2d8e830be3284386b9843b43fd06e12a11"
+    },
+    {
+      "kind": "fiche",
+      "id": "omeprazole-prise-avant-repas",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "8d30a15810f5edf58d52b2c8c811a304c5804806f38898331880770e7975cfc1",
+      "url": "fiches-seo/omeprazole-prise-avant-repas.html",
+      "version": "7c38545f90751437519326d2fda17250c21747416b4ca20c4a4c23a6cee2ead6"
+    },
+    {
+      "kind": "fiche",
+      "id": "reflux-adulte",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "4b64dee117c6f367922b5296c63ce7eb8476eed7dbad345036ffc932af7bedd9",
+      "url": "fiches-seo/reflux-adulte.html",
+      "version": "786006b30adb87e2f2eab33fd417d79879eb3cc492729642b062eead144a0c8c"
+    },
+    {
+      "kind": "magazine",
+      "id": "gaviscon-omeprazole-differences",
+      "assistantPolicy": null,
+      "ficheId": "reflux-adulte",
+      "textHash": null,
+      "url": "article-gaviscon-omeprazole-differences.html",
+      "version": "c0568e3f750e1a499817f6b380c0e225f8de7d31d0412da06dd1a7a55905364b"
+    },
+    {
+      "kind": "magazine",
+      "id": "omeprazole-cinq-ans-trois-questions",
+      "assistantPolicy": null,
+      "ficheId": "ipp-long-cours-omeprazole",
+      "textHash": null,
+      "url": "article-omeprazole-cinq-ans-trois-questions.html",
+      "version": "96d09fc0541fb123a729afce949d0c265443671c14c839759d0f66946382837f"
+    }
+  ]
+}
