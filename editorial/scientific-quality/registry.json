@@ -569,22 +569,6 @@
       "review": null
     },
     {
-      "id": "sang-dans-urines-hematurie",
-      "title": "Du sang dans les urines, même une seule fois : faut-il rechercher un cancer ?",
-      "category": "Digestion & urinaire",
-      "revision": "edb1d21b3a3c4c86b02849de8a6be7ba921e84ebd295717d42b748383f40af31",
-      "historicalDate": "2026-12-15",
-      "deadline": "2027-03-15",
-      "sensitive": true,
-      "sourceCount": 5,
-      "flags": [],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "osteodensitometrie-quand",
       "title": "À partir de quel âge faut-il faire une ostéodensitométrie ?",
       "category": "Os & articulations",
@@ -6937,22 +6921,6 @@
       "review": null
     },
     {
-      "id": "psa-depistage-prostate",
-      "title": "Cancer de la prostate : faut-il se faire dépister après 50 ans ?",
-      "category": "Digestion & urinaire",
-      "revision": "fe141a8402f9d9b9c48da9663459b924443f73652d07703ded3d4f652758abdd",
-      "historicalDate": "2026-12-15",
-      "deadline": "2027-03-15",
-      "sensitive": true,
-      "sourceCount": 4,
-      "flags": [],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "troubles-erection-age-cardio",
       "title": "Les troubles de l'érection peuvent-ils révéler un problème cardiovasculaire ?",
       "category": "Santé au quotidien",
@@ -7615,26 +7583,10 @@
       "review": null
     },
     {
-      "id": "aspirine-protection-coeur-risques",
-      "title": "Prendre de l’aspirine tous les jours protège-t-il le cœur ?",
-      "category": "Cœur & circulation",
-      "revision": "a68c49567e9e974888edcb262a36bee22bf73ee527d9a1afb08f8385512ea520",
-      "historicalDate": "2026-11-24",
-      "deadline": "2027-02-24",
-      "sensitive": false,
-      "sourceCount": 6,
-      "flags": [],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "psa-eleve-cancer-prostate",
       "title": "Mon PSA est élevé, est-ce forcément un cancer de la prostate ?",
       "category": "Digestion & urinaire",
-      "revision": "52344814ddce07750523a8c96e9ad7f29a3f378342f57c171b9f3c0237fc5014",
+      "revision": "993891eec8a377dfee125c4dd7df67c8ded5e4e1dcc585719afa68840bb2dfa9",
       "historicalDate": "2026-12-15",
       "deadline": "2027-03-15",
       "sensitive": true,
@@ -7647,13 +7599,45 @@
       "review": null
     },
     {
-      "id": "kyste-renal-echographie",
-      "title": "On m'a découvert un kyste au rein à l'échographie, est-ce grave ?",
+      "id": "psa-depistage-prostate",
+      "title": "Cancer de la prostate : faut-il se faire dépister après 50 ans ?",
       "category": "Digestion & urinaire",
-      "revision": "2d5d3ff9d255146f41ad72a734a999dd20267b83928e3b51009e602dba28b7d9",
+      "revision": "ff51b06acb78a281e059fda6fb478e712833f1737ba5379da9e3c455422297ff",
       "historicalDate": "2026-12-15",
       "deadline": "2027-03-15",
       "sensitive": true,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "sang-dans-urines-hematurie",
+      "title": "Du sang dans les urines, même une seule fois : faut-il rechercher un cancer ?",
+      "category": "Digestion & urinaire",
+      "revision": "b85424ab567e2995871a017234ad8cabaf1c18937593948058a719fadee203d8",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": true,
+      "sourceCount": 5,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "kyste-renal-echographie",
+      "title": "On m'a découvert un kyste au rein à l'échographie, est-ce grave ?",
+      "category": "Digestion & urinaire",
+      "revision": "0c2fe1b198e0b9eed2ba8bd18e185b0978f56bed3e059cddad2449cdeed877eb",
+      "historicalDate": "2026-12-15",
+      "deadline": "2027-03-15",
+      "sensitive": false,
       "sourceCount": 3,
       "flags": [],
       "status": "TO_REVIEW",
@@ -7666,11 +7650,27 @@
       "id": "boule-testicule",
       "title": "Une boule sur un testicule, faut-il s'inquiéter ?",
       "category": "Digestion & urinaire",
-      "revision": "b5a031a976b46b2625ab45094e77381b5a42fe15c15d3d88a3d0e1761d99a910",
+      "revision": "7db6b5d8cd27c66dc9bf053e56e12049e37a70ad9cd2aa16b5e32a7749783613",
       "historicalDate": "2026-12-15",
       "deadline": "2027-03-15",
-      "sensitive": true,
+      "sensitive": false,
       "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "aspirine-protection-coeur-risques",
+      "title": "Prendre de l’aspirine tous les jours protège-t-il le cœur ?",
+      "category": "Cœur & circulation",
+      "revision": "a68c49567e9e974888edcb262a36bee22bf73ee527d9a1afb08f8385512ea520",
+      "historicalDate": "2026-11-24",
+      "deadline": "2027-02-24",
+      "sensitive": false,
+      "sourceCount": 6,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [

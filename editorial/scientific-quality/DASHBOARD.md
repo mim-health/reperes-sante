@@ -4,14 +4,14 @@ Date : 2026-12-15
 
 | Indicateur | Nombre |
 |---|---:|
-| Fiches canoniques | 444 |
-| Échéances dépassées | 166 |
+| Fiches canoniques | 447 |
+| Échéances dépassées | 165 |
 | Échéances inconnues | 34 |
-| Fiches sensibles non clôturées | 125 |
+| Fiches sensibles non clôturées | 127 |
 | Audits V2 documentés et recevables | 0 |
 | Réévaluations V2 clôturées | 0 |
-| TO_REVIEW | 444 |
-| REVIEW_SOURCE_DIVERSITY | 229 |
+| TO_REVIEW | 447 |
+| REVIEW_SOURCE_DIVERSITY | 228 |
 | NO_DETAIL | 13 |
 | AMELI_ONLY | 28 |
 
