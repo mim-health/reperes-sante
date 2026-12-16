@@ -2,11 +2,23 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "6959bc2bbe4256bd942ea96d5e132909c65c754321b4e04fe2380f26e0214ee2",
+  "sourceFingerprint": "d2a021475b489f81fda2d30553b7f912158fc783785113f591224f79ff9f3349",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-mag-foie-repos-apres-fetes",
+      "version": "bdf807d3d0aa4459dc5329923868cfb60b58bb702bd1838030118644940012d3",
+      "url": "article-mag-foie-repos-apres-fetes.html",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "mag-mag-conservation-restes-reveillon",
+      "version": "4041ca17f8e2f5c5993ca0a3296a97a0ac3db7344983ce842d72b025f9b73425",
+      "url": "article-mag-conservation-restes-reveillon.html",
+      "date": "2026-12-16"
+    },
     {
       "id": "mag-omeprazole-osteoporose-fractures",
       "version": "b4d482bcf71aeb7b014a871883c43756325baaa91b606dbb40143cc463a41ccf",

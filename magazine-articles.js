@@ -7385,5 +7385,48 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "creatine-apres-50-ans-muscles",
     "version": "1a91f22519abb82f56bd73243d92e9de5b9c2db5180a53714f1ae38a7edb2e99"
+  },
+  {
+    "id": "mag-foie-repos-apres-fetes",
+    "url": "article-mag-foie-repos-apres-fetes.html",
+    "title": "Après les fêtes, faut-il vraiment mettre son foie au repos ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Nutrition",
+    "date": "2026-12-16",
+    "status": "PUBLISHED",
+    "excerpt": "Après un repas copieux, les cures détox, les tisanes et le citron sont souvent présentés comme des solutions pour nettoyer le foie. Mais cette démarche repose-t-elle réellement sur des données scientifiques ?",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "foie",
+      "repos",
+      "apres",
+      "fetes"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "crise-de-foie-mythe-digestion",
+    "version": "bdf807d3d0aa4459dc5329923868cfb60b58bb702bd1838030118644940012d3"
+  },
+  {
+    "id": "mag-conservation-restes-reveillon",
+    "url": "article-mag-conservation-restes-reveillon.html",
+    "title": "Les restes du réveillon peuvent-ils rendre malade ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Nutrition",
+    "date": "2026-12-16",
+    "status": "PUBLISHED",
+    "excerpt": "Plats préparés à l'avance, buffets qui se prolongent et restes conservés plusieurs jours : les repas de fêtes peuvent favoriser les intoxications alimentaires. Quelques gestes simples permettent de limiter les risques.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "conservation",
+      "restes",
+      "reveillon"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "diarrhee-adulte",
+    "version": "4041ca17f8e2f5c5993ca0a3296a97a0ac3db7344983ce842d72b025f9b73425"
   }
 ];
