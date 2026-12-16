@@ -13665,6 +13665,85 @@
         "contentHash": "1a91f22519abb82f56bd73243d92e9de5b9c2db5180a53714f1ae38a7edb2e99",
         "snapshotHash": "2584f16a5aaa7cb28cdd35a964b0a9a87f7f366ed51f5802c5f64a00d2fd2fcc"
       }
+    },
+    {
+      "id": "mag-foie-repos-apres-fetes",
+      "title": "Après les fêtes, faut-il vraiment mettre son foie au repos ?",
+      "sources": [
+        {
+          "label": "Assurance maladie — Dyspepsie et mauvaise digestion",
+          "url": "https://www.ameli.fr/assure/sante/themes/dyspepsie-mauvaise-digestion/consulter-agir-dyspepsie-mauvaise-digestion"
+        },
+        {
+          "label": "Klein et Kiat — Revue critique des régimes détox, 2015",
+          "url": "https://doi.org/10.1111/jhn.12286"
+        },
+        {
+          "label": "NCCIH — Detoxes and Cleanses",
+          "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know"
+        }
+      ],
+      "nextAuditAt": "2027-12-16",
+      "html": "<p>Après un repas particulièrement copieux, beaucoup de personnes ressentent le besoin de mettre leur organisme au repos. Eau citronnée, tisanes, jeûne et compléments alimentaires sont alors présentés comme des solutions permettant de nettoyer le foie.</p><p>Pourtant, une sensation de digestion difficile ne signifie pas nécessairement que le foie est en souffrance.</p><h2>C'est souvent l'estomac qui explique les symptômes</h2><p>Un repas volumineux peut provoquer une distension gastrique. Les graisses peuvent ralentir la vidange de l'estomac, tandis que certains aliments et boissons favorisent les ballonnements.</p><p>Le foie, quant à lui, continue d'assurer ses fonctions métaboliques. Il n'existe pas de preuve qu'une cure de quelques jours permette de le débarrasser des conséquences d'un repas excessif.</p><h2>Les cures détox sont-elles vraiment utiles ?</h2><p>La meilleure démarche consiste généralement à retrouver ses habitudes alimentaires, à limiter l'alcool et à reprendre une activité physique adaptée.</p><p>Il n'est pas nécessaire de compenser un repas copieux par un jeûne prolongé. Cette pratique peut même être inadaptée chez les personnes âgées fragiles ou chez certains patients diabétiques.</p><h2>Attention aux symptômes que l'on attribue trop facilement aux excès</h2><p>En revanche, des symptômes importants ou persistants ne doivent pas être systématiquement attribués aux excès alimentaires. Une douleur biliaire, une pancréatite ou une autre maladie digestive peuvent parfois se révéler à cette occasion.</p><h2>L'avis MACASANTÉ</h2><p>Profiter d'un repas de fête ne nécessite pas ensuite de nettoyer son organisme. Les habitudes de santé régulières sont plus importantes qu'une cure ponctuelle.</p><p><a href=\"fiches-seo/crise-de-foie-mythe-digestion.html\">La crise de foie existe-t-elle vraiment ?</a></p><p><a href=\"fiches-seo/citron-detox-foie-mythe.html\">Boire du citron le matin permet-il de détoxifier le foie ?</a></p><p><a href=\"fiches-seo/douleur-vesicule-biliaire-colique-hepatique.html\">Comment reconnaître une douleur de la vésicule biliaire ?</a></p>",
+      "answer": "Après un repas copieux, les cures détox, les tisanes et le citron sont souvent présentés comme des solutions pour nettoyer le foie. Mais cette démarche repose-t-elle réellement sur des données scientifiques ?",
+      "seoTitle": "Après les fêtes, faut-il vraiment mettre son foie au repos ?",
+      "date": "2026-12-16",
+      "standalone": true,
+      "format": "article",
+      "url": "article-mag-foie-repos-apres-fetes.html",
+      "ficheId": "crise-de-foie-mythe-digestion",
+      "category": "Digestion & urinaire",
+      "theme": "Nutrition",
+      "keywords": [
+        "foie",
+        "repos",
+        "apres",
+        "fetes"
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-16T09:08:25+01:00",
+        "evidence": "MACASANTÉ — ORDRE DE PUBLICATION MACA-1612 V1 — Validation médicale acquise : Dr Romain BEDDOK, 16 décembre 2026. Horodatage de transmission du fichier validé. F01–F04, MAG01–MAG02.",
+        "contentHash": "bdf807d3d0aa4459dc5329923868cfb60b58bb702bd1838030118644940012d3",
+        "snapshotHash": "554ddf4d066a2a9ba01f9bc89bee5ba8cb99286217257fa91123c5f0b2ee525b"
+      }
+    },
+    {
+      "id": "mag-conservation-restes-reveillon",
+      "title": "Les restes du réveillon peuvent-ils rendre malade ?",
+      "sources": [
+        {
+          "label": "ANSES — Nos conseils pour des fêtes de fin d'année sans risque",
+          "url": "https://www.anses.fr/fr/actualite/conseils-fetes-fin-dannee-risque"
+        }
+      ],
+      "nextAuditAt": "2027-12-16",
+      "html": "<p>Le 15 décembre 2026, l'ANSES a rappelé les principales mesures permettant de prévenir les accidents et les intoxications alimentaires pendant les fêtes.</p><p>Les repas préparés en grande quantité, les buffets prolongés et la conservation des restes nécessitent une attention particulière.</p><h2>Pourquoi les restes présentent-ils un risque ?</h2><p>Certaines bactéries peuvent se multiplier lorsque les aliments restent trop longtemps à température ambiante.</p><p>Un aliment contaminé ne présente pas nécessairement une odeur, un goût ou un aspect inhabituel.</p><h2>Les six bons réflexes</h2><p><strong>1. Séparer le cru et le cuit</strong></p><p>Éviter les contaminations croisées pendant la préparation.</p><p><strong>2. Se laver les mains régulièrement</strong></p><p>Notamment avant et pendant la préparation des repas.</p><p><strong>3. Réfrigérer les plats dans les deux heures</strong></p><p>Ne pas laisser les restes plusieurs heures sur la table.</p><p><strong>4. Maintenir une température adaptée</strong></p><p>La zone la plus froide du réfrigérateur doit être à 4 °C au maximum.</p><p><strong>5. Consommer rapidement les restes</strong></p><p>Généralement dans les trois jours pour les plats cuisinés à domicile correctement conservés, et plus tôt lorsque la nature de l'aliment l'exige.</p><p><strong>6. Réchauffer suffisamment les plats</strong></p><p>Pour les préparations destinées à être consommées chaudes.</p><h2>Réchauffer un plat suffit-il à éliminer tous les risques ?</h2><p>Non. Le réchauffage ne rend pas systématiquement consommable un aliment ayant été mal conservé : certaines toxines bactériennes peuvent résister à la chaleur.</p><h2>Qui doit être particulièrement vigilant ?</h2><p>Les personnes âgées fragiles, les femmes enceintes, les jeunes enfants et les personnes immunodéprimées nécessitent une vigilance particulière.</p><p>En cas de diarrhée ou de vomissements, il faut notamment surveiller l'hydratation. Une altération importante de l'état général, des signes de déshydratation ou du sang dans les selles justifient un avis médical rapide.</p><h2>L'avis MACASANTÉ</h2><p>La prévention d'une intoxication alimentaire repose avant tout sur l'hygiène, la maîtrise des températures et la durée de conservation.</p>",
+      "answer": "Plats préparés à l'avance, buffets qui se prolongent et restes conservés plusieurs jours : les repas de fêtes peuvent favoriser les intoxications alimentaires. Quelques gestes simples permettent de limiter les risques.",
+      "seoTitle": "Les restes du réveillon peuvent-ils rendre malade ?",
+      "date": "2026-12-16",
+      "standalone": true,
+      "format": "article",
+      "url": "article-mag-conservation-restes-reveillon.html",
+      "ficheId": "diarrhee-adulte",
+      "category": "Prévention & dépistage",
+      "theme": "Nutrition",
+      "keywords": [
+        "conservation",
+        "restes",
+        "reveillon"
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-16T09:08:25+01:00",
+        "evidence": "MACASANTÉ — ORDRE DE PUBLICATION MACA-1612 V1 — Validation médicale acquise : Dr Romain BEDDOK, 16 décembre 2026. Horodatage de transmission du fichier validé. F01–F04, MAG01–MAG02.",
+        "contentHash": "4041ca17f8e2f5c5993ca0a3296a97a0ac3db7344983ce842d72b025f9b73425",
+        "snapshotHash": "554ddf4d066a2a9ba01f9bc89bee5ba8cb99286217257fa91123c5f0b2ee525b"
+      }
     }
   ],
   "editions": [

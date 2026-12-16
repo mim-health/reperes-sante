@@ -1,0 +1,314 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-1612-v1",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "crise-de-foie-mythe-digestion",
+          "title": "La crise de foie existe-t-elle vraiment ?",
+          "sources": [
+            {
+              "label": "Assurance maladie — Dyspepsie : quand consulter et que faire ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/dyspepsie-mauvaise-digestion/consulter-agir-dyspepsie-mauvaise-digestion"
+            },
+            {
+              "label": "British Society of Gastroenterology guidelines on the management of functional dyspepsia. Gut, 2022.",
+              "url": "https://doi.org/10.1136/gutjnl-2022-327737"
+            }
+          ],
+          "nextAuditAt": "2027-12-16",
+          "category": "Digestion & urinaire",
+          "answer": "L'expression « crise de foie » est couramment utilisée pour désigner des nausées, une sensation de lourdeur digestive ou des douleurs survenant après un repas trop copieux.\n\nPourtant, dans la majorité des situations correspondant à cette expression populaire, le foie n'est pas directement responsable des symptômes.\n\nL'estomac, l'intestin et parfois la vésicule biliaire sont davantage concernés.",
+          "detail": "Pourquoi digère-t-on mal après un repas copieux ?\n\nUn repas volumineux distend l'estomac. Les aliments riches en graisses peuvent ralentir sa vidange, tandis que certaines boissons et certains aliments favorisent les ballonnements ou les remontées acides.\n\nCes phénomènes peuvent provoquer une sensation de satiété excessive, des nausées, des éructations et une gêne dans la partie supérieure de l'abdomen.\n\nLorsque ces symptômes persistent ou se répètent, ils peuvent relever d'un trouble appelé dyspepsie, qui nécessite parfois une évaluation médicale.\n\nQuel est réellement le rôle du foie ?\n\nLe foie participe au métabolisme des nutriments et produit la bile, qui contribue à la digestion des graisses.\n\nLa vésicule biliaire stocke cette bile et la libère dans l'intestin, notamment au moment des repas.\n\nUn repas riche ne signifie pas que le foie est soudainement intoxiqué ou qu'il doit être nettoyé.\n\nComment distinguer les principales causes ?\n\n• Lourdeur et satiété excessive — Estomac, dyspepsie\n• Brûlure remontant derrière le sternum — Reflux gastro-œsophagien\n• Ventre gonflé et gaz — Troubles digestifs intestinaux\n• Douleur intense sous les côtes droites — Origine biliaire possible\n• Douleur intense et persistante irradiant dans le dos — Pancréatite ou autre cause à rechercher\n\nCes symptômes ne permettent pas à eux seuls d'établir un diagnostic.\n\nQue faire après un repas trop copieux ?\n\nReprendre une alimentation habituelle adaptée à son appétit, boire régulièrement de l'eau, éviter de s'allonger immédiatement et privilégier une activité physique douce si l'état de santé le permet.\n\nIl n'est pas nécessaire de suivre une cure détox ou de prendre systématiquement des compléments alimentaires.",
+          "watch": "Une douleur intense ou persistante, des vomissements répétés, une jaunisse ou une fièvre nécessitent une évaluation médicale rapide.\n\nUne douleur thoracique inhabituelle, notamment accompagnée d'un malaise ou d'un essoufflement, impose d'appeler le 15.\n\nÀ retenir : la crise de foie n'est pas un diagnostic médical. Une digestion difficile ne signifie pas nécessairement que le foie fonctionne mal.\n\nNiveau de preuve : recommandations cliniques et connaissances physiopathologiques établies.",
+          "keywords": "crise de foie, digestion, dyspepsie"
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "reflux-apres-repas-copieux",
+          "title": "Pourquoi les remontées acides augmentent-elles après un repas copieux ?",
+          "sources": [
+            {
+              "label": "Assurance maladie — Diagnostic et traitement du reflux gastro-œsophagien",
+              "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements"
+            },
+            {
+              "label": "Management advice for patients with reflux-like symptoms — PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38006602/"
+            },
+            {
+              "label": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease, 2022",
+              "url": "https://doi.org/10.14309/ajg.0000000000001538"
+            }
+          ],
+          "nextAuditAt": "2027-12-16",
+          "category": "Digestion & urinaire",
+          "answer": "Après un repas volumineux, la distension de l'estomac peut favoriser les remontées de son contenu vers l'œsophage.\n\nLes repas riches en graisses, certaines boissons et la position allongée peuvent accentuer les symptômes chez certaines personnes.",
+          "detail": "Pourquoi le contenu de l'estomac remonte-t-il ?\n\nEntre l'œsophage et l'estomac existe une zone de fermeture qui limite normalement les remontées du contenu gastrique.\n\nDes relâchements transitoires de cette barrière peuvent favoriser le reflux, notamment après les repas.\n\nUne hernie hiatale ou une augmentation de la pression abdominale peuvent également contribuer aux symptômes.\n\nLe reflux n'est donc pas nécessairement lié à une production excessive d'acide.\n\nPourquoi les IPP ne suppriment-ils pas toujours les remontées ?\n\nLes inhibiteurs de la pompe à protons, comme l'oméprazole, diminuent l'acidité du contenu gastrique.\n\nIls peuvent réduire les brûlures et favoriser la cicatrisation de l'œsophage, mais ils ne suppriment pas nécessairement tous les épisodes de reflux.\n\nCertaines régurgitations peuvent ainsi persister malgré un traitement efficace sur l'acidité.\n\nQue peut-on faire ?\n\nRéduire le volume des repas lorsque ceux-ci déclenchent les symptômes, identifier ses propres aliments déclencheurs et attendre environ trois heures après le dîner avant de s'allonger.\n\nIl n'est pas nécessaire d'exclure systématiquement tous les aliments réputés favoriser le reflux.\n\nUn alginate peut parfois soulager des symptômes occasionnels, après conseil du pharmacien.",
+          "watch": "Des symptômes fréquents, des difficultés à avaler, une perte de poids involontaire ou des saignements nécessitent une consultation.\n\nÀ retenir : diminuer l'acidité et empêcher les remontées gastriques sont deux objectifs différents.\n\nNiveau de preuve : recommandations cliniques et consensus. L'efficacité des mesures alimentaires varie selon les individus.",
+          "keywords": "reflux, régurgitations, repas copieux, IPP"
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "citron-detox-foie-mythe",
+          "title": "Boire du citron le matin permet-il de détoxifier le foie ?",
+          "sources": [
+            {
+              "label": "Klein AV, Kiat H. Detox diets for toxin elimination and weight management: a critical review of the evidence. Journal of Human Nutrition and Dietetics, 2015.",
+              "url": "https://doi.org/10.1111/jhn.12286"
+            },
+            {
+              "label": "National Center for Complementary and Integrative Health — Detoxes and Cleanses: What You Need To Know",
+              "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know"
+            },
+            {
+              "label": "EASL–EASD–EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease, 2024",
+              "url": "https://doi.org/10.1016/j.jhep.2024.04.031"
+            }
+          ],
+          "nextAuditAt": "2027-12-16",
+          "category": "Prévention & dépistage",
+          "answer": "Boire de l'eau citronnée peut contribuer à l'hydratation, mais aucune preuve clinique solide ne montre que cette boisson permette de nettoyer le foie ou d'accélérer l'élimination de prétendues toxines après un repas copieux.",
+          "detail": "Comment l'organisme élimine-t-il les substances dont il n'a plus besoin ?\n\nLe foie transforme de nombreuses substances issues du métabolisme, de l'alimentation ou des médicaments.\n\nLes reins participent à l'élimination de nombreux déchets dans les urines. D'autres substances sont éliminées notamment par la bile et les selles.\n\nCes mécanismes fonctionnent continuellement, sans nécessiter de cure de nettoyage chez une personne en bonne santé.\n\nLe citron possède-t-il néanmoins des qualités nutritionnelles ?\n\nOui. Il contient notamment de la vitamine C et différents composés végétaux.\n\nCependant, les qualités nutritionnelles d'un aliment ne suffisent pas à démontrer une action thérapeutique sur le foie.\n\nPeut-il provoquer des effets indésirables ?\n\nLa consommation répétée de boissons acides peut favoriser l'érosion de l'émail dentaire.\n\nChez certaines personnes, le citron peut également accentuer les brûlures ou les symptômes de reflux.\n\nComment protéger réellement son foie ?\n\nLimiter la consommation d'alcool, maintenir une activité physique régulière, prendre en charge les facteurs de risque métaboliques et éviter les compléments alimentaires potentiellement hépatotoxiques constituent des mesures plus pertinentes.\n\nUne maladie du foie nécessite une prise en charge adaptée à sa cause.",
+          "watch": "À retenir : l'eau citronnée peut être une boisson agréable, mais ce n'est pas un traitement de détoxification hépatique.\n\nNiveau de preuve : absence de démonstration clinique robuste pour les cures détox ; recommandations établies pour la prévention hépatique.",
+          "keywords": "citron, foie, détox"
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "douleur-vesicule-biliaire-colique-hepatique",
+          "title": "Comment reconnaître une douleur de la vésicule biliaire ?",
+          "sources": [
+            {
+              "label": "NICE — Gallstone disease: diagnosis and management",
+              "url": "https://www.nice.org.uk/guidance/cg188"
+            },
+            {
+              "label": "EASL Clinical Practice Guidelines on the prevention, diagnosis and treatment of gallstones. Journal of Hepatology, 2016.",
+              "url": "https://doi.org/10.1016/j.jhep.2016.03.005"
+            }
+          ],
+          "nextAuditAt": "2027-12-16",
+          "category": "Digestion & urinaire",
+          "answer": "Une douleur biliaire peut survenir lorsqu'un calcul obstrue temporairement les voies d'évacuation de la vésicule biliaire.\n\nElle se manifeste souvent par une douleur importante dans la partie supérieure droite ou centrale de l'abdomen, pouvant irradier vers le dos ou l'épaule droite.",
+          "detail": "Pourquoi parle-t-on de colique hépatique ?\n\nMalgré son nom, la colique hépatique est généralement liée à un calcul biliaire plutôt qu'à une maladie du tissu hépatique lui-même.\n\nLa vésicule se contracte pour libérer la bile. Lorsqu'un calcul gêne son évacuation, une douleur peut apparaître.\n\nLa douleur survient-elle toujours après un repas gras ?\n\nNon. Un repas riche peut favoriser son apparition, mais cette association n'est ni constante ni suffisante pour établir le diagnostic.\n\nTous les calculs biliaires sont-ils dangereux ?\n\nDe nombreux calculs biliaires sont découverts fortuitement lors d'une échographie et ne provoquent aucun symptôme.\n\nIls ne nécessitent pas systématiquement une intervention.\n\nEn revanche, des calculs symptomatiques ou responsables de complications peuvent justifier une prise en charge spécifique.\n\nQuels examens permettent de rechercher des calculs ?\n\nL'échographie abdominale constitue généralement l'examen de première intention.\n\nUn bilan biologique peut rechercher des signes d'inflammation, une obstruction des voies biliaires ou une atteinte pancréatique.",
+          "watch": "Quand faut-il consulter en urgence ?\n\nUne douleur importante qui persiste, notamment si elle est associée à de la fièvre, des frissons, une jaunisse ou des vomissements répétés, nécessite une évaluation urgente.\n\nCes manifestations peuvent correspondre à une complication telle qu'une cholécystite, une angiocholite ou une pancréatite.\n\nEn cas de douleur insupportable, de malaise ou d'altération importante de l'état général, appeler le 15.\n\nÀ retenir : une douleur biliaire n'est pas une simple indigestion. Une douleur intense ou persistante après un repas doit être évaluée.\n\nNiveau de preuve : recommandations cliniques et diagnostiques.",
+          "keywords": "vésicule biliaire, colique hépatique, calculs"
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "mag-foie-repos-apres-fetes",
+          "title": "Après les fêtes, faut-il vraiment mettre son foie au repos ?",
+          "sources": [
+            {
+              "label": "Assurance maladie — Dyspepsie et mauvaise digestion",
+              "url": "https://www.ameli.fr/assure/sante/themes/dyspepsie-mauvaise-digestion/consulter-agir-dyspepsie-mauvaise-digestion"
+            },
+            {
+              "label": "Klein et Kiat — Revue critique des régimes détox, 2015",
+              "url": "https://doi.org/10.1111/jhn.12286"
+            },
+            {
+              "label": "NCCIH — Detoxes and Cleanses",
+              "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know"
+            }
+          ],
+          "nextAuditAt": "2027-12-16",
+          "html": "<p>Après un repas particulièrement copieux, beaucoup de personnes ressentent le besoin de mettre leur organisme au repos. Eau citronnée, tisanes, jeûne et compléments alimentaires sont alors présentés comme des solutions permettant de nettoyer le foie.</p><p>Pourtant, une sensation de digestion difficile ne signifie pas nécessairement que le foie est en souffrance.</p><h2>C'est souvent l'estomac qui explique les symptômes</h2><p>Un repas volumineux peut provoquer une distension gastrique. Les graisses peuvent ralentir la vidange de l'estomac, tandis que certains aliments et boissons favorisent les ballonnements.</p><p>Le foie, quant à lui, continue d'assurer ses fonctions métaboliques. Il n'existe pas de preuve qu'une cure de quelques jours permette de le débarrasser des conséquences d'un repas excessif.</p><h2>Les cures détox sont-elles vraiment utiles ?</h2><p>La meilleure démarche consiste généralement à retrouver ses habitudes alimentaires, à limiter l'alcool et à reprendre une activité physique adaptée.</p><p>Il n'est pas nécessaire de compenser un repas copieux par un jeûne prolongé. Cette pratique peut même être inadaptée chez les personnes âgées fragiles ou chez certains patients diabétiques.</p><h2>Attention aux symptômes que l'on attribue trop facilement aux excès</h2><p>En revanche, des symptômes importants ou persistants ne doivent pas être systématiquement attribués aux excès alimentaires. Une douleur biliaire, une pancréatite ou une autre maladie digestive peuvent parfois se révéler à cette occasion.</p><h2>L'avis MACASANTÉ</h2><p>Profiter d'un repas de fête ne nécessite pas ensuite de nettoyer son organisme. Les habitudes de santé régulières sont plus importantes qu'une cure ponctuelle.</p><p><a href=\"fiches-seo/crise-de-foie-mythe-digestion.html\">La crise de foie existe-t-elle vraiment ?</a></p><p><a href=\"fiches-seo/citron-detox-foie-mythe.html\">Boire du citron le matin permet-il de détoxifier le foie ?</a></p><p><a href=\"fiches-seo/douleur-vesicule-biliaire-colique-hepatique.html\">Comment reconnaître une douleur de la vésicule biliaire ?</a></p>",
+          "answer": "Après un repas copieux, les cures détox, les tisanes et le citron sont souvent présentés comme des solutions pour nettoyer le foie. Mais cette démarche repose-t-elle réellement sur des données scientifiques ?",
+          "seoTitle": "Après les fêtes, faut-il vraiment mettre son foie au repos ?",
+          "date": "2026-12-16",
+          "standalone": true,
+          "format": "article",
+          "url": "article-mag-foie-repos-apres-fetes.html",
+          "ficheId": "crise-de-foie-mythe-digestion",
+          "category": "Digestion & urinaire",
+          "theme": "Nutrition",
+          "keywords": [
+            "foie",
+            "repos",
+            "apres",
+            "fetes"
+          ]
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "mag-conservation-restes-reveillon",
+          "title": "Les restes du réveillon peuvent-ils rendre malade ?",
+          "sources": [
+            {
+              "label": "ANSES — Nos conseils pour des fêtes de fin d'année sans risque",
+              "url": "https://www.anses.fr/fr/actualite/conseils-fetes-fin-dannee-risque"
+            }
+          ],
+          "nextAuditAt": "2027-12-16",
+          "html": "<p>Le 15 décembre 2026, l'ANSES a rappelé les principales mesures permettant de prévenir les accidents et les intoxications alimentaires pendant les fêtes.</p><p>Les repas préparés en grande quantité, les buffets prolongés et la conservation des restes nécessitent une attention particulière.</p><h2>Pourquoi les restes présentent-ils un risque ?</h2><p>Certaines bactéries peuvent se multiplier lorsque les aliments restent trop longtemps à température ambiante.</p><p>Un aliment contaminé ne présente pas nécessairement une odeur, un goût ou un aspect inhabituel.</p><h2>Les six bons réflexes</h2><p><strong>1. Séparer le cru et le cuit</strong></p><p>Éviter les contaminations croisées pendant la préparation.</p><p><strong>2. Se laver les mains régulièrement</strong></p><p>Notamment avant et pendant la préparation des repas.</p><p><strong>3. Réfrigérer les plats dans les deux heures</strong></p><p>Ne pas laisser les restes plusieurs heures sur la table.</p><p><strong>4. Maintenir une température adaptée</strong></p><p>La zone la plus froide du réfrigérateur doit être à 4 °C au maximum.</p><p><strong>5. Consommer rapidement les restes</strong></p><p>Généralement dans les trois jours pour les plats cuisinés à domicile correctement conservés, et plus tôt lorsque la nature de l'aliment l'exige.</p><p><strong>6. Réchauffer suffisamment les plats</strong></p><p>Pour les préparations destinées à être consommées chaudes.</p><h2>Réchauffer un plat suffit-il à éliminer tous les risques ?</h2><p>Non. Le réchauffage ne rend pas systématiquement consommable un aliment ayant été mal conservé : certaines toxines bactériennes peuvent résister à la chaleur.</p><h2>Qui doit être particulièrement vigilant ?</h2><p>Les personnes âgées fragiles, les femmes enceintes, les jeunes enfants et les personnes immunodéprimées nécessitent une vigilance particulière.</p><p>En cas de diarrhée ou de vomissements, il faut notamment surveiller l'hydratation. Une altération importante de l'état général, des signes de déshydratation ou du sang dans les selles justifient un avis médical rapide.</p><h2>L'avis MACASANTÉ</h2><p>La prévention d'une intoxication alimentaire repose avant tout sur l'hygiène, la maîtrise des températures et la durée de conservation.</p>",
+          "answer": "Plats préparés à l'avance, buffets qui se prolongent et restes conservés plusieurs jours : les repas de fêtes peuvent favoriser les intoxications alimentaires. Quelques gestes simples permettent de limiter les risques.",
+          "seoTitle": "Les restes du réveillon peuvent-ils rendre malade ?",
+          "date": "2026-12-16",
+          "standalone": true,
+          "format": "article",
+          "url": "article-mag-conservation-restes-reveillon.html",
+          "ficheId": "diarrhee-adulte",
+          "category": "Prévention & dépistage",
+          "theme": "Nutrition",
+          "keywords": [
+            "conservation",
+            "restes",
+            "reveillon"
+          ]
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "554ddf4d066a2a9ba01f9bc89bee5ba8cb99286217257fa91123c5f0b2ee525b",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-16T08:10:44.917Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-16T08:10:44.984Z",
+      "approval": {
+        "action": "Validé",
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-16T09:08:25+01:00",
+        "evidence": "MACASANTÉ — ORDRE DE PUBLICATION MACA-1612 V1 — Validation médicale acquise : Dr Romain BEDDOK, 16 décembre 2026. Horodatage de transmission du fichier validé. F01–F04, MAG01–MAG02.",
+        "snapshotHash": "554ddf4d066a2a9ba01f9bc89bee5ba8cb99286217257fa91123c5f0b2ee525b"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "crise-de-foie-mythe-digestion",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "826c7351fcd7307d2257d0af32157b6319e5f199d000d14a06cdb21055745e96",
+          "url": "fiches-seo/crise-de-foie-mythe-digestion.html",
+          "version": "ccbc6aa65d2d20960f262ed6812d5ab283d1247fa1e5f1dba9ac2ebbeba3317f"
+        },
+        {
+          "kind": "fiche",
+          "id": "reflux-apres-repas-copieux",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "3136523521bd7db27bc2b3952b470bdcca63048deb8fc604405c0ff27c0e8fdc",
+          "url": "fiches-seo/reflux-apres-repas-copieux.html",
+          "version": "16c65512ba035a944b7347a4fb1e653e700b1ec2487a37c0a10d2e8312127b29"
+        },
+        {
+          "kind": "fiche",
+          "id": "citron-detox-foie-mythe",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "5262cdcbf73baa1924e7545e2a3afb87a5253dae0f3b2ed12b02bacf04b818fe",
+          "url": "fiches-seo/citron-detox-foie-mythe.html",
+          "version": "f8974be507321fa28cbd36e0fcad42ef7a8c588a6c97e7ddba4e699c23454101"
+        },
+        {
+          "kind": "fiche",
+          "id": "douleur-vesicule-biliaire-colique-hepatique",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "0feddf90eed93662b9bdf75c2de273ae9cccd5fd03be493bd5aa98180e76e05b",
+          "url": "fiches-seo/douleur-vesicule-biliaire-colique-hepatique.html",
+          "version": "c7a8199146f8cc1d59fe682229138f4b39c5bd5fed2b0bab74d85a0aa4b19af1"
+        },
+        {
+          "kind": "magazine",
+          "id": "mag-foie-repos-apres-fetes",
+          "assistantPolicy": null,
+          "ficheId": "crise-de-foie-mythe-digestion",
+          "textHash": null,
+          "url": "article-mag-foie-repos-apres-fetes.html",
+          "version": "bdf807d3d0aa4459dc5329923868cfb60b58bb702bd1838030118644940012d3"
+        },
+        {
+          "kind": "magazine",
+          "id": "mag-conservation-restes-reveillon",
+          "assistantPolicy": null,
+          "ficheId": "diarrhee-adulte",
+          "textHash": null,
+          "url": "article-mag-conservation-restes-reveillon.html",
+          "version": "4041ca17f8e2f5c5993ca0a3296a97a0ac3db7344983ce842d72b025f9b73425"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "action": "Validé",
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-16T09:08:25+01:00",
+    "evidence": "MACASANTÉ — ORDRE DE PUBLICATION MACA-1612 V1 — Validation médicale acquise : Dr Romain BEDDOK, 16 décembre 2026. Horodatage de transmission du fichier validé. F01–F04, MAG01–MAG02.",
+    "snapshotHash": "554ddf4d066a2a9ba01f9bc89bee5ba8cb99286217257fa91123c5f0b2ee525b"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "crise-de-foie-mythe-digestion",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "826c7351fcd7307d2257d0af32157b6319e5f199d000d14a06cdb21055745e96",
+      "url": "fiches-seo/crise-de-foie-mythe-digestion.html",
+      "version": "ccbc6aa65d2d20960f262ed6812d5ab283d1247fa1e5f1dba9ac2ebbeba3317f"
+    },
+    {
+      "kind": "fiche",
+      "id": "reflux-apres-repas-copieux",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "3136523521bd7db27bc2b3952b470bdcca63048deb8fc604405c0ff27c0e8fdc",
+      "url": "fiches-seo/reflux-apres-repas-copieux.html",
+      "version": "16c65512ba035a944b7347a4fb1e653e700b1ec2487a37c0a10d2e8312127b29"
+    },
+    {
+      "kind": "fiche",
+      "id": "citron-detox-foie-mythe",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "5262cdcbf73baa1924e7545e2a3afb87a5253dae0f3b2ed12b02bacf04b818fe",
+      "url": "fiches-seo/citron-detox-foie-mythe.html",
+      "version": "f8974be507321fa28cbd36e0fcad42ef7a8c588a6c97e7ddba4e699c23454101"
+    },
+    {
+      "kind": "fiche",
+      "id": "douleur-vesicule-biliaire-colique-hepatique",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "0feddf90eed93662b9bdf75c2de273ae9cccd5fd03be493bd5aa98180e76e05b",
+      "url": "fiches-seo/douleur-vesicule-biliaire-colique-hepatique.html",
+      "version": "c7a8199146f8cc1d59fe682229138f4b39c5bd5fed2b0bab74d85a0aa4b19af1"
+    },
+    {
+      "kind": "magazine",
+      "id": "mag-foie-repos-apres-fetes",
+      "assistantPolicy": null,
+      "ficheId": "crise-de-foie-mythe-digestion",
+      "textHash": null,
+      "url": "article-mag-foie-repos-apres-fetes.html",
+      "version": "bdf807d3d0aa4459dc5329923868cfb60b58bb702bd1838030118644940012d3"
+    },
+    {
+      "kind": "magazine",
+      "id": "mag-conservation-restes-reveillon",
+      "assistantPolicy": null,
+      "ficheId": "diarrhee-adulte",
+      "textHash": null,
+      "url": "article-mag-conservation-restes-reveillon.html",
+      "version": "4041ca17f8e2f5c5993ca0a3296a97a0ac3db7344983ce842d72b025f9b73425"
+    }
+  ]
+}
