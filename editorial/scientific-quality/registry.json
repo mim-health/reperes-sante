@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 456,
-  "overdue": 196,
+  "count": 460,
+  "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -7792,6 +7792,74 @@
       "sensitive": false,
       "sourceCount": 5,
       "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "crise-de-foie-mythe-digestion",
+      "title": "La crise de foie existe-t-elle vraiment ?",
+      "category": "Digestion & urinaire",
+      "revision": "19d3de05fe556e761be8d7a0ac1f2e8aa70989e5e9a39f3fccab4b5725611c96",
+      "historicalDate": "2026-12-16",
+      "deadline": "2027-12-16",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "reflux-apres-repas-copieux",
+      "title": "Pourquoi les remontées acides augmentent-elles après un repas copieux ?",
+      "category": "Digestion & urinaire",
+      "revision": "6871135a9746407a1c11e0da8347752ecdc31cfc41e59b0b1c0c69bb3502eeaf",
+      "historicalDate": "2026-12-16",
+      "deadline": "2027-12-16",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "citron-detox-foie-mythe",
+      "title": "Boire du citron le matin permet-il de détoxifier le foie ?",
+      "category": "Prévention & dépistage",
+      "revision": "118289474b12cedff64ae6e5fd2ade283c0f96f1cea6592c632199f6f3c5efa6",
+      "historicalDate": "2026-12-16",
+      "deadline": "2027-12-16",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "douleur-vesicule-biliaire-colique-hepatique",
+      "title": "Comment reconnaître une douleur de la vésicule biliaire ?",
+      "category": "Digestion & urinaire",
+      "revision": "721066c6e6c5165857998051f5016199ab600069b6d8f9ebf83ee12cabf9ce6a",
+      "historicalDate": "2026-12-16",
+      "deadline": "2027-12-16",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
