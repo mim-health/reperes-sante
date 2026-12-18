@@ -7450,5 +7450,29 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "morilles-sechees-intoxication-cuisson",
     "version": "88aea666d9490376e00b96a845845ccbbb2cd4087d071970720898e56708ddd2"
+  },
+  {
+    "id": "mag-masques-led-anti-age",
+    "url": "article-mag-masques-led-anti-age.html",
+    "title": "Masques LED anti-âge : révolution dermatologique ou simple marketing ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Dermatologie",
+    "date": "2026-12-18",
+    "status": "PUBLISHED",
+    "excerpt": "Les masques lumineux promettent une peau plus lisse, moins de rides et moins de boutons. La recherche récente confirme certains bénéfices, mais ne valide pas toutes les promesses du marché.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "masques LED",
+      "photobiomodulation",
+      "rides",
+      "acné",
+      "lumière rouge",
+      "lumière bleue"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "masques-led-rides-vieillissement-cutane",
+    "version": "ba6437a46ac2c8d8257da6fe017ae775b728a3479dc7f3f718016dc1e2e54a7c"
   }
 ];
