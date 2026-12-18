@@ -1,0 +1,156 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-led-01-v1-f01-f02",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "masques-led-rides-vieillissement-cutane",
+          "category": "Santé au quotidien",
+          "title": "Les masques LED sont-ils efficaces contre les rides ?",
+          "keywords": [
+            "masque LED",
+            "luminothérapie visage",
+            "photobiomodulation",
+            "lumière rouge",
+            "proche infrarouge",
+            "rides",
+            "ridules",
+            "vieillissement cutané",
+            "collagène"
+          ],
+          "answer": "Les masques LED utilisant la lumière rouge et le proche infrarouge peuvent améliorer certaines ridules, la texture et l'élasticité de la peau.\n\nPlusieurs études cliniques récentes confirment un bénéfice possible après plusieurs semaines d'utilisation régulière.\n\nCependant, les résultats restent généralement modestes et la persistance des bénéfices après l'arrêt des séances est mal connue.",
+          "detail": "Comment fonctionne un masque LED ?\n\nLa photobiomodulation consiste à exposer la peau à certaines longueurs d'onde lumineuses afin de modifier son activité biologique.\n\nContrairement aux ultraviolets utilisés dans les cabines de bronzage, les dispositifs étudiés utilisent principalement :\n- La lumière rouge, autour de 630 à 670 nm.\n- Le proche infrarouge, notamment autour de 810 à 850 nm.\n\nCes lumières pourraient agir sur l'activité mitochondriale, certains mécanismes inflammatoires et les fibroblastes, cellules participant à la production de collagène.\n\nQue montrent les études scientifiques ?\n\nUne revue systématique publiée en octobre 2026 dans Aesthetic Plastic Surgery a rassemblé huit études évaluant les appareils LED domestiques, soit 365 participants.\n\nLes chercheurs ont identifié des améliorations de plusieurs caractéristiques du vieillissement facial. Les résultats restent toutefois difficiles à généraliser en raison des différences entre appareils et protocoles.\n\nUn essai randomisé publié en 2025, portant sur 95 femmes âgées de 45 à 60 ans, a également montré une amélioration de certaines mesures photographiques des rides, mais pas de différence significative sur l'échelle clinique des rides évaluée en aveugle.\n\nCette nuance est importante : une amélioration mesurable n'est pas nécessairement très visible dans le miroir.",
+          "usefulInfo": "Peut-on remplacer les autres soins anti-âge ?\n\nNon. Le masque LED constitue éventuellement un complément aux soins cutanés habituels.\n\nIl ne remplace pas :\n- La protection solaire.\n- Les soins hydratants adaptés.\n- Les traitements dermatologiques indiqués.\n- Les mesures de prévention du vieillissement cutané prématuré, notamment l'arrêt du tabac.\n\nIl n'a pas démontré une efficacité comparable aux traitements médicaux du relâchement cutané important ou des rides profondes.\n\nL'essentiel à retenir\n\nLes masques LED peuvent aider à atténuer certaines ridules. Ils ne font pas disparaître les rides et ne permettent pas de rajeunir la peau de plusieurs années de manière démontrée.",
+          "watch": "",
+          "sources": [
+            {
+              "label": "Das RK et al. Efficacy and Safety of At-Home Light-Emitting Diode Photobiomodulation for Facial Rejuvenation: A Systematic Review. Aesthetic Plastic Surgery, 2026.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42875609/"
+            },
+            {
+              "label": "Bragato EF et al. Role of photobiomodulation application frequency in facial rejuvenation: randomized, sham-controlled, double-blind, clinical trial. 2025.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40167796/"
+            },
+            {
+              "label": "Park SH et al. Essai randomisé sur les rides périoculaires. Medicine, 2025.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39960921/"
+            },
+            {
+              "label": "American Academy of Dermatology. Red light therapy : efficacité et précautions.",
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy"
+            }
+          ],
+          "nextAuditAt": "2027-03-18",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "lumiere-led-traitement-acne",
+          "category": "Ados",
+          "title": "La lumière LED peut-elle traiter l'acné ?",
+          "keywords": [
+            "acné",
+            "lumière LED",
+            "masque LED",
+            "lumière bleue",
+            "boutons",
+            "photobiomodulation",
+            "luminothérapie",
+            "acné inflammatoire"
+          ],
+          "answer": "La lumière bleue, parfois associée à la lumière rouge, peut contribuer à réduire les lésions d'une acné légère à modérée.\n\nUne méta-analyse publiée en 2025 confirme l'intérêt potentiel des dispositifs LED domestiques.\n\nCes appareils ne constituent toutefois pas le traitement de première intention de la majorité des acnés.",
+          "detail": "Comment la lumière agit-elle sur les boutons ?\n\nL'acné est une maladie inflammatoire du follicule pilo-sébacé.\n\nElle implique notamment une production excessive de sébum, une obstruction des follicules, une inflammation et l'activité de la bactérie Cutibacterium acnes.\n\nLa lumière bleue peut agir sur certaines molécules produites par cette bactérie. La lumière rouge pourrait, quant à elle, participer à la modulation de l'inflammation.\n\nQue montre la recherche ?\n\nUne méta-analyse publiée dans JAMA Dermatology en mars 2025 a regroupé six essais randomisés portant sur 216 participants.\n\nDifférence estimée de variation en pourcentage par rapport aux groupes témoins :\n- Boutons inflammatoires : 45,3 %.\n- Lésions non inflammatoires : 47,7 %.\n- Évaluation globale de l'acné : 45,7 %.\n\nIl ne s'agit pas de pourcentages de patients guéris. Les appareils et les résultats variaient selon les essais.\n\nLes données sont encourageantes, mais les études restent de petite taille et le bénéfice à long terme est insuffisamment évalué.\n\nPeut-on remplacer les traitements classiques de l'acné ?\n\nNon. Les traitements dermatologiques de référence disposent globalement d'un niveau de preuve plus solide.\n\nLes recommandations européennes EuroGuiDerm, actualisées en 2025, considèrent la lumière bleue comme une option envisageable dans certaines acnés inflammatoires légères à modérées, avec une recommandation de faible force.",
+          "watch": "Quand consulter ?\n\nUn avis médical est particulièrement recommandé en cas :\n- D'acné profonde, douloureuse ou étendue.\n- D'apparition de cicatrices.\n- D'échec des traitements habituels.\n- De retentissement psychologique.\n- D'utilisation concomitante de médicaments photosensibilisants.",
+          "usefulInfo": "L'essentiel à retenir\n\nLa lumière LED peut représenter un complément intéressant dans certaines acnés. Elle ne doit pas retarder un traitement efficace, notamment lorsqu'il existe un risque de cicatrices.",
+          "sources": [
+            {
+              "label": "Ershadi S, Barbieri JS. At-Home LED Devices for the Treatment of Acne Vulgaris: A Systematic Review and Meta-Analysis. JAMA Dermatology, 2025;161:552-555.",
+              "url": "https://doi.org/10.1001/jamadermatol.2025.0019"
+            },
+            {
+              "label": "EuroGuiDerm. Recommandations européennes sur le traitement de l'acné, actualisation 2025.",
+              "url": "https://www.guidelines.edf.one/files/guideline.pdf"
+            },
+            {
+              "label": "Barbaric J et al. Light therapies for acne. Cochrane, 2016.",
+              "url": "https://www.cochrane.org/fr/evidence/CD007917_use-light-therapy-acne"
+            }
+          ],
+          "nextAuditAt": "2027-03-18",
+          "auditIntervalMonths": 3
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "96af80cb1ecb25e68c8ddc9c772cb7a08dd38ca3aeb79227988ab01961f0043f",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-18T19:35:13.850Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-18T19:35:13.851Z",
+      "approval": {
+        "action": "je valide et publie",
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T20:33:26+01:00",
+        "evidence": "Oc validation et mise en ligne",
+        "snapshotHash": "96af80cb1ecb25e68c8ddc9c772cb7a08dd38ca3aeb79227988ab01961f0043f"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "masques-led-rides-vieillissement-cutane",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "55e0627b10060cb0eee7d5160c53ba07e273604205b2f0e73596661df4184146",
+          "url": "fiches-seo/masques-led-rides-vieillissement-cutane.html",
+          "version": "e9a02367ea4482e2897e1e36de16c2b517f6324aff87af1e7f95d9d4731740f5"
+        },
+        {
+          "kind": "fiche",
+          "id": "lumiere-led-traitement-acne",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "2617386db6c152d94f2bde6fbbc7b71e48cf87275cf2d598187109a92a7730e1",
+          "url": "fiches-seo/lumiere-led-traitement-acne.html",
+          "version": "49d014216a930eec04b61c1c4226b650c9510e284560e1495bb7e3e7241e07b0"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "action": "je valide et publie",
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-18T20:33:26+01:00",
+    "evidence": "Oc validation et mise en ligne",
+    "snapshotHash": "96af80cb1ecb25e68c8ddc9c772cb7a08dd38ca3aeb79227988ab01961f0043f"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "masques-led-rides-vieillissement-cutane",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "55e0627b10060cb0eee7d5160c53ba07e273604205b2f0e73596661df4184146",
+      "url": "fiches-seo/masques-led-rides-vieillissement-cutane.html",
+      "version": "e9a02367ea4482e2897e1e36de16c2b517f6324aff87af1e7f95d9d4731740f5"
+    },
+    {
+      "kind": "fiche",
+      "id": "lumiere-led-traitement-acne",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "2617386db6c152d94f2bde6fbbc7b71e48cf87275cf2d598187109a92a7730e1",
+      "url": "fiches-seo/lumiere-led-traitement-acne.html",
+      "version": "49d014216a930eec04b61c1c4226b650c9510e284560e1495bb7e3e7241e07b0"
+    }
+  ]
+}
