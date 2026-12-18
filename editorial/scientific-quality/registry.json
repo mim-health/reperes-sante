@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 460,
+  "count": 462,
   "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -7855,6 +7855,40 @@
       "revision": "721066c6e6c5165857998051f5016199ab600069b6d8f9ebf83ee12cabf9ce6a",
       "historicalDate": "2026-12-16",
       "deadline": "2027-12-16",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "loperamide-diarrhee-utilite-risques",
+      "title": "Diarrhée : pourquoi faut-il éviter de prendre systématiquement de l'Imodium ?",
+      "category": "Digestion & urinaire",
+      "revision": "0431f1da253267b008d766b16c68bd02e09b83dd287cd2e80f354065b14d6ea2",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "fausse-diarrhee-constipation-fecalome",
+      "title": "Peut-on avoir la diarrhée alors que l'on est constipé ?",
+      "category": "Seniors",
+      "revision": "3c3436cbdcc667365882f916521bde34aaf4c313266958c551bf561bdf9b9023",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
       "sensitive": false,
       "sourceCount": 2,
       "flags": [
