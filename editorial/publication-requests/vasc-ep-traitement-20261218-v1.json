@@ -1,0 +1,83 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "vasc-ep-traitement-20261218-v1",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "embolie-pulmonaire-duree-traitement-anticoagulant",
+          "category": "Cœur & circulation",
+          "title": "Embolie pulmonaire : combien de temps faut-il prendre des anticoagulants ? Les recommandations 2026",
+          "keywords": "embolie pulmonaire, durée traitement, anticoagulants, récidive, apixaban, rivaroxaban, recommandations 2026",
+          "answer": "Après une embolie pulmonaire, un traitement anticoagulant est généralement nécessaire pendant au moins trois mois.\n\nLes recommandations américaines publiées en 2026 distinguent une période initiale de traitement de trois à six mois et une éventuelle période de traitement prolongé.\n\nSelon les circonstances de survenue de l'embolie pulmonaire et le risque de récidive, le traitement peut être poursuivi pendant plusieurs années, voire sans limitation de durée.\n\nAprès six mois, certains patients peuvent bénéficier d'une réduction de la dose de leur anticoagulant tout en conservant une protection contre les récidives.",
+          "detail": "Pourquoi faut-il prendre des anticoagulants après une embolie pulmonaire ?\n\nL'embolie pulmonaire correspond à l'obstruction d'une ou plusieurs artères pulmonaires par un caillot sanguin, provenant le plus souvent d'une thrombose veineuse profonde des membres inférieurs.\n\nLes anticoagulants permettent :\n\n- d'empêcher l'extension du caillot ;\n- de limiter la formation de nouveaux caillots ;\n- de réduire le risque de récidive ;\n- de laisser à l'organisme le temps de résorber progressivement le thrombus.\n\nContrairement à une idée reçue, les anticoagulants ne dissolvent pas directement le caillot. Ils agissent principalement sur les mécanismes de coagulation du sang.\n\nQuels médicaments sont utilisés ?\n\nLes anticoagulants oraux directs, également appelés AOD, sont aujourd'hui privilégiés chez de nombreux patients.\n\nIls comprennent notamment :\n\n- l'apixaban ;\n- le rivaroxaban ;\n- le dabigatran ;\n- l'edoxaban.\n\nDans certaines situations, les héparines ou les antivitamines K restent nécessaires.\n\nLe choix dépend notamment de la fonction rénale, des autres traitements, des maladies associées et du risque de saignement.\n\nLes embolies pulmonaires les plus graves peuvent également nécessiter des traitements hospitaliers spécifiques visant à rétablir rapidement la circulation pulmonaire.\n\nTrois mois, six mois ou plusieurs années : comment décider ?\n\nLa durée du traitement dépend principalement du risque de récidive après son arrêt.\n\n1. L'embolie pulmonaire est survenue après une chirurgie ou une immobilisation importante\n\nLorsqu'un facteur déclenchant majeur et temporaire est clairement identifié et a disparu, trois mois de traitement peuvent généralement suffire après un premier épisode.\n\nC'est notamment le cas après certaines interventions chirurgicales ou immobilisations prolongées liées à un traumatisme.\n\n2. L'embolie pulmonaire est associée à un facteur de risque temporaire moins important\n\nUn voyage prolongé, certains traitements hormonaux ou une immobilisation moins importante peuvent favoriser la formation d'un caillot.\n\nDans ces situations, la poursuite du traitement au-delà de la période initiale se discute individuellement.\n\n3. L'embolie pulmonaire est survenue sans cause évidente\n\nLorsqu'aucun facteur déclenchant n'est retrouvé, le risque de récidive après l'arrêt des anticoagulants peut être plus important.\n\nUn traitement prolongé est alors souvent recommandé, sous réserve d'un risque hémorragique acceptable.\n\n4. Le patient présente un facteur de risque persistant\n\nCertaines situations nécessitent une protection durable contre la formation de nouveaux caillots :\n\n- cancer actif ;\n- certaines maladies favorisant la thrombose ;\n- syndrome des antiphospholipides ;\n- antécédents de thromboses veineuses ou d'embolies pulmonaires récidivantes.\n\nLe traitement peut alors être poursuivi sans date d'arrêt prédéfinie, avec des réévaluations régulières.\n\nQue changent les nouvelles recommandations de 2026 ?\n\nLes recommandations américaines publiées en 2026 renforcent plusieurs principes déjà présents dans les recommandations européennes.\n\nElles insistent notamment sur :\n\n- l'identification des facteurs de récidive ;\n- l'organisation d'un suivi médical précoce ;\n- la réévaluation du traitement dans les trois premiers mois ;\n- la prévention prolongée des récidives lorsque celle-ci est justifiée ;\n- la possibilité d'utiliser certains anticoagulants à dose réduite pendant la phase de prévention secondaire.\n\nCes recommandations ne signifient pas que tous les patients doivent obligatoirement recevoir six mois d'anticoagulants.\n\nElles confortent une prise en charge personnalisée, tenant compte à la fois du risque de nouvelle embolie pulmonaire et du risque de saignement.\n\nPourquoi peut-on diminuer la dose des anticoagulants après six mois ?\n\nChez certains patients, il reste nécessaire de prévenir la formation de nouveaux caillots alors que la période initiale de traitement est terminée.\n\nAprès six mois, une dose réduite d'apixaban ou de rivaroxaban peut être proposée lorsque la situation médicale le permet.\n\nCette stratégie vise à maintenir une protection contre les récidives tout en limitant le risque de saignement.\n\nElle ne convient cependant pas à tous les patients. Certaines situations à haut risque nécessitent de conserver une anticoagulation à dose curative ou d'utiliser un autre médicament.\n\nLa diminution de dose doit toujours être décidée par le médecin.\n\nSi le caillot a disparu, peut-on arrêter le traitement ?\n\nPas nécessairement.\n\nLa disparition du caillot lors d'un examen d'imagerie ne signifie pas que le risque de former un nouveau caillot a disparu.\n\nÀ l'inverse, la persistance d'un thrombus résiduel ne justifie pas automatiquement une prolongation du traitement.\n\nLa décision repose avant tout sur les circonstances de survenue de l'embolie pulmonaire, les antécédents du patient et la balance entre risque de récidive et risque hémorragique.\n\nUn scanner pulmonaire de contrôle n'est pas systématiquement nécessaire chez un patient qui ne présente plus de symptômes.\n\nQuel suivi après une embolie pulmonaire ?\n\nLes recommandations de 2026 soulignent l'importance d'un suivi médical organisé.\n\nUne première consultation est souhaitable dans la semaine suivant la sortie de l'hôpital.\n\nUne nouvelle évaluation doit intervenir au plus tard dans les trois mois suivant le diagnostic.\n\nLe médecin vérifie notamment :\n\n- la bonne prise du traitement ;\n- sa tolérance ;\n- l'apparition éventuelle de saignements ;\n- la persistance d'un essoufflement ;\n- la récupération des capacités physiques ;\n- la nécessité de poursuivre l'anticoagulation.\n\nLa recherche de symptômes persistants doit se poursuivre lors des consultations pendant au moins la première année.\n\nUn essoufflement durable peut nécessiter des examens complémentaires afin de rechercher une complication chronique de l'embolie pulmonaire, notamment une hypertension pulmonaire thromboembolique chronique.",
+          "watch": "Quelles précautions prendre sous anticoagulants ?\n\nIl est important de respecter les doses prescrites et de ne jamais interrompre son traitement sans avis médical.\n\nL'automédication par aspirine ou anti-inflammatoires, comme l'ibuprofène, doit être évitée sans avis médical en raison du risque de saignement.\n\nIl est également nécessaire de signaler la prise d'un anticoagulant avant une intervention chirurgicale ou des soins dentaires.\n\nDes selles noires, des vomissements sanglants, un saignement important ou un traumatisme crânien nécessitent une évaluation médicale urgente.\n\nEn cas d'essoufflement brutal, de douleur thoracique inhabituelle, de malaise important ou de saignement sévère, appelez le 15 ou le 112.",
+          "usefulInfo": "Ce qu'il faut retenir\n\n- Une embolie pulmonaire nécessite généralement au moins trois mois d'anticoagulation.\n- Les recommandations américaines de 2026 définissent une phase thérapeutique initiale de trois à six mois.\n- Six mois de traitement ne sont pas obligatoires pour tous les patients.\n- Une anticoagulation prolongée peut être nécessaire lorsque le risque de récidive reste élevé.\n- Une réduction de dose est possible après six mois chez certains patients.\n- L'arrêt ou la modification du traitement relève toujours d'une décision médicale.\n\nInformation médicale : cette fiche est destinée à l'information du public. Elle ne remplace pas une consultation médicale ni une prescription individualisée.",
+          "sources": [
+            {
+              "label": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation. 2026;153:e977–e1051. Sections 4.2, 5.1 et 5.2 : traitement anticoagulant, suivi et prévention des récidives.",
+              "url": "https://doi.org/10.1161/CIR.0000000000001415"
+            },
+            {
+              "label": "Konstantinides SV et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. European Heart Journal. 2020;41:543–603. Sections 8 et 10 : durée de l'anticoagulation et suivi après embolie pulmonaire.",
+              "url": "https://doi.org/10.1093/eurheartj/ehz405"
+            }
+          ],
+          "nextAuditAt": "2027-03-18",
+          "auditIntervalMonths": 3,
+          "readingTime": "6 min"
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "ee6e5a7ccc1a2a3158fcd7cde27593fb921b806bf03e9136b824d237686cd1ec",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-18T14:41:57.710Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-18T14:42:26.948Z",
+      "approval": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T15:42:11+01:00",
+        "action": "validé",
+        "evidence": "validé  mise à ligne demandé",
+        "snapshotHash": "ee6e5a7ccc1a2a3158fcd7cde27593fb921b806bf03e9136b824d237686cd1ec"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "embolie-pulmonaire-duree-traitement-anticoagulant",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "f04bc8135b85538f5a3131f6fd81303202f272900d7df0dd21b363781c654bf5",
+          "url": "fiches-seo/embolie-pulmonaire-duree-traitement-anticoagulant.html",
+          "version": "67b547db22ba3e6c49d8cec677603776d43315518c80acf063640612481d1f44"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-18T15:42:11+01:00",
+    "action": "validé",
+    "evidence": "validé  mise à ligne demandé",
+    "snapshotHash": "ee6e5a7ccc1a2a3158fcd7cde27593fb921b806bf03e9136b824d237686cd1ec"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "embolie-pulmonaire-duree-traitement-anticoagulant",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "f04bc8135b85538f5a3131f6fd81303202f272900d7df0dd21b363781c654bf5",
+      "url": "fiches-seo/embolie-pulmonaire-duree-traitement-anticoagulant.html",
+      "version": "67b547db22ba3e6c49d8cec677603776d43315518c80acf063640612481d1f44"
+    }
+  ]
+}
