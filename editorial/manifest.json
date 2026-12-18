@@ -2,11 +2,17 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "d2a021475b489f81fda2d30553b7f912158fc783785113f591224f79ff9f3349",
+  "sourceFingerprint": "27f077faee7ed8abedba0ac256cc0b5be3a44b90a68b822a77a9090a24c39420",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-mag-morilles-sechees-preparation",
+      "version": "88aea666d9490376e00b96a845845ccbbb2cd4087d071970720898e56708ddd2",
+      "url": "article-mag-morilles-sechees-preparation.html",
+      "date": "2026-12-18"
+    },
     {
       "id": "mag-mag-foie-repos-apres-fetes",
       "version": "bdf807d3d0aa4459dc5329923868cfb60b58bb702bd1838030118644940012d3",

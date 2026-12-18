@@ -7428,5 +7428,27 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "diarrhee-adulte",
     "version": "4041ca17f8e2f5c5993ca0a3296a97a0ac3db7344983ce842d72b025f9b73425"
+  },
+  {
+    "id": "mag-morilles-sechees-preparation",
+    "url": "article-mag-morilles-sechees-preparation.html",
+    "title": "Morilles séchées : cette erreur de préparation peut gâcher votre réveillon",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Nutrition",
+    "date": "2026-12-18",
+    "status": "PUBLISHED",
+    "excerpt": "Les morilles accompagnent traditionnellement les volailles et les sauces des repas de fête. Pourtant, même lorsqu'elles sont achetées dans le commerce, elles nécessitent des précautions particulières.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "morilles",
+      "intoxication",
+      "cuisson",
+      "réveillon"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "morilles-sechees-intoxication-cuisson",
+    "version": "88aea666d9490376e00b96a845845ccbbb2cd4087d071970720898e56708ddd2"
   }
 ];
