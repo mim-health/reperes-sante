@@ -1,0 +1,214 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-led-01-v1-f03-f04-mag01",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "masques-led-risques-precautions",
+          "title": "Les masques de luminothérapie peuvent-ils être dangereux ?",
+          "category": "Santé au quotidien",
+          "keywords": [
+            "masque LED",
+            "luminothérapie",
+            "sécurité",
+            "yeux",
+            "rétine",
+            "photosensibilisation",
+            "lumière bleue"
+          ],
+          "answer": "Les masques LED ne sont pas dénués de risques. Les essais cliniques rapportent surtout des effets indésirables légers et transitoires, mais la sécurité à long terme reste mal documentée. Certaines lumières, notamment bleues, peuvent présenter un risque oculaire selon la dose et le dispositif.",
+          "detail": "Quels effets indésirables ?\n\nUne rougeur, une sécheresse, un inconfort ou une irritation cutanée peuvent survenir. Les personnes présentant une maladie photosensible ou prenant un médicament photosensibilisant doivent demander un avis médical avant utilisation.\n\nEn 2019, l’autorité sanitaire australienne a rappelé un modèle précis de masque anti-acné rouge et bleu en raison d’un risque d’atteinte rétinienne chez certaines personnes prédisposées. Cela ne signifie pas que tous les masques LED présentent ce risque au même degré.\n\nLa sécurité dépend notamment de la longueur d’onde, de l’intensité, de la durée d’exposition et de la protection oculaire.",
+          "usefulInfo": "Respectez la notice, la durée et les protections oculaires prévues par le fabricant. Ne regardez pas directement les LED et ne supposez pas que fermer les yeux suffit. Ne prolongez pas les séances dans l’espoir d’améliorer les résultats. En cas de maladie oculaire ou de traitement photosensibilisant, demandez un avis médical avant de commencer.",
+          "watch": "Arrêtez l’utilisation en cas de brûlure, d’irritation importante, de douleur oculaire ou de trouble visuel. Une baisse brutale de vision impose une évaluation médicale urgente.",
+          "sources": [
+            {
+              "label": "Anses — LED : recommandations pour limiter l’exposition à la lumière bleue (2019).",
+              "url": "https://www.anses.fr/fr/actualite/led-recommandations-lanses-limiter-lexposition-lumiere-bleue"
+            },
+            {
+              "label": "Therapeutic Goods Administration — Rappel d’un masque LED anti-acné pour risque oculaire (2019).",
+              "url": "https://www.tga.gov.au/safety/recalls-and-other-market-actions/market-actions/neutrogena-visibly-clear-light-therapy-acne-mask-and-activator"
+            },
+            {
+              "label": "American Academy of Dermatology — Is red light therapy right for your skin?",
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy"
+            },
+            {
+              "label": "Das RK et al. Efficacy and Safety of At-Home Light-Emitting Diode Photobiomodulation for Facial Rejuvenation: A Systematic Review. Aesthetic Plastic Surgery, 2026.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42875609/"
+            }
+          ],
+          "nextAuditAt": "2027-03-18",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "masques-led-taches-brunes-melasma",
+          "title": "Les masques LED peuvent-ils aggraver les taches brunes ?",
+          "category": "Santé au quotidien",
+          "keywords": [
+            "masque LED",
+            "mélasma",
+            "taches brunes",
+            "hyperpigmentation",
+            "lumière bleue",
+            "phototype"
+          ],
+          "answer": "Certaines longueurs d’onde de la lumière visible, notamment bleues, peuvent stimuler la pigmentation de la peau. En cas de mélasma ou de tendance aux taches brunes, il est donc prudent de demander un avis dermatologique avant d’utiliser un masque LED multicolore.",
+          "detail": "Le mélasma se manifeste souvent par des zones pigmentées symétriques du visage. Les ultraviolets ne sont pas les seuls rayonnements susceptibles d’aggraver ces taches : une partie de la lumière visible peut également favoriser la production de mélanine.\n\nUne étude de Duteil et collaborateurs, publiée en 2014, a montré qu’une exposition expérimentale à une lumière bleue-violette de 415 nm pouvait induire une pigmentation durable chez des volontaires de phototypes III et IV, parfois jusqu’à trois mois. La lumière rouge de 630 nm n’a pas provoqué le même effet dans cette étude.\n\nCes résultats ne permettent pas de quantifier le risque de chaque masque commercial, ni d’affirmer que la lumière rouge traite efficacement le mélasma.",
+          "usefulInfo": "En cas de mélasma, privilégiez la photoprotection. Une protection solaire à large spectre, teintée avec des pigments tels que les oxydes de fer, peut aider à limiter l’effet de certaines longueurs d’onde visibles. Le traitement des taches dépend de leur origine.",
+          "watch": "Si une tache nouvelle apparaît, change d’aspect ou persiste, faites-la examiner. N’essayez pas de traiter une lésion pigmentée non identifiée avec un appareil lumineux.",
+          "sources": [
+            {
+              "label": "Duteil L et al. Differences in visible light-induced pigmentation according to wavelengths. Pigment Cell Melanoma Res. 2014;27:822–826.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24888214/"
+            },
+            {
+              "label": "Castanedo-Cazares JP et al. Near-visible light and UV photoprotection in the treatment of melasma: a double-blind randomized trial. 2014.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/"
+            }
+          ],
+          "nextAuditAt": "2027-03-18",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "mag-masques-led-anti-age",
+          "title": "Masques LED anti-âge : révolution dermatologique ou simple marketing ?",
+          "seoTitle": "Masques LED anti-âge : révolution dermatologique ou simple marketing ?",
+          "answer": "Les masques lumineux promettent une peau plus lisse, moins de rides et moins de boutons. La recherche récente confirme certains bénéfices, mais ne valide pas toutes les promesses du marché.",
+          "html": "<h1>Masques LED anti-âge : révolution dermatologique ou simple marketing ?</h1><p><strong>Les masques lumineux promettent une peau plus lisse, moins de rides et moins de boutons. La recherche récente confirme certains bénéfices, mais ne valide pas toutes les promesses du marché.</strong></p><h2>Des résultats réels, mais à relativiser</h2><p>Une revue systématique publiée en octobre 2026 a regroupé huit études et 365 participants concernant les dispositifs LED de rajeunissement facial utilisables à domicile. Elle suggère un bénéfice sur certaines ridules et caractéristiques de la peau. Un essai randomisé portant sur 95 femmes a cependant retrouvé des différences sur certaines mesures photographiques, sans amélioration significative sur l’échelle clinique des rides évaluée en aveugle. La durabilité du bénéfice reste incertaine.</p><h2>L’acné : une autre piste</h2><p>Une méta-analyse publiée dans JAMA Dermatology en 2025, portant sur six essais et 216 participants, a retrouvé des résultats encourageants dans l’acné légère à modérée. Les LED bleues et rouges peuvent être des options complémentaires. Elles ne remplacent pas systématiquement les traitements classiques.</p><h2>Tous les masques ne se valent pas</h2><p>En mai 2026, une étude a mesuré les émissions lumineuses de quatre masques commercialisés. Elle a mis en évidence des différences importantes de longueurs d’onde et de puissance. Deux appareils présentant le même nombre de couleurs ou la même durée de séance peuvent donc délivrer des doses différentes. Le prix et le nombre de LED ne démontrent pas à eux seuls l’efficacité.</p><h2>Avant d’acheter, cinq questions à poser</h2><p>Le fabricant indique-t-il les longueurs d’onde, la puissance reçue par la peau et la dose d’énergie par séance ? Existe-t-il un essai clinique sur le modèle lui-même ? La notice fournit-elle des précautions et une protection oculaire adaptées ? Les résultats annoncés sont-ils réalistes ?</p><h2>Le verdict MACASANTÉ</h2><p>Un masque LED rouge ou proche infrarouge peut être un complément cosmétique, à condition d’avoir des attentes réalistes et de respecter les précautions d’emploi. Les données sont encore insuffisantes pour recommander indistinctement tous les appareils. En cas d’acné importante, de mélasma, de maladie oculaire ou de médicament photosensibilisant, un avis médical est préférable. La photoprotection demeure essentielle.</p>",
+          "sources": [
+            {
+              "label": "Das RK et al. Efficacy and Safety of At-Home Light-Emitting Diode Photobiomodulation for Facial Rejuvenation: A Systematic Review. Aesthetic Plastic Surgery, 2026.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42875609/"
+            },
+            {
+              "label": "Bragato EF et al. Role of photobiomodulation application frequency in facial rejuvenation. 2025.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40167796/"
+            },
+            {
+              "label": "Ershadi S, Barbieri JS. At-Home LED Devices for the Treatment of Acne Vulgaris: A Systematic Review and Meta-Analysis. JAMA Dermatology, 2025.",
+              "url": "https://doi.org/10.1001/jamadermatol.2025.0019"
+            },
+            {
+              "label": "Baeza-Moyano D et al. Spectral emission variability in commercial led masks for cosmetic use. Photochem Photobiol Sci. 2026;25:1179–1188.",
+              "url": "https://doi.org/10.1007/s43630-026-00908-x"
+            },
+            {
+              "label": "American Academy of Dermatology — Is red light therapy right for your skin?",
+              "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy"
+            }
+          ],
+          "date": "2026-12-18",
+          "standalone": true,
+          "format": "article",
+          "url": "article-mag-masques-led-anti-age.html",
+          "ficheId": "masques-led-rides-vieillissement-cutane",
+          "category": "Santé au quotidien",
+          "theme": "Dermatologie",
+          "keywords": [
+            "masques LED",
+            "photobiomodulation",
+            "rides",
+            "acné",
+            "lumière rouge",
+            "lumière bleue"
+          ],
+          "nextAuditAt": "2027-03-18"
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "9af2edc8d7ad045b5fc5d92cd6a0a9ed54d536e40e7b70df6b327c0afe5d649c",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-18T19:48:00.812Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-18T19:48:00.813Z",
+      "approval": {
+        "action": "je valide et publie",
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T20:47:41+01:00",
+        "evidence": "Décisions médicales MACA-LED-01 V1 :\nF03 — Validé\nF04 — Validé\nMAG01 — Validé\nPublier les contenus validés sur la branche habituelle et vérifier les URL publiques.",
+        "snapshotHash": "9af2edc8d7ad045b5fc5d92cd6a0a9ed54d536e40e7b70df6b327c0afe5d649c"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "masques-led-risques-precautions",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "8f761309b4f2f9ae24bb205f753395ab8e48f7b52b1f151a7db0ca5c2eec0bb3",
+          "url": "fiches-seo/masques-led-risques-precautions.html",
+          "version": "1c8fb4d1748b1d5b5fdc1bfb3f36a19aabd3fc59395b0e30578f5dcf564f58c3"
+        },
+        {
+          "kind": "fiche",
+          "id": "masques-led-taches-brunes-melasma",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "0e79dcd1b6d273b7641a328ed1c118654a98777819aea1418fba133f401d6ae8",
+          "url": "fiches-seo/masques-led-taches-brunes-melasma.html",
+          "version": "5fb56c1bd2f43970296bd5cbe97cf5c10c2cb4970e565a6e02e02ca1666ef5df"
+        },
+        {
+          "kind": "magazine",
+          "id": "mag-masques-led-anti-age",
+          "assistantPolicy": null,
+          "ficheId": "masques-led-rides-vieillissement-cutane",
+          "textHash": null,
+          "url": "article-mag-masques-led-anti-age.html",
+          "version": "ba6437a46ac2c8d8257da6fe017ae775b728a3479dc7f3f718016dc1e2e54a7c"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "action": "je valide et publie",
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-18T20:47:41+01:00",
+    "evidence": "Décisions médicales MACA-LED-01 V1 :\nF03 — Validé\nF04 — Validé\nMAG01 — Validé\nPublier les contenus validés sur la branche habituelle et vérifier les URL publiques.",
+    "snapshotHash": "9af2edc8d7ad045b5fc5d92cd6a0a9ed54d536e40e7b70df6b327c0afe5d649c"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "masques-led-risques-precautions",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "8f761309b4f2f9ae24bb205f753395ab8e48f7b52b1f151a7db0ca5c2eec0bb3",
+      "url": "fiches-seo/masques-led-risques-precautions.html",
+      "version": "1c8fb4d1748b1d5b5fdc1bfb3f36a19aabd3fc59395b0e30578f5dcf564f58c3"
+    },
+    {
+      "kind": "fiche",
+      "id": "masques-led-taches-brunes-melasma",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "0e79dcd1b6d273b7641a328ed1c118654a98777819aea1418fba133f401d6ae8",
+      "url": "fiches-seo/masques-led-taches-brunes-melasma.html",
+      "version": "5fb56c1bd2f43970296bd5cbe97cf5c10c2cb4970e565a6e02e02ca1666ef5df"
+    },
+    {
+      "kind": "magazine",
+      "id": "mag-masques-led-anti-age",
+      "assistantPolicy": null,
+      "ficheId": "masques-led-rides-vieillissement-cutane",
+      "textHash": null,
+      "url": "article-mag-masques-led-anti-age.html",
+      "version": "ba6437a46ac2c8d8257da6fe017ae775b728a3479dc7f3f718016dc1e2e54a7c"
+    }
+  ]
+}

@@ -3072,6 +3072,91 @@
         "contentHash": "49d014216a930eec04b61c1c4226b650c9510e284560e1495bb7e3e7241e07b0",
         "snapshotHash": "96af80cb1ecb25e68c8ddc9c772cb7a08dd38ca3aeb79227988ab01961f0043f"
       }
+    },
+    {
+      "id": "masques-led-risques-precautions",
+      "title": "Les masques de luminothérapie peuvent-ils être dangereux ?",
+      "category": "Santé au quotidien",
+      "keywords": [
+        "masque LED",
+        "luminothérapie",
+        "sécurité",
+        "yeux",
+        "rétine",
+        "photosensibilisation",
+        "lumière bleue"
+      ],
+      "answer": "Les masques LED ne sont pas dénués de risques. Les essais cliniques rapportent surtout des effets indésirables légers et transitoires, mais la sécurité à long terme reste mal documentée. Certaines lumières, notamment bleues, peuvent présenter un risque oculaire selon la dose et le dispositif.",
+      "detail": "Quels effets indésirables ?\n\nUne rougeur, une sécheresse, un inconfort ou une irritation cutanée peuvent survenir. Les personnes présentant une maladie photosensible ou prenant un médicament photosensibilisant doivent demander un avis médical avant utilisation.\n\nEn 2019, l’autorité sanitaire australienne a rappelé un modèle précis de masque anti-acné rouge et bleu en raison d’un risque d’atteinte rétinienne chez certaines personnes prédisposées. Cela ne signifie pas que tous les masques LED présentent ce risque au même degré.\n\nLa sécurité dépend notamment de la longueur d’onde, de l’intensité, de la durée d’exposition et de la protection oculaire.",
+      "usefulInfo": "Respectez la notice, la durée et les protections oculaires prévues par le fabricant. Ne regardez pas directement les LED et ne supposez pas que fermer les yeux suffit. Ne prolongez pas les séances dans l’espoir d’améliorer les résultats. En cas de maladie oculaire ou de traitement photosensibilisant, demandez un avis médical avant de commencer.",
+      "watch": "Arrêtez l’utilisation en cas de brûlure, d’irritation importante, de douleur oculaire ou de trouble visuel. Une baisse brutale de vision impose une évaluation médicale urgente.",
+      "sources": [
+        {
+          "label": "Anses — LED : recommandations pour limiter l’exposition à la lumière bleue (2019).",
+          "url": "https://www.anses.fr/fr/actualite/led-recommandations-lanses-limiter-lexposition-lumiere-bleue"
+        },
+        {
+          "label": "Therapeutic Goods Administration — Rappel d’un masque LED anti-acné pour risque oculaire (2019).",
+          "url": "https://www.tga.gov.au/safety/recalls-and-other-market-actions/market-actions/neutrogena-visibly-clear-light-therapy-acne-mask-and-activator"
+        },
+        {
+          "label": "American Academy of Dermatology — Is red light therapy right for your skin?",
+          "url": "https://www.aad.org/public/cosmetic/safety/red-light-therapy"
+        },
+        {
+          "label": "Das RK et al. Efficacy and Safety of At-Home Light-Emitting Diode Photobiomodulation for Facial Rejuvenation: A Systematic Review. Aesthetic Plastic Surgery, 2026.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42875609/"
+        }
+      ],
+      "nextAuditAt": "2027-03-18",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T20:47:41+01:00",
+        "evidence": "Décisions médicales MACA-LED-01 V1 :\nF03 — Validé\nF04 — Validé\nMAG01 — Validé\nPublier les contenus validés sur la branche habituelle et vérifier les URL publiques.",
+        "contentHash": "1c8fb4d1748b1d5b5fdc1bfb3f36a19aabd3fc59395b0e30578f5dcf564f58c3",
+        "snapshotHash": "9af2edc8d7ad045b5fc5d92cd6a0a9ed54d536e40e7b70df6b327c0afe5d649c"
+      }
+    },
+    {
+      "id": "masques-led-taches-brunes-melasma",
+      "title": "Les masques LED peuvent-ils aggraver les taches brunes ?",
+      "category": "Santé au quotidien",
+      "keywords": [
+        "masque LED",
+        "mélasma",
+        "taches brunes",
+        "hyperpigmentation",
+        "lumière bleue",
+        "phototype"
+      ],
+      "answer": "Certaines longueurs d’onde de la lumière visible, notamment bleues, peuvent stimuler la pigmentation de la peau. En cas de mélasma ou de tendance aux taches brunes, il est donc prudent de demander un avis dermatologique avant d’utiliser un masque LED multicolore.",
+      "detail": "Le mélasma se manifeste souvent par des zones pigmentées symétriques du visage. Les ultraviolets ne sont pas les seuls rayonnements susceptibles d’aggraver ces taches : une partie de la lumière visible peut également favoriser la production de mélanine.\n\nUne étude de Duteil et collaborateurs, publiée en 2014, a montré qu’une exposition expérimentale à une lumière bleue-violette de 415 nm pouvait induire une pigmentation durable chez des volontaires de phototypes III et IV, parfois jusqu’à trois mois. La lumière rouge de 630 nm n’a pas provoqué le même effet dans cette étude.\n\nCes résultats ne permettent pas de quantifier le risque de chaque masque commercial, ni d’affirmer que la lumière rouge traite efficacement le mélasma.",
+      "usefulInfo": "En cas de mélasma, privilégiez la photoprotection. Une protection solaire à large spectre, teintée avec des pigments tels que les oxydes de fer, peut aider à limiter l’effet de certaines longueurs d’onde visibles. Le traitement des taches dépend de leur origine.",
+      "watch": "Si une tache nouvelle apparaît, change d’aspect ou persiste, faites-la examiner. N’essayez pas de traiter une lésion pigmentée non identifiée avec un appareil lumineux.",
+      "sources": [
+        {
+          "label": "Duteil L et al. Differences in visible light-induced pigmentation according to wavelengths. Pigment Cell Melanoma Res. 2014;27:822–826.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24888214/"
+        },
+        {
+          "label": "Castanedo-Cazares JP et al. Near-visible light and UV photoprotection in the treatment of melasma: a double-blind randomized trial. 2014.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/"
+        }
+      ],
+      "nextAuditAt": "2027-03-18",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T20:47:41+01:00",
+        "evidence": "Décisions médicales MACA-LED-01 V1 :\nF03 — Validé\nF04 — Validé\nMAG01 — Validé\nPublier les contenus validés sur la branche habituelle et vérifier les URL publiques.",
+        "contentHash": "5fb56c1bd2f43970296bd5cbe97cf5c10c2cb4970e565a6e02e02ca1666ef5df",
+        "snapshotHash": "9af2edc8d7ad045b5fc5d92cd6a0a9ed54d536e40e7b70df6b327c0afe5d649c"
+      }
     }
   ]
 }
