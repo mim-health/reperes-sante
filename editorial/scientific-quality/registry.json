@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-18",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 468,
+  "count": 470,
   "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -7992,6 +7992,40 @@
       "sensitive": false,
       "sourceCount": 3,
       "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "masques-led-risques-precautions",
+      "title": "Les masques de luminothérapie peuvent-ils être dangereux ?",
+      "category": "Santé au quotidien",
+      "revision": "0ce3a800bd1805d6f6f7deea64f20be426eb8675652ac618c07c6d7caa182deb",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "masques-led-taches-brunes-melasma",
+      "title": "Les masques LED peuvent-ils aggraver les taches brunes ?",
+      "category": "Santé au quotidien",
+      "revision": "d4361095320d322d7434406952a28e0b3de89c3c915bc0b19edec425ceb7c782",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
