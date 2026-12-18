@@ -27,10 +27,18 @@ jobs:
               return {status:r.status,ms:Date.now()-start,j};
             }catch(err){return {status:0,ms:Date.now()-start,j:{},networkError:safe(err.name)}}
           }
-          function print(name,r,extra={}){console.log(JSON.stringify({probe:name,http:r.status,ms:r.ms,errorCode:safe(r.j?.error?.code),errorType:safe(r.j?.error?.type),networkError:r.networkError??null,...extra}));}
+          function classify(j){
+            const m=String(j?.error?.message||'').toLowerCase();
+            return {missingScopes:/missing scopes?|insufficient scopes?/.test(m),insufficientPermissions:/insufficient permissions?|permission denied|not authorized|unauthorized|access denied/.test(m),invalidKey:/incorrect api key|invalid api key|invalid authentication|invalid credential/.test(m),projectOrOrg:/project|organization/.test(m),modelUnavailable:/model.*(?:not exist|not found|not have access|not available)|(?:not have access|not authorized).*model/.test(m),quotaOrBilling:/quota|billing|credit|payment/.test(m),apiEndpoint:/endpoint|responses api/.test(m),missingScopeNames:['model.request','api.responses.write','responses.write','api.models.read','model.read','api.embeddings.write'].filter(x=>m.includes(x))};
+          }
+          function print(name,r,extra={}){console.log(JSON.stringify({probe:name,http:r.status,ms:r.ms,errorCode:safe(r.j?.error?.code),errorType:safe(r.j?.error?.type),errorClassification:classify(r.j),networkError:r.networkError??null,...extra}));}
           const model='gpt-5.6-terra';
           if(e.OPENAI_API_KEY){
             const api=(path,body)=>call('https://api.openai.com/v1/'+path,{method:'POST',headers:{Authorization:'Bearer '+e.OPENAI_API_KEY,'Content-Type':'application/json'},body:JSON.stringify(body)});
+            const info=await call('https://api.openai.com/v1/models/'+encodeURIComponent(model),{headers:{Authorization:'Bearer '+e.OPENAI_API_KEY}});
+            print('github_model_metadata',info,{requestedModel:model,returnedId:safe(info.j?.id)});
+            const basic=await api('responses',{model,input:'Reply OK.',max_output_tokens:100,store:false});
+            print('github_openai_responses_basic',basic,{requestedModel:model,returnedModel:safe(basic.j?.model),responseStatus:safe(basic.j?.status)});
             const emb=await api('embeddings',{model:'text-embedding-3-small',input:['MACA synthetic diagnostic'],dimensions:512,encoding_format:'float'});
             print('github_openai_embedding',emb,{validVector:emb.j?.data?.[0]?.embedding?.length===512});
             for(const effort of ['none','low']){
