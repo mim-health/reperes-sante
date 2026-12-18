@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-18",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 462,
+  "count": 465,
   "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -7894,6 +7894,54 @@
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "morilles-sechees-intoxication-cuisson",
+      "title": "Les morilles séchées peuvent-elles être toxiques ?",
+      "category": "Digestion & urinaire",
+      "revision": "619dae26a17d9a68716f13176e02e96de6184599e5cb56055158fcff1193bf59",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "huitres-norovirus-gastro-enterite",
+      "title": "Pourquoi les huîtres peuvent-elles provoquer une gastro-entérite ?",
+      "category": "Digestion & urinaire",
+      "revision": "ad0f42cd08129aa95f3ee2fb22dea45db1a019b8c95a358f2c3c14f1a08df5a1",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
+      "sensitive": false,
+      "sourceCount": 5,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "intoxication-alimentaire-signes-gravite",
+      "title": "Intoxication alimentaire : quand faut-il consulter ?",
+      "category": "Digestion & urinaire",
+      "revision": "ed7e696514741345fdd881f3b4a551a1c5b9172b5ec5dd12a032fac31d465094",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
