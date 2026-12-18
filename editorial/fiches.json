@@ -2766,6 +2766,75 @@
         "contentHash": "c7a8199146f8cc1d59fe682229138f4b39c5bd5fed2b0bab74d85a0aa4b19af1",
         "snapshotHash": "554ddf4d066a2a9ba01f9bc89bee5ba8cb99286217257fa91123c5f0b2ee525b"
       }
+    },
+    {
+      "id": "loperamide-diarrhee-utilite-risques",
+      "title": "Diarrhée : pourquoi faut-il éviter de prendre systématiquement de l'Imodium ?",
+      "category": "Digestion & urinaire",
+      "keywords": "imodium lopéramide loperamide antidiarrhéique diarrhée gastro-entérite ralentisseur transit réhydratation",
+      "answer": "Dans la plupart des diarrhées aiguës banales, la prise de lopéramide (Imodium) n'est pas nécessaire. La guérison survient généralement spontanément en quelques jours.\n\nCe médicament ralentit le transit intestinal, mais ne traite pas la cause de la diarrhée.",
+      "detail": "Pourquoi ce médicament peut-il être contre-productif ?\n\nEn ralentissant les contractions intestinales, le lopéramide peut retarder l'élimination des agents infectieux et provoquer une constipation secondaire, parfois plus gênante que la diarrhée initiale.\n\nDans certaines infections digestives, il peut également favoriser des complications.\n\nQuand faut-il particulièrement l'éviter ?\n\n- Fièvre associée à la diarrhée.\n- Présence de sang ou de glaires dans les selles.\n- Diarrhée survenant après une antibiothérapie.\n- Douleurs abdominales importantes ou ventre anormalement gonflé.\n- Suspicion de fécalome.\n\nChez l'enfant, la réhydratation orale est prioritaire et l'automédication par lopéramide est à éviter.\n\nDans quelles situations peut-il être utile ?\n\nChez certains adultes présentant une diarrhée aqueuse sans signe de gravité, une utilisation exceptionnelle et de courte durée peut être envisagée, notamment en cas de déplacement indispensable.",
+      "usefulInfo": "Que faire à la place ?\n\nCompenser les pertes en eau et en sels minéraux, maintenir une alimentation adaptée et surveiller son état général.",
+      "watch": "Une diarrhée persistante, une incapacité à boire ou des signes de déshydratation nécessitent un avis médical.\n\nL'avis MACASANTÉ : dans la plupart des gastro-entérites banales, mieux vaut se réhydrater que chercher à bloquer systématiquement le transit.\n\nNuance bibliographique : Prescrire ne classe pas le lopéramide parmi les médicaments à écarter systématiquement dans le document consulté. Le message de non-utilisation systématique est directement étayé par l'Assurance maladie. Je n'ai pas retrouvé en accès libre de synthèse spécifique de Prescrire permettant de lui attribuer une position plus restrictive.",
+      "sources": [
+        {
+          "label": "Assurance maladie — Gastro-entérite : que faire ?, janvier 2025. Utilisation exceptionnelle des ralentisseurs du transit, pendant moins de deux jours.",
+          "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-adulte/bons-reflexes-que-faire"
+        },
+        {
+          "label": "Assurance maladie — Traitement de la gastro-entérite. Réhydratation prioritaire et indications limitées du lopéramide.",
+          "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-adulte/consultation-traitement"
+        },
+        {
+          "label": "Prescrire — Bilan des médicaments à écarter, 2025. Place du lopéramide dans certaines diarrhées sévères, en complément de la réhydratation, plutôt que la teinture d'opium.",
+          "url": "https://www.prescrire.org/portals/0/Pdf/Bilan/Pour_mieux-soigner_des_medicaments_a_ecarter__bilan_2025.pdf"
+        },
+        {
+          "label": "IDSA — Infectious Diarrhea Guidelines. Utilisation possible chez certains adultes, à éviter dans les diarrhées inflammatoires ou fébriles.",
+          "url": "https://doi.org/10.1093/cid/cix669"
+        }
+      ],
+      "nextAuditAt": "2027-03-18",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T12:00:06+01:00",
+        "evidence": "Validation MACA-1712 V2 :\nF01 — Imodium : éviter l'utilisation systématique : Validé\nF02 — Fausse diarrhée du constipé : Validé\nRS01 — Imodium et diarrhée : Validé\nRS02 — Diarrhée et constipation : Validé\nPréparer les contenus validés pour publication sur la branche habituelle.",
+        "contentHash": "9c359044dd8f94b0aa05de87688ba193386c1987993b1c4e3919066575f477ce",
+        "snapshotHash": "082fdfed4f7afc7ff1400638fda5cf8a5de073f2367ce554ab028e518b7276df"
+      }
+    },
+    {
+      "id": "fausse-diarrhee-constipation-fecalome",
+      "title": "Peut-on avoir la diarrhée alors que l'on est constipé ?",
+      "category": "Seniors",
+      "keywords": "fausse diarrhée constipation fécalome fecalome débordement regorgement selles liquides incontinence personne âgée imodium",
+      "answer": "Oui. Des selles liquides peuvent s'écouler autour d'un amas de selles dures bloqué dans le rectum ou le côlon.\n\nC'est ce que l'on appelle une fausse diarrhée du constipé, ou diarrhée par débordement.",
+      "detail": "Qui est particulièrement concerné ?\n\nLes personnes âgées, les personnes peu mobiles, celles souffrant de constipation chronique ou prenant des médicaments ralentissant le transit.\n\nQuels signes doivent faire évoquer un fécalome ?\n\n- Une constipation ancienne.\n- Une alternance de selles dures et liquides.\n- Des ballonnements et des douleurs abdominales.\n- Des écoulements liquides ou une incontinence fécale inhabituelle.\n\nPourquoi l'Imodium peut-il aggraver la situation ?\n\nEn ralentissant davantage le transit, le lopéramide risque d'aggraver l'accumulation des selles.\n\nLe traitement consiste au contraire à évacuer les selles accumulées et à prendre en charge la constipation.",
+      "watch": "Un examen médical, comprenant si nécessaire un toucher rectal, permet d'orienter le diagnostic.\n\nUne douleur intense, des vomissements ou une distension abdominale importante nécessitent une évaluation urgente.\n\nL'avis MACASANTÉ : avant de traiter une diarrhée, il faut en comprendre la cause. Des selles liquides ne signifient pas toujours que le transit est trop rapide.",
+      "sources": [
+        {
+          "label": "Araghizadeh F. — Fecal Impaction. Clinics in Colon and Rectal Surgery, 2005.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2780143/"
+        },
+        {
+          "label": "Assurance maladie — Constipation de l'adulte.",
+          "url": "https://www.ameli.fr/assure/sante/themes/constipation-adulte/diagnostic-traitement-evolution"
+        }
+      ],
+      "nextAuditAt": "2027-03-18",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T12:00:06+01:00",
+        "evidence": "Validation MACA-1712 V2 :\nF01 — Imodium : éviter l'utilisation systématique : Validé\nF02 — Fausse diarrhée du constipé : Validé\nRS01 — Imodium et diarrhée : Validé\nRS02 — Diarrhée et constipation : Validé\nPréparer les contenus validés pour publication sur la branche habituelle.",
+        "contentHash": "a104b82a42bdc5b201ff51f8cca2184481a83b83aee13477bd4f9c64e596b43f",
+        "snapshotHash": "082fdfed4f7afc7ff1400638fda5cf8a5de073f2367ce554ab028e518b7276df"
+      }
     }
   ]
 }
