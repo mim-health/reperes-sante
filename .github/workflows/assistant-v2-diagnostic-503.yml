@@ -1,0 +1,58 @@
+name: Assistant 503 isolated diagnostic
+on:
+  push:
+    branches: [diagnostic/assistant-503-20261218]
+    paths: ['.github/workflows/assistant-v2-diagnostic-503.yml']
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read-only service and permission probes (no credential values)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          node --input-type=module <<'NODE'
+          const e=process.env;
+          const safe=x=>typeof x==='string'&&/^[a-zA-Z0-9_.-]{1,100}$/.test(x)?x:null;
+          async function call(url,opts={}) {
+            const start=Date.now();
+            try {
+              const r=await fetch(url,{...opts,signal:AbortSignal.timeout(30000)});
+              let j={};try{j=await r.json()}catch{}
+              return {status:r.status,ms:Date.now()-start,j};
+            }catch(err){return {status:0,ms:Date.now()-start,j:{},networkError:safe(err.name)}}
+          }
+          function print(name,r,extra={}){console.log(JSON.stringify({probe:name,http:r.status,ms:r.ms,errorCode:safe(r.j?.error?.code),errorType:safe(r.j?.error?.type),networkError:r.networkError??null,...extra}));}
+          const model='gpt-5.6-terra';
+          if(e.OPENAI_API_KEY){
+            const api=(path,body)=>call('https://api.openai.com/v1/'+path,{method:'POST',headers:{Authorization:'Bearer '+e.OPENAI_API_KEY,'Content-Type':'application/json'},body:JSON.stringify(body)});
+            const emb=await api('embeddings',{model:'text-embedding-3-small',input:['MACA synthetic diagnostic'],dimensions:512,encoding_format:'float'});
+            print('github_openai_embedding',emb,{validVector:emb.j?.data?.[0]?.embedding?.length===512});
+            for(const effort of ['none','low']){
+              const r=await api('responses',{model,reasoning:{effort},input:'Return JSON {"ok":true}. This is a synthetic connectivity test, not a medical query.',text:{format:{type:'json_schema',name:'diagnostic',strict:true,schema:{type:'object',properties:{ok:{type:'boolean'}},required:['ok'],additionalProperties:false}}},max_output_tokens:100,store:false});
+              print('github_openai_responses_'+effort,r,{requestedModel:model,returnedModel:safe(r.j?.model),responseStatus:safe(r.j?.status)});
+            }
+          }else console.log(JSON.stringify({probe:'github_openai',configured:false}));
+          if(e.CLOUDFLARE_API_TOKEN&&e.CLOUDFLARE_ACCOUNT_ID){
+            const base='https://api.cloudflare.com/client/v4/accounts/'+encodeURIComponent(e.CLOUDFLARE_ACCOUNT_ID)+'/workers/scripts/purple-voice-a8e3';
+            const cf=path=>call(base+path,{headers:{Authorization:'Bearer '+e.CLOUDFLARE_API_TOKEN}});
+            const names=['OPENAI_API_KEY','CLÉ_API_OPENAI','CLE_API_OPENAI','RATE_LIMIT_SALT','RATE_LIMITER'];
+            const secrets=await cf('/secrets');
+            print('cloudflare_secret_metadata',secrets,{success:secrets.j?.success===true,expectedNames:Object.fromEntries(names.map(name=>[name,Array.isArray(secrets.j?.result)&&secrets.j.result.some(x=>x.name===name)]))});
+            const settings=await cf('/settings');
+            print('cloudflare_binding_metadata',settings,{success:settings.j?.success===true,expectedBindings:Object.fromEntries(names.map(name=>[name,Array.isArray(settings.j?.result?.bindings)?(settings.j.result.bindings.find(x=>x.name===name)?.type??null):null])),observabilityEnabled:settings.j?.result?.observability?.enabled??null});
+            const deployments=await cf('/deployments');
+            const dep=deployments.j?.result?.deployments?.[0];
+            print('cloudflare_deployment_metadata',deployments,{success:deployments.j?.success===true,latestCreatedOn:dep?.created_on??null,activeVersionCount:dep?.versions?.length??null});
+          }else console.log(JSON.stringify({probe:'cloudflare_metadata',configured:false}));
+          const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
+          const ready=await call(endpoint+'?maca_public_ready=1');
+          print('worker_ready',ready,{revision:safe(ready.j?.worker_revision),artifactVersion:safe(ready.j?.artifact_version)});
+          const query=await call(endpoint,{method:'POST',headers:{Origin:'https://macasante.fr','Content-Type':'application/json'},body:JSON.stringify({question:'Durée du traitement anticoagulant après une embolie pulmonaire ?'})});
+          print('worker_synthetic_request',query,{workerError:safe(query.j?.error),answerStatus:safe(query.j?.status),artifactVersion:safe(query.j?.meta?.artifact_version)});
+          NODE
