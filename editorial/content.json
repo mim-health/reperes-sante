@@ -13744,6 +13744,46 @@
         "contentHash": "4041ca17f8e2f5c5993ca0a3296a97a0ac3db7344983ce842d72b025f9b73425",
         "snapshotHash": "554ddf4d066a2a9ba01f9bc89bee5ba8cb99286217257fa91123c5f0b2ee525b"
       }
+    },
+    {
+      "id": "mag-morilles-sechees-preparation",
+      "title": "Morilles séchées : cette erreur de préparation peut gâcher votre réveillon",
+      "seoTitle": "Morilles séchées : cette erreur de préparation peut gâcher votre réveillon",
+      "answer": "Les morilles accompagnent traditionnellement les volailles et les sauces des repas de fête. Pourtant, même lorsqu'elles sont achetées dans le commerce, elles nécessitent des précautions particulières.",
+      "html": "<h1>Morilles séchées : cette erreur de préparation peut gâcher votre réveillon</h1><p><strong>Les morilles accompagnent traditionnellement les volailles et les sauces des repas de fête. Pourtant, même lorsqu'elles sont achetées dans le commerce, elles nécessitent des précautions particulières.</strong></p><p>Le 14 décembre 2026, une alerte sanitaire relayée par l'AFP a rappelé les risques d'intoxication liés aux morilles séchées insuffisamment cuites.</p><p>Entre 2024 et 2025, les centres antipoison français ont recensé 156 intoxications liées à la consommation de morilles.</p><p>Une erreur fréquente consiste à simplement réhydrater les champignons avant de les incorporer à une préparation culinaire.</p><p>Or, le trempage ne remplace pas la cuisson.</p><p>Pour limiter les risques, les autorités sanitaires recommandent une cuisson de 15 minutes dans l'eau bouillante ou de 20 à 30 minutes à la poêle, y compris pour les morilles préalablement réhydratées.</p><p>L'eau utilisée pour le trempage ou la cuisson ne doit pas être réutilisée pour préparer une sauce.</p><p><strong>L'avis MACASANTÉ :</strong> il ne s'agit pas de renoncer aux morilles pendant les fêtes, mais de respecter les conditions permettant de les consommer avec davantage de sécurité.</p><h2>Sources</h2><p><a href=\"https://information.tv5monde.com/france/morilles-sechees-intoxications-parfois-graves-souvent-par-manque-de-cuisson-alerte-une-agence-sanitaire-2848938\">AFP, 14 décembre 2026 — Alerte de l'ANSES sur les morilles séchées</a></p><p><a href=\"https://www.anses.fr/system/files/VigilAnses_N30%20FR.pdf#page=6\">Vigil’Anses n° 30, décembre 2026 — Morilles séchées : les réhydrater et bien les cuire avant de les consommer (p. 6–9)</a></p>",
+      "sources": [
+        {
+          "label": "AFP — Alerte sanitaire sur les morilles séchées, 14 décembre 2026",
+          "url": "https://information.tv5monde.com/france/morilles-sechees-intoxications-parfois-graves-souvent-par-manque-de-cuisson-alerte-une-agence-sanitaire-2848938"
+        },
+        {
+          "label": "Vigil’Anses n° 30, décembre 2026 — Morilles séchées : les réhydrater et bien les cuire avant de les consommer (p. 6–9)",
+          "url": "https://www.anses.fr/system/files/VigilAnses_N30%20FR.pdf#page=6"
+        }
+      ],
+      "date": "2026-12-18",
+      "standalone": true,
+      "format": "article",
+      "url": "article-mag-morilles-sechees-preparation.html",
+      "ficheId": "morilles-sechees-intoxication-cuisson",
+      "category": "Prévention & dépistage",
+      "theme": "Nutrition",
+      "keywords": [
+        "morilles",
+        "intoxication",
+        "cuisson",
+        "réveillon"
+      ],
+      "nextAuditAt": "2027-03-18",
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T12:12:02+01:00",
+        "evidence": "Décisions médicales MACA-1812 V1 du 18/12/2026 :\nF01 — Morilles séchées et intoxication : Validé\nF02 — Huîtres et gastro-entérite : Validé\nF03 — Intoxication alimentaire : signes de gravité : Validé\nMAG01 — Morilles : erreur de préparation : Validé\nRS01 — Attention aux morilles : Refusé\nRS02 — Le citron désinfecte-t-il les huîtres ? : Refusé\nRS03 — Conservation des restes : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après contrôle des sources et des doublons. Préserver les validations antérieures et vérifier la publication.",
+        "contentHash": "88aea666d9490376e00b96a845845ccbbb2cd4087d071970720898e56708ddd2",
+        "snapshotHash": "82191bcbbef6506de6c54c5ae273f4f8dea312e8f37e3b920f483f1830e05053"
+      }
     }
   ],
   "editions": [

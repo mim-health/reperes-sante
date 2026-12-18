@@ -2835,6 +2835,118 @@
         "contentHash": "a104b82a42bdc5b201ff51f8cca2184481a83b83aee13477bd4f9c64e596b43f",
         "snapshotHash": "082fdfed4f7afc7ff1400638fda5cf8a5de073f2367ce554ab028e518b7276df"
       }
+    },
+    {
+      "id": "morilles-sechees-intoxication-cuisson",
+      "title": "Les morilles séchées peuvent-elles être toxiques ?",
+      "category": "Digestion & urinaire",
+      "keywords": "morilles morille champignons séchés intoxication cuisson réhydratation fête centre antipoison",
+      "answer": "Oui. Même achetées dans le commerce, les morilles peuvent provoquer une intoxication lorsqu'elles sont consommées crues ou insuffisamment cuites.\n\nLes faire tremper dans l'eau ne suffit pas à les rendre consommables.",
+      "detail": "Pourquoi les morilles peuvent-elles être toxiques ?\n\nLes morilles comestibles contiennent des substances susceptibles de provoquer des troubles digestifs et parfois neurologiques lorsqu'elles sont mal préparées.\n\nLe séchage ne dispense pas d'une cuisson suffisante.\n\nQuels symptômes peuvent apparaître ?\n\nDes nausées, des vomissements, des douleurs abdominales, une diarrhée et parfois des vertiges ou des troubles de l'équilibre.",
+      "usefulInfo": "Comment préparer les morilles ?\n\nL'ANSES recommande une cuisson suffisante, y compris pour les morilles séchées après leur réhydratation :\n\n- 15 minutes dans l'eau bouillante ;\n- ou 20 à 30 minutes à la poêle ;\n- ne pas réutiliser l'eau de réhydratation ou de cuisson dans une sauce.",
+      "watch": "Que faire en cas de symptômes ?\n\nContacter rapidement un centre antipoison en précisant la nature des champignons consommés. Conserver l'emballage et les éventuels restes.\n\nEn cas de troubles neurologiques importants, de malaise ou d'altération de la conscience, appeler le 15.\n\nÀ retenir : réhydrater une morille séchée ne remplace jamais sa cuisson.\n\nNiveau de preuve : toxicovigilance et recommandations sanitaires.",
+      "sources": [
+        {
+          "label": "AFP — Alerte sanitaire sur les morilles séchées, 14 décembre 2026",
+          "url": "https://information.tv5monde.com/france/morilles-sechees-intoxications-parfois-graves-souvent-par-manque-de-cuisson-alerte-une-agence-sanitaire-2848938"
+        },
+        {
+          "label": "ANSES — Conseils sanitaires pour les fêtes, 15 décembre 2026",
+          "url": "https://www.anses.fr/fr/actualite/conseils-fetes-fin-dannee-risque"
+        },
+        {
+          "label": "Vigil’Anses n° 30, décembre 2026 — Morilles séchées : les réhydrater et bien les cuire avant de les consommer (p. 6–9)",
+          "url": "https://www.anses.fr/system/files/VigilAnses_N30%20FR.pdf#page=6"
+        }
+      ],
+      "nextAuditAt": "2027-03-18",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T12:12:02+01:00",
+        "evidence": "Décisions médicales MACA-1812 V1 du 18/12/2026 :\nF01 — Morilles séchées et intoxication : Validé\nF02 — Huîtres et gastro-entérite : Validé\nF03 — Intoxication alimentaire : signes de gravité : Validé\nMAG01 — Morilles : erreur de préparation : Validé\nRS01 — Attention aux morilles : Refusé\nRS02 — Le citron désinfecte-t-il les huîtres ? : Refusé\nRS03 — Conservation des restes : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après contrôle des sources et des doublons. Préserver les validations antérieures et vérifier la publication.",
+        "contentHash": "58c2d5ce280926c3747c0a3cb437ba1ea0724f998a1553a54675064c14959a3c",
+        "snapshotHash": "82191bcbbef6506de6c54c5ae273f4f8dea312e8f37e3b920f483f1830e05053"
+      }
+    },
+    {
+      "id": "huitres-norovirus-gastro-enterite",
+      "title": "Pourquoi les huîtres peuvent-elles provoquer une gastro-entérite ?",
+      "category": "Digestion & urinaire",
+      "keywords": "huîtres huitres norovirus gastro-entérite coquillages citron intoxication alimentaire vibrio",
+      "answer": "Les huîtres filtrent l'eau de mer pour se nourrir. Elles peuvent ainsi concentrer certains micro-organismes présents dans leur environnement, notamment les norovirus, responsables de gastro-entérites.",
+      "detail": "Une huître contaminée a-t-elle un mauvais goût ?\n\nPas nécessairement. Une huître contaminée par un virus peut présenter un aspect, une odeur et un goût habituels.\n\nLe citron protège-t-il des intoxications ?\n\nNon. Quelques gouttes de citron ne permettent pas de désinfecter une huître ni de garantir l'élimination des agents infectieux.\n\nQuels symptômes peuvent survenir ?\n\nDes vomissements, des nausées, des diarrhées et des douleurs abdominales, généralement dans les heures ou les jours suivant la consommation selon l'agent responsable.",
+      "watch": "Qui doit être particulièrement vigilant ?\n\nLes femmes enceintes, les personnes immunodéprimées, les jeunes enfants et les personnes âgées fragiles.\n\nLes personnes atteintes de certaines maladies chroniques du foie sont également exposées à des infections bactériennes potentiellement graves après consommation de coquillages crus.\n\nÀ retenir : une huître fraîche et d'apparence normale n'est pas nécessairement exempte de micro-organismes pathogènes.\n\nNiveau de preuve : données microbiologiques, surveillance épidémiologique et recommandations sanitaires.",
+      "sources": [
+        {
+          "label": "Santé publique France — Prévention des intoxications alimentaires, 17 décembre 2026",
+          "url": "https://invs.santepubliquefrance.fr/les-actualites/comment-limiter-les-risques-dintoxication-alimentaire"
+        },
+        {
+          "label": "ANSES — Conseils sanitaires pour les fêtes, 15 décembre 2026",
+          "url": "https://www.anses.fr/fr/actualite/conseils-fetes-fin-dannee-risque"
+        },
+        {
+          "label": "ANSES — Comment éviter les intoxications alimentaires liées aux norovirus ?, 18 août 2025",
+          "url": "https://www.anses.fr/fr/article/eviter-intoxications-alimentaires-norovirus"
+        },
+        {
+          "label": "CDC — Vibrio and Oysters, 14 mai 2024",
+          "url": "https://www.cdc.gov/vibrio/prevention/vibrio-and-oysters.html"
+        },
+        {
+          "label": "CDC — Preventing Vibrio Infection, 7 juillet 2025",
+          "url": "https://www.cdc.gov/vibrio/prevention/index.html"
+        }
+      ],
+      "nextAuditAt": "2027-03-18",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T12:12:02+01:00",
+        "evidence": "Décisions médicales MACA-1812 V1 du 18/12/2026 :\nF01 — Morilles séchées et intoxication : Validé\nF02 — Huîtres et gastro-entérite : Validé\nF03 — Intoxication alimentaire : signes de gravité : Validé\nMAG01 — Morilles : erreur de préparation : Validé\nRS01 — Attention aux morilles : Refusé\nRS02 — Le citron désinfecte-t-il les huîtres ? : Refusé\nRS03 — Conservation des restes : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après contrôle des sources et des doublons. Préserver les validations antérieures et vérifier la publication.",
+        "contentHash": "439d83824b253e852542c8840eefd5433f81e679c14e7df28e410cb7fb127442",
+        "snapshotHash": "82191bcbbef6506de6c54c5ae273f4f8dea312e8f37e3b920f483f1830e05053"
+      }
+    },
+    {
+      "id": "intoxication-alimentaire-signes-gravite",
+      "title": "Intoxication alimentaire : quand faut-il consulter ?",
+      "category": "Digestion & urinaire",
+      "keywords": "intoxication alimentaire toxi-infection collective TIAC signes gravité diarrhée vomissement fièvre déshydratation lopéramide",
+      "answer": "La plupart des gastro-entérites aiguës bénignes guérissent spontanément. Cependant, certains symptômes ou certaines situations nécessitent une consultation rapide.",
+      "detail": "Faut-il prendre un antidiarrhéique ?\n\nDans la plupart des diarrhées aiguës banales, le lopéramide (Imodium) n'est pas nécessaire.\n\nIl ne traite pas la cause de l'infection et doit notamment être évité en présence de fièvre ou de sang dans les selles.\n\nLa priorité est de compenser les pertes hydriques et de surveiller l'état général.",
+      "usefulInfo": "Et si plusieurs personnes sont malades après le même repas ?\n\nIl peut s'agir d'une toxi-infection alimentaire collective.\n\nIl est important de le signaler au médecin, de conserver les informations sur les aliments consommés et de ne pas consommer les restes suspects.",
+      "watch": "Quels signes doivent alerter ?\n\n- Vomissements empêchant de boire.\n- Sang dans les selles.\n- Fièvre importante.\n- Douleurs abdominales intenses.\n- Diminution importante des urines.\n- Faiblesse inhabituelle ou confusion, notamment chez une personne âgée.\n\nÀ retenir : la gravité d'une intoxication alimentaire ne se mesure pas uniquement au nombre de selles.\n\nNiveau de preuve : recommandations cliniques et surveillance sanitaire.",
+      "sources": [
+        {
+          "label": "Santé publique France — Prévention des intoxications alimentaires, 17 décembre 2026",
+          "url": "https://invs.santepubliquefrance.fr/les-actualites/comment-limiter-les-risques-dintoxication-alimentaire"
+        },
+        {
+          "label": "IDSA — Recommandations sur les diarrhées infectieuses",
+          "url": "https://doi.org/10.1093/cid/cix669"
+        },
+        {
+          "label": "Assurance maladie — Gastro-entérite de l'adulte",
+          "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-adulte/bons-reflexes-que-faire"
+        }
+      ],
+      "nextAuditAt": "2027-03-18",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-18T12:12:02+01:00",
+        "evidence": "Décisions médicales MACA-1812 V1 du 18/12/2026 :\nF01 — Morilles séchées et intoxication : Validé\nF02 — Huîtres et gastro-entérite : Validé\nF03 — Intoxication alimentaire : signes de gravité : Validé\nMAG01 — Morilles : erreur de préparation : Validé\nRS01 — Attention aux morilles : Refusé\nRS02 — Le citron désinfecte-t-il les huîtres ? : Refusé\nRS03 — Conservation des restes : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après contrôle des sources et des doublons. Préserver les validations antérieures et vérifier la publication.",
+        "contentHash": "07c12aad20f74657be44a14bb2ee89cc1aff32558db6ee1cd03303b983e810c4",
+        "snapshotHash": "82191bcbbef6506de6c54c5ae273f4f8dea312e8f37e3b920f483f1830e05053"
+      }
     }
   ]
 }
