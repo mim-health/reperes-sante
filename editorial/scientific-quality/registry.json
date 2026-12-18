@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-18",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 466,
+  "count": 468,
   "overdue": 197,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -7960,6 +7960,38 @@
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "masques-led-rides-vieillissement-cutane",
+      "title": "Les masques LED sont-ils efficaces contre les rides ?",
+      "category": "Santé au quotidien",
+      "revision": "d2d0bf52bd60b4c39ddb36a1965e3d5cacc21e4b8a8737840bb83a2320ec8b3a",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "lumiere-led-traitement-acne",
+      "title": "La lumière LED peut-elle traiter l'acné ?",
+      "category": "Ados",
+      "revision": "bd81a508f678bf93ccfeb236cfe72ce6919212c90561b9ec5353aa8151daa6ec",
+      "historicalDate": "2026-12-18",
+      "deadline": "2027-03-18",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
