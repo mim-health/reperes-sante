@@ -7474,5 +7474,51 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "masques-led-rides-vieillissement-cutane",
     "version": "ba6437a46ac2c8d8257da6fe017ae775b728a3479dc7f3f718016dc1e2e54a7c"
+  },
+  {
+    "id": "alcool-coeur-digestion-sommeil",
+    "url": "mag-alcool-coeur-digestion-sommeil.html",
+    "title": "Un verre de vin pour le cœur, un digestif pour l’estomac : faut-il encore y croire ?",
+    "format": "article",
+    "category": "Décryptage",
+    "theme": "Prévention & dépistage",
+    "date": "2026-12-22",
+    "status": "PUBLISHED",
+    "excerpt": "Le vin censé protéger les artères, le digestif censé aider l’estomac et le dernier verre pour mieux dormir ont en commun une réputation que les données scientifiques ne confirment pas.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "alcool",
+      "vin",
+      "reflux",
+      "palpitations",
+      "sommeil"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "b7625d507c03afd650710ae6199b40c0490f864a0109840fd7048b7e67efdac7"
+  },
+  {
+    "id": "enlicitide-cholesterol-traitement-oral",
+    "url": "mag-enlicitide-cholesterol-traitement-oral.html",
+    "title": "Cholestérol : un nouveau comprimé pourrait-il remplacer les statines ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Cœur & circulation",
+    "date": "2026-12-22",
+    "status": "PUBLISHED",
+    "excerpt": "L’enlicitide, un inhibiteur oral de PCSK9, a obtenu un avis favorable du comité scientifique de l’Agence européenne des médicaments le 10 décembre 2026. Ses résultats sur le LDL-cholestérol sont prometteurs, mais il ne remplace pas d’emblée les statines.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "enlicitide",
+      "PCSK9",
+      "cholestérol",
+      "statines",
+      "CORALreef"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "6be4f534ccbea9a32ebf1efa8104274119194dcd82c353b52a873cf9da594644"
   }
 ];

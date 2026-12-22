@@ -2,11 +2,23 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "8274e6dac5da1987228bf6a2be6e8468b2e6be75d9eb6991b52b6052e78f94de",
+  "sourceFingerprint": "62670d91bd1b2f951f430ef136e894fbf07b99f3ad29e2dfaf37cc562091ced4",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-alcool-coeur-digestion-sommeil",
+      "version": "b7625d507c03afd650710ae6199b40c0490f864a0109840fd7048b7e67efdac7",
+      "url": "mag-alcool-coeur-digestion-sommeil.html",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "mag-enlicitide-cholesterol-traitement-oral",
+      "version": "6be4f534ccbea9a32ebf1efa8104274119194dcd82c353b52a873cf9da594644",
+      "url": "mag-enlicitide-cholesterol-traitement-oral.html",
+      "date": "2026-12-22"
+    },
     {
       "id": "mag-mag-morilles-sechees-preparation",
       "version": "88aea666d9490376e00b96a845845ccbbb2cd4087d071970720898e56708ddd2",
