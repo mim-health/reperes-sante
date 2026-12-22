@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-22",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 472,
+  "count": 473,
   "overdue": 202,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -8054,6 +8054,22 @@
       "deadline": "2027-03-22",
       "sensitive": false,
       "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "jambes-lourdes-mauvaise-circulation",
+      "title": "J'ai les jambes lourdes : est-ce forcément un problème de circulation sanguine ?",
+      "category": "Cœur & circulation",
+      "revision": "673882b7ffcf87cb8e8653c0a60d70d1e5b9ef08c6faeca726f5fcfb283842b1",
+      "historicalDate": "2026-12-22",
+      "deadline": "2027-03-22",
+      "sensitive": false,
+      "sourceCount": 11,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
