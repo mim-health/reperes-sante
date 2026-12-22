@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-22",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 470,
-  "overdue": 197,
+  "count": 472,
+  "overdue": 202,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -1874,25 +1874,6 @@
       "review": null
     },
     {
-      "id": "alcool-vin-arteres",
-      "title": "Le vin est-il bon pour les artères et la circulation ?",
-      "category": "Santé au quotidien",
-      "revision": "bfbcf7312f317341344ecd2e32db40024dc331ef19c321c9f42ddbe93bdad276",
-      "historicalDate": "2026-08-20",
-      "deadline": "2026-11-20",
-      "sensitive": false,
-      "sourceCount": 0,
-      "flags": [
-        "NO_DETAIL",
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "alcool-vin-vieillissement",
       "title": "Un verre de vin par jour aide-t-il à mieux vieillir ?",
       "category": "Santé au quotidien",
@@ -2631,24 +2612,6 @@
       "review": null
     },
     {
-      "id": "levure-riz-rouge-cholesterol-efficace",
-      "title": "La levure de riz rouge est-elle vraiment efficace contre le cholestérol ?",
-      "category": "Cœur & circulation",
-      "revision": "0088d26131349e8b2346ed4a372e7e2ff7575b73d9cab13261616a3d8ea79599",
-      "historicalDate": "2026-08-23",
-      "deadline": "2026-11-23",
-      "sensitive": false,
-      "sourceCount": 0,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "statines-dangereuses",
       "title": "Les statines sont-elles dangereuses ?",
       "category": "Santé au quotidien",
@@ -2730,22 +2693,6 @@
       "deadline": "2026-11-24",
       "sensitive": false,
       "sourceCount": 6,
-      "flags": [],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
-      "id": "alcool-transit-digestion",
-      "title": "Pourquoi l’alcool peut-il perturber le transit et la digestion ?",
-      "category": "Digestion & urinaire",
-      "revision": "ab365608e53cd57e519e9fd63e156d19a90dcb3648d850c2816f6bca43f443dc",
-      "historicalDate": "2026-08-24",
-      "deadline": "2026-11-24",
-      "sensitive": false,
-      "sourceCount": 3,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -3161,24 +3108,6 @@
       "title": "Taches brunes sur la peau : vieillissement ou faut-il consulter ?",
       "category": "Santé au quotidien",
       "revision": "b18fa5dabf60964f642019f0b2258b7708c9d0ecd067ced23cbc3996f8523cde",
-      "historicalDate": "2026-08-26",
-      "deadline": "2026-11-26",
-      "sensitive": false,
-      "sourceCount": 0,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
-      "id": "palpitations-quand-consulter",
-      "title": "Palpitations : quand faut-il consulter ?",
-      "category": "Cœur & circulation",
-      "revision": "bd9f8251a750d60754c3b1c987e48ddd11942b61fcb715ce0af7099965676a5a",
       "historicalDate": "2026-08-26",
       "deadline": "2026-11-26",
       "sensitive": false,
@@ -8026,6 +7955,106 @@
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "alcool-vin-arteres",
+      "title": "Le vin rouge protège-t-il vraiment les artères ?",
+      "category": "Prévention & dépistage",
+      "revision": "37fab57a4a7fbca286da6a4484419911ea15e2deb39e4bc13089c8998cd003ba",
+      "historicalDate": "2026-12-22",
+      "deadline": "2027-03-22",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "alcool-transit-digestion",
+      "title": "Pourquoi l’alcool peut-il provoquer des brûlures d’estomac et perturber la digestion ?",
+      "category": "Digestion & urinaire",
+      "revision": "c6bec223e10299652936dd53fdc01651d9e6210858265e3489175cbcb5de8097",
+      "historicalDate": "2026-12-22",
+      "deadline": "2027-03-22",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "palpitations-quand-consulter",
+      "title": "Des palpitations après avoir bu de l’alcool : faut-il s’inquiéter ?",
+      "category": "Cœur & circulation",
+      "revision": "07e1d4f4931a5cd849b4cf710154947a621c99ec7b723a202c3e6f19d7784585",
+      "historicalDate": "2026-12-22",
+      "deadline": "2027-03-22",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "cholesterol-normal-poursuivre-statines",
+      "title": "Mon cholestérol est normal : pourquoi continuer ma statine ?",
+      "category": "Cœur & circulation",
+      "revision": "a819d4ce6a2109b4dd00a3a1f2c2a7cc94edfa6ed4aef3282bb9dac1bbb9d499",
+      "historicalDate": "2026-12-22",
+      "deadline": "2027-03-22",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "levure-riz-rouge-cholesterol-efficace",
+      "title": "La levure de riz rouge est-elle une alternative naturelle aux statines ?",
+      "category": "Cœur & circulation",
+      "revision": "58eb95498ebe387089046b92ad8bb07697b40843cedc7a75979ba683433dcbb6",
+      "historicalDate": "2026-12-22",
+      "deadline": "2027-03-22",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "cholesterol-sans-symptomes",
+      "title": "Peut-on avoir trop de cholestérol sans aucun symptôme ?",
+      "category": "Cœur & circulation",
+      "revision": "f2119587bf9dfe538950962bb2e9e342826d543e90e410841678b9a08471e0b8",
+      "historicalDate": "2026-12-22",
+      "deadline": "2027-03-22",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
