@@ -3157,6 +3157,255 @@
         "contentHash": "5fb56c1bd2f43970296bd5cbe97cf5c10c2cb4970e565a6e02e02ca1666ef5df",
         "snapshotHash": "9af2edc8d7ad045b5fc5d92cd6a0a9ed54d536e40e7b70df6b327c0afe5d649c"
       }
+    },
+    {
+      "id": "alcool-vin-arteres",
+      "title": "Le vin rouge protège-t-il vraiment les artères ?",
+      "category": "Prévention & dépistage",
+      "keywords": [
+        "vin rouge",
+        "alcool",
+        "artères",
+        "resvératrol",
+        "prévention cardiovasculaire"
+      ],
+      "answer": "Non. Le vin rouge contient des polyphénols, dont le resvératrol, mais les études ne justifient pas de boire du vin pour protéger le cœur ou les artères. L’alcool présente des risques propres, quel que soit le type de boisson.",
+      "detail": "L’idée du « paradoxe français » repose notamment sur d’anciennes observations suggérant moins de maladies coronaires chez certains consommateurs modérés. Ces comparaisons sont sensibles aux différences d’alimentation, de mode de vie et d’état de santé. Elles ne prouvent pas que le vin soit protecteur.\n\nDes recherches utilisant des données génétiques, dont une étude publiée en 2024, ne confirment pas de bénéfice de la consommation d’alcool sur la mortalité aux faibles niveaux de consommation. Le resvératrol étudié en laboratoire ne suffit pas à démontrer l’intérêt de boire du vin.\n\nL’alcool augmente notamment le risque de certains cancers et peut favoriser l’hypertension et des troubles du rythme cardiaque.",
+      "usefulInfo": "Les fruits, légumes et légumineuses constituent des sources de composés végétaux sans les risques de l’alcool. Pour protéger ses artères, les mesures prioritaires sont l’activité physique, l’arrêt du tabac et la prise en charge de la pression artérielle et du LDL-cholestérol selon le risque individuel.",
+      "watch": "Ne commencez pas à boire pour votre santé. Si vous consommez de l’alcool, en réduire la quantité et la fréquence réduit les risques ; les repères français ne constituent pas un seuil sans danger.",
+      "sources": [
+        {
+          "label": "OMS Europe — Alcool et risques pour la santé, 2023",
+          "url": "https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health"
+        },
+        {
+          "label": "Kassaw et al. — Alcohol consumption and mortality: Mendelian randomization study, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38508868/"
+        },
+        {
+          "label": "Santé publique France — Repères de consommation d’alcool",
+          "url": "https://www.santepubliquefrance.fr/alcool/donnees"
+        },
+        {
+          "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+          "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+        }
+      ],
+      "nextAuditAt": "2027-03-22",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "contentHash": "84b7647aefef90fc5e7263d87053ee205480407f308cac8a0e3bf948b9645585",
+        "snapshotHash": "846f609882acc0c5227b920322d22f1cda547ad19b53956d4ff6c243c2dc00fc"
+      }
+    },
+    {
+      "id": "alcool-transit-digestion",
+      "title": "Pourquoi l’alcool peut-il provoquer des brûlures d’estomac et perturber la digestion ?",
+      "category": "Digestion & urinaire",
+      "keywords": [
+        "alcool",
+        "digestif",
+        "reflux",
+        "brûlures",
+        "transit"
+      ],
+      "answer": "Un digestif alcoolisé n’a pas démontré de bénéfice sur la digestion. L’alcool peut au contraire déclencher ou aggraver des remontées acides et, chez certaines personnes, perturber le transit intestinal.",
+      "detail": "L’œsophage est normalement protégé des remontées gastriques par une barrière anti-reflux. L’alcool peut perturber cette barrière et favoriser les brûlures, en particulier après un repas copieux ou à proximité du coucher. Il peut aussi irriter le tube digestif et modifier sa motricité.\n\nSelon les personnes, les boissons et les quantités, des ballonnements, des nausées ou des selles liquides peuvent survenir. Une consommation importante et prolongée expose par ailleurs à des maladies du foie et du pancréas. La sensation de chaleur ou de détente après un digestif ne prouve pas une meilleure digestion.",
+      "usefulInfo": "Préférez l’eau, une marche tranquille, des repas moins copieux et évitez de vous allonger pendant environ trois heures après le dîner. Si l’alcool déclenche régulièrement des symptômes, réduisez-le ou évitez-le.",
+      "watch": "Consultez si le reflux se répète, si vous avez du mal à avaler, si vous maigrissez sans raison ou si votre transit reste perturbé. En cas de vomissements sanglants, de selles noires ou de douleur thoracique aiguë inhabituelle, demandez une aide médicale urgente (15 ou 112).",
+      "sources": [
+        {
+          "label": "Assurance maladie — Reflux gastro-œsophagien : diagnostic et traitement",
+          "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements"
+        },
+        {
+          "label": "Assurance maladie — Remontées acides : que faire, quand consulter ?",
+          "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/que-faire-quand-consulter"
+        },
+        {
+          "label": "SNFGE — Pancréatite chronique",
+          "url": "https://www.snfge.org/grand-public/maladies-digestives/pancreatite-chronique"
+        },
+        {
+          "label": "Assurance maladie — Reconnaître une douleur thoracique urgente",
+          "url": "https://www.ameli.fr/assure/sante/themes/douleur-thoracique/reconnaitre-agit-urgence"
+        }
+      ],
+      "nextAuditAt": "2027-03-22",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "contentHash": "b32f0bfb6207726e94fbe858cff0b856e1f084d3f3c52602a5d6795d3d11fd74",
+        "snapshotHash": "846f609882acc0c5227b920322d22f1cda547ad19b53956d4ff6c243c2dc00fc"
+      }
+    },
+    {
+      "id": "palpitations-quand-consulter",
+      "title": "Des palpitations après avoir bu de l’alcool : faut-il s’inquiéter ?",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "alcool",
+        "palpitations",
+        "fibrillation atriale",
+        "arythmie",
+        "ECG"
+      ],
+      "answer": "L’alcool peut accélérer le cœur ou déclencher un trouble du rythme, notamment une fibrillation atriale. Des palpitations brèves sont parfois bénignes, mais il ne faut pas attribuer automatiquement un rythme irrégulier ou persistant à l’alcool.",
+      "detail": "Les palpitations sont la perception de battements rapides, forts ou irréguliers. Elles peuvent correspondre à une accélération normale du cœur, à des extrasystoles ou à une arythmie. Des épisodes de fibrillation atriale peuvent survenir après une consommation d’alcool, parfois même chez des personnes sans maladie cardiaque connue. Chez des patients présentant déjà une fibrillation atriale intermittente, une étude de 2021 a observé un lien entre consommation récente et survenue d’épisodes.\n\nD’autres causes existent : fièvre, anémie, trouble thyroïdien, manque de sommeil, excitants. La durée, les circonstances et le caractère régulier ou non orientent le médecin. Un ECG, parfois complété par un enregistrement prolongé, permet d’identifier le rythme.",
+      "usefulInfo": "Cessez de boire de l’alcool pendant l’épisode, reposez-vous et notez sa durée. Évitez les boissons énergisantes. Consultez si les épisodes persistent, se répètent, surviennent à l’effort ou si votre pouls paraît irrégulier, même si les symptômes ont disparu.",
+      "watch": "Appelez le 15 ou le 112 en cas de douleur thoracique, de difficulté respiratoire, de malaise marqué, de perte de connaissance ou de signes neurologiques soudains.",
+      "sources": [
+        {
+          "label": "Marcus et al. — Acute Consumption of Alcohol and Discrete Atrial Fibrillation Events. Ann Intern Med, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34461028/"
+        },
+        {
+          "label": "Assurance maladie — Que faire en cas de palpitations cardiaques ?",
+          "url": "https://www.ameli.fr/assure/sante/themes/palpitations-cardiaques/bons-reflexes"
+        }
+      ],
+      "nextAuditAt": "2027-03-22",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "contentHash": "02eba9268c96cb16b402b2fb6a79b732b03dd659f2f66442d0f2c45efa1fe8e7",
+        "snapshotHash": "846f609882acc0c5227b920322d22f1cda547ad19b53956d4ff6c243c2dc00fc"
+      }
+    },
+    {
+      "id": "cholesterol-normal-poursuivre-statines",
+      "title": "Mon cholestérol est normal : pourquoi continuer ma statine ?",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "statine",
+        "cholestérol normal",
+        "LDL",
+        "arrêt traitement"
+      ],
+      "answer": "Un LDL-cholestérol revenu à l’objectif sous statine est généralement le signe que le traitement fonctionne, pas que le risque cardiovasculaire a disparu. N’arrêtez pas votre statine de votre propre initiative.",
+      "detail": "Les statines diminuent la production de cholestérol par le foie et favorisent l’élimination du LDL circulant. Elles réduisent le risque d’accidents cardiovasculaires chez les patients pour lesquels leur indication est justifiée.\n\nAprès l’arrêt, le LDL peut remonter car l’effet du médicament cesse. La décision de traiter dépend du risque global, notamment des antécédents cardiovasculaires, de l’âge, du tabagisme, de la tension artérielle et du diabète. Les objectifs de LDL ne sont donc pas identiques pour tous ; un chiffre dans les normes du laboratoire peut rester trop élevé pour une personne à haut risque.\n\nAprès un infarctus ou un autre événement athéroscléreux, la prévention secondaire est généralement poursuivie au long cours. En prévention primaire, la nécessité du traitement est régulièrement réévaluée selon le bénéfice attendu, la tolérance et les préférences du patient.",
+      "usefulInfo": "Discutez de votre objectif personnel de LDL et de la durée du traitement avec votre médecin. Les mesures de prévention restent utiles même sous traitement.",
+      "watch": "Signalez des douleurs musculaires ou une faiblesse inhabituelle. Une faiblesse importante ou des urines foncées nécessitent un avis médical urgent. Ne remplacez pas votre traitement par un complément alimentaire sans avis médical.",
+      "sources": [
+        {
+          "label": "Assurance maladie — Dyslipidémies : traitement",
+          "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+        },
+        {
+          "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+          "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+        }
+      ],
+      "nextAuditAt": "2027-03-22",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "contentHash": "3daf82d7f0adaadb067a5b0c4d86a0169e747f62770cc75e509ea5885ab659c6",
+        "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685"
+      }
+    },
+    {
+      "id": "levure-riz-rouge-cholesterol-efficace",
+      "title": "La levure de riz rouge est-elle une alternative naturelle aux statines ?",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "levure de riz rouge",
+        "monacoline K",
+        "statines",
+        "LDL",
+        "compléments alimentaires"
+      ],
+      "answer": "Certaines préparations de levure de riz rouge réduisent le LDL-cholestérol, car elles contiennent notamment de la monacoline K, chimiquement identique à la lovastatine. Elles ne constituent pas pour autant une alternative plus sûre aux statines.",
+      "detail": "Une méta-analyse d’essais randomisés publiée en 2023 retrouve une baisse du LDL avec les préparations étudiées. Leur composition et leur teneur en substances actives varient : ces résultats ne sont pas transposables à tous les produits commercialisés.\n\nL’action pharmacologique de la monacoline K explique aussi des risques similaires à ceux des statines : douleurs musculaires, atteintes du foie et, rarement, destruction musculaire grave. Des interactions médicamenteuses sont possibles. En 2025, l’EFSA n’a pas pu identifier de niveau de consommation de monacolines dans les compléments alimentaires considéré comme sûr.\n\nCertaines préparations ont fait l’objet d’études, mais on ne peut pas supposer que tous les compléments disponibles préviennent les infarctus et les AVC aussi efficacement qu’un médicament dont le bénéfice clinique a été établi.",
+      "usefulInfo": "N’associez pas la levure de riz rouge à une statine et ne l’utilisez pas en automédication pour contourner une intolérance aux statines. Le médecin peut proposer une adaptation du traitement ou un autre médicament validé selon votre situation.",
+      "watch": "Évitez ces produits en cas de grossesse, d’allaitement, chez les mineurs, après 70 ans et en présence de certaines maladies hépatiques, rénales ou musculaires. En cas de douleurs musculaires importantes, de faiblesse marquée ou d’urines foncées, arrêtez le complément et demandez rapidement un avis médical.",
+      "sources": [
+        {
+          "label": "ANSES — Compléments alimentaires à base de levure de riz rouge, 2014",
+          "url": "https://www.anses.fr/fr/content/complements-alimentaires-base-de-levure-de-riz-rouge-avant-consommation-prenez-conseil"
+        },
+        {
+          "label": "EFSA — Avis scientifique sur la sécurité des monacolines, 2025",
+          "url": "https://doi.org/10.2903/j.efsa.2025.9276"
+        },
+        {
+          "label": "Rahmani et al. — Impact of red yeast rice supplementation on lipid profile, méta-analyse, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36259545/"
+        },
+        {
+          "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+          "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+        }
+      ],
+      "nextAuditAt": "2027-03-22",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "contentHash": "18e57d0ebb1e5910325a03e1c2623ffa1f2dc42a42f11966c6bed3988900e0ff",
+        "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685"
+      }
+    },
+    {
+      "id": "cholesterol-sans-symptomes",
+      "title": "Peut-on avoir trop de cholestérol sans aucun symptôme ?",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "cholestérol",
+        "LDL",
+        "asymptomatique",
+        "dépistage",
+        "athérosclérose"
+      ],
+      "answer": "Oui. Un excès de LDL-cholestérol ne provoque généralement aucun symptôme. On peut se sentir en parfaite santé alors que le risque de développer une maladie cardiovasculaire augmente.",
+      "detail": "Le LDL-cholestérol participe au développement de l’athérosclérose, une accumulation progressive de lipides dans la paroi des artères. Ce processus peut évoluer silencieusement pendant des années.\n\nLa fatigue, les maux de tête ou les jambes lourdes ne permettent pas de diagnostiquer un excès de cholestérol. Dans certaines formes familiales sévères, des dépôts lipidiques visibles sur les tendons peuvent exister, mais ils sont inhabituels.\n\nLe bilan lipidique par prise de sang mesure notamment le LDL, le HDL et les triglycérides. Le résultat doit être interprété avec l’ensemble des facteurs de risque et les antécédents.",
+      "usefulInfo": "Demandez à votre médecin quand réaliser un bilan lipidique, notamment si vous avez des antécédents familiaux de maladie cardiovasculaire précoce ou d’hypercholestérolémie.",
+      "watch": "N’attendez pas de ressentir un symptôme pour vous faire dépister si un bilan est indiqué. Une douleur thoracique aiguë ou des signes soudains d’AVC nécessitent d’appeler le 15 ou le 112.",
+      "sources": [
+        {
+          "label": "Assurance maladie — Dyslipidémies : diagnostic et surveillance",
+          "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/diagnostic-surveillance"
+        },
+        {
+          "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+          "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+        },
+        {
+          "label": "Assurance maladie — Reconnaître une douleur thoracique urgente",
+          "url": "https://www.ameli.fr/assure/sante/themes/douleur-thoracique/reconnaitre-agit-urgence"
+        }
+      ],
+      "nextAuditAt": "2027-03-22",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "contentHash": "a92f410d4a5cd02a5a89ce12477d8e97fba9a478522c03829aea3679c6f04e69",
+        "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685"
+      }
     }
   ]
 }

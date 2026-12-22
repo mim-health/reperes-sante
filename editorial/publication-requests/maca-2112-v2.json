@@ -1,0 +1,255 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-2112-v2",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "cholesterol-normal-poursuivre-statines",
+          "title": "Mon cholestérol est normal : pourquoi continuer ma statine ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "statine",
+            "cholestérol normal",
+            "LDL",
+            "arrêt traitement"
+          ],
+          "answer": "Un LDL-cholestérol revenu à l’objectif sous statine est généralement le signe que le traitement fonctionne, pas que le risque cardiovasculaire a disparu. N’arrêtez pas votre statine de votre propre initiative.",
+          "detail": "Les statines diminuent la production de cholestérol par le foie et favorisent l’élimination du LDL circulant. Elles réduisent le risque d’accidents cardiovasculaires chez les patients pour lesquels leur indication est justifiée.\n\nAprès l’arrêt, le LDL peut remonter car l’effet du médicament cesse. La décision de traiter dépend du risque global, notamment des antécédents cardiovasculaires, de l’âge, du tabagisme, de la tension artérielle et du diabète. Les objectifs de LDL ne sont donc pas identiques pour tous ; un chiffre dans les normes du laboratoire peut rester trop élevé pour une personne à haut risque.\n\nAprès un infarctus ou un autre événement athéroscléreux, la prévention secondaire est généralement poursuivie au long cours. En prévention primaire, la nécessité du traitement est régulièrement réévaluée selon le bénéfice attendu, la tolérance et les préférences du patient.",
+          "usefulInfo": "Discutez de votre objectif personnel de LDL et de la durée du traitement avec votre médecin. Les mesures de prévention restent utiles même sous traitement.",
+          "watch": "Signalez des douleurs musculaires ou une faiblesse inhabituelle. Une faiblesse importante ou des urines foncées nécessitent un avis médical urgent. Ne remplacez pas votre traitement par un complément alimentaire sans avis médical.",
+          "sources": [
+            {
+              "label": "Assurance maladie — Dyslipidémies : traitement",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+            },
+            {
+              "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+              "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+            }
+          ],
+          "nextAuditAt": "2027-03-22",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "levure-riz-rouge-cholesterol-efficace",
+          "title": "La levure de riz rouge est-elle une alternative naturelle aux statines ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "levure de riz rouge",
+            "monacoline K",
+            "statines",
+            "LDL",
+            "compléments alimentaires"
+          ],
+          "answer": "Certaines préparations de levure de riz rouge réduisent le LDL-cholestérol, car elles contiennent notamment de la monacoline K, chimiquement identique à la lovastatine. Elles ne constituent pas pour autant une alternative plus sûre aux statines.",
+          "detail": "Une méta-analyse d’essais randomisés publiée en 2023 retrouve une baisse du LDL avec les préparations étudiées. Leur composition et leur teneur en substances actives varient : ces résultats ne sont pas transposables à tous les produits commercialisés.\n\nL’action pharmacologique de la monacoline K explique aussi des risques similaires à ceux des statines : douleurs musculaires, atteintes du foie et, rarement, destruction musculaire grave. Des interactions médicamenteuses sont possibles. En 2025, l’EFSA n’a pas pu identifier de niveau de consommation de monacolines dans les compléments alimentaires considéré comme sûr.\n\nCertaines préparations ont fait l’objet d’études, mais on ne peut pas supposer que tous les compléments disponibles préviennent les infarctus et les AVC aussi efficacement qu’un médicament dont le bénéfice clinique a été établi.",
+          "usefulInfo": "N’associez pas la levure de riz rouge à une statine et ne l’utilisez pas en automédication pour contourner une intolérance aux statines. Le médecin peut proposer une adaptation du traitement ou un autre médicament validé selon votre situation.",
+          "watch": "Évitez ces produits en cas de grossesse, d’allaitement, chez les mineurs, après 70 ans et en présence de certaines maladies hépatiques, rénales ou musculaires. En cas de douleurs musculaires importantes, de faiblesse marquée ou d’urines foncées, arrêtez le complément et demandez rapidement un avis médical.",
+          "sources": [
+            {
+              "label": "ANSES — Compléments alimentaires à base de levure de riz rouge, 2014",
+              "url": "https://www.anses.fr/fr/content/complements-alimentaires-base-de-levure-de-riz-rouge-avant-consommation-prenez-conseil"
+            },
+            {
+              "label": "EFSA — Avis scientifique sur la sécurité des monacolines, 2025",
+              "url": "https://doi.org/10.2903/j.efsa.2025.9276"
+            },
+            {
+              "label": "Rahmani et al. — Impact of red yeast rice supplementation on lipid profile, méta-analyse, 2023",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36259545/"
+            },
+            {
+              "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+              "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+            }
+          ],
+          "nextAuditAt": "2027-03-22",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "cholesterol-sans-symptomes",
+          "title": "Peut-on avoir trop de cholestérol sans aucun symptôme ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "cholestérol",
+            "LDL",
+            "asymptomatique",
+            "dépistage",
+            "athérosclérose"
+          ],
+          "answer": "Oui. Un excès de LDL-cholestérol ne provoque généralement aucun symptôme. On peut se sentir en parfaite santé alors que le risque de développer une maladie cardiovasculaire augmente.",
+          "detail": "Le LDL-cholestérol participe au développement de l’athérosclérose, une accumulation progressive de lipides dans la paroi des artères. Ce processus peut évoluer silencieusement pendant des années.\n\nLa fatigue, les maux de tête ou les jambes lourdes ne permettent pas de diagnostiquer un excès de cholestérol. Dans certaines formes familiales sévères, des dépôts lipidiques visibles sur les tendons peuvent exister, mais ils sont inhabituels.\n\nLe bilan lipidique par prise de sang mesure notamment le LDL, le HDL et les triglycérides. Le résultat doit être interprété avec l’ensemble des facteurs de risque et les antécédents.",
+          "usefulInfo": "Demandez à votre médecin quand réaliser un bilan lipidique, notamment si vous avez des antécédents familiaux de maladie cardiovasculaire précoce ou d’hypercholestérolémie.",
+          "watch": "N’attendez pas de ressentir un symptôme pour vous faire dépister si un bilan est indiqué. Une douleur thoracique aiguë ou des signes soudains d’AVC nécessitent d’appeler le 15 ou le 112.",
+          "sources": [
+            {
+              "label": "Assurance maladie — Dyslipidémies : diagnostic et surveillance",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/diagnostic-surveillance"
+            },
+            {
+              "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+              "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+            },
+            {
+              "label": "Assurance maladie — Reconnaître une douleur thoracique urgente",
+              "url": "https://www.ameli.fr/assure/sante/themes/douleur-thoracique/reconnaitre-agit-urgence"
+            }
+          ],
+          "nextAuditAt": "2027-03-22",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "enlicitide-cholesterol-traitement-oral",
+          "title": "Cholestérol : un nouveau comprimé pourrait-il remplacer les statines ?",
+          "date": "2026-12-22",
+          "category": "Actualité santé",
+          "theme": "Cœur & circulation",
+          "keywords": [
+            "enlicitide",
+            "PCSK9",
+            "cholestérol",
+            "statines",
+            "CORALreef"
+          ],
+          "answer": "L’enlicitide, un inhibiteur oral de PCSK9, a obtenu un avis favorable du comité scientifique de l’Agence européenne des médicaments le 10 décembre 2026. Ses résultats sur le LDL-cholestérol sont prometteurs, mais il ne remplace pas d’emblée les statines.",
+          "url": "mag-enlicitide-cholesterol-traitement-oral.html",
+          "format": "article",
+          "standalone": true,
+          "html": "<h1>Cholestérol : un nouveau comprimé pourrait-il remplacer les statines ?</h1><p>L’enlicitide, un inhibiteur oral de PCSK9, a obtenu un avis favorable du comité scientifique de l’Agence européenne des médicaments le 10 décembre 2026. Ses résultats sur le LDL-cholestérol sont prometteurs, mais il ne remplace pas d’emblée les statines.</p><h2>Un nouveau mécanisme sous forme de comprimé</h2><p>La protéine PCSK9 intervient dans la dégradation des récepteurs du LDL à la surface des cellules du foie. L’enlicitide limite cette dégradation, ce qui facilite l’élimination du LDL circulant. Des inhibiteurs de PCSK9 injectables existent déjà ; la particularité de cette nouvelle molécule est sa prise orale.</p><h2>Que montrent les essais ?</h2><p>L’étude CORALreef Lipids, publiée dans le New England Journal of Medicine en février 2026, a inclus 2 909 adultes ayant une maladie cardiovasculaire athéroscléreuse ou un risque d’en développer une. À 24 semaines, le LDL avait baissé en moyenne de 57,1 % par rapport au départ sous enlicitide, contre une hausse de 3,0 % sous placebo. La différence ajustée entre groupes était de 55,8 points de pourcentage en faveur de l’enlicitide.</p><p>La fréquence globale des effets indésirables était comparable dans les deux groupes de cet essai. L’avis européen mentionne notamment des diarrhées et des vertiges peu fréquents. L’étude était financée par le fabricant.</p><h2>Faire baisser le LDL n’est pas encore prévenir les infarctus</h2><p>Cet essai établit l’efficacité sur le marqueur biologique, mais ne démontre pas à lui seul une réduction des infarctus, AVC ou décès cardiovasculaires. L’essai CORALreef Outcomes évalue précisément ces événements. Ses résultats ne sont pas encore disponibles au 22 décembre 2026.</p><h2>À qui ce médicament pourrait-il s’adresser ?</h2><p>L’avis du CHMP concerne notamment certains adultes dont l’objectif de LDL n’est pas atteint avec la dose maximale tolérée d’une statine, ainsi que ceux qui ne peuvent pas prendre de statine en raison d’une intolérance ou d’une contre-indication. Il ne préconise pas un remplacement systématique des statines.</p><h2>Est-il disponible en France ?</h2><p>Au 22 décembre 2026, l’avis scientifique européen est favorable, mais ne vaut pas encore autorisation de mise sur le marché par la Commission européenne. La commercialisation et les conditions de remboursement en France ne sont pas établies.</p><p>Les statines et les autres traitements ayant démontré un bénéfice clinique conservent leur place. Ne modifiez pas votre traitement en attendant une nouveauté thérapeutique.</p><h2>Sources</h2><ul><li><a href=\"https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra\">EMA — Lipfendra : avis du CHMP du 10 décembre 2026</a></li><li><a href=\"https://doi.org/10.1056/NEJMoa2511002\">Navar et al. — A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide. NEJM, 2026</a></li><li><a href=\"https://clinicaltrials.gov/study/NCT06008756\">ClinicalTrials.gov — CORALreef Outcomes, NCT06008756</a></li><li><a href=\"https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/\">ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025</a></li></ul>",
+          "sources": [
+            {
+              "label": "EMA — Lipfendra : avis du CHMP du 10 décembre 2026",
+              "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra"
+            },
+            {
+              "label": "Navar et al. — A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide. NEJM, 2026",
+              "url": "https://doi.org/10.1056/NEJMoa2511002"
+            },
+            {
+              "label": "ClinicalTrials.gov — CORALreef Outcomes, NCT06008756",
+              "url": "https://clinicaltrials.gov/study/NCT06008756"
+            },
+            {
+              "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+              "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+            }
+          ]
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-22T13:16:33.321Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-22T13:16:33.397Z",
+      "approval": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "action": "je valide et publie",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "cholesterol-normal-poursuivre-statines",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "bc5598cb1847dc0a39b596ccdcdc83c9c56d73f42dd236bcff22691dc7b0a73d",
+          "url": "fiches-seo/cholesterol-normal-poursuivre-statines.html",
+          "version": "3daf82d7f0adaadb067a5b0c4d86a0169e747f62770cc75e509ea5885ab659c6"
+        },
+        {
+          "kind": "fiche",
+          "id": "levure-riz-rouge-cholesterol-efficace",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "83f98f3cfea7bbc8412d247e96d403fb2cfd3477f3670efb5fa86f715cd4c0f0",
+          "url": "fiches-seo/levure-riz-rouge-cholesterol-efficace.html",
+          "version": "18e57d0ebb1e5910325a03e1c2623ffa1f2dc42a42f11966c6bed3988900e0ff"
+        },
+        {
+          "kind": "fiche",
+          "id": "cholesterol-sans-symptomes",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "0a75f281af92779b4c801ee870d9d46621cb9359896be0648df67b174c32599c",
+          "url": "fiches-seo/cholesterol-sans-symptomes.html",
+          "version": "a92f410d4a5cd02a5a89ce12477d8e97fba9a478522c03829aea3679c6f04e69"
+        },
+        {
+          "kind": "magazine",
+          "id": "enlicitide-cholesterol-traitement-oral",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": null,
+          "url": "mag-enlicitide-cholesterol-traitement-oral.html",
+          "version": "6be4f534ccbea9a32ebf1efa8104274119194dcd82c353b52a873cf9da594644"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-22T14:15:58+01:00",
+    "action": "je valide et publie",
+    "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+    "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "cholesterol-normal-poursuivre-statines",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "bc5598cb1847dc0a39b596ccdcdc83c9c56d73f42dd236bcff22691dc7b0a73d",
+      "url": "fiches-seo/cholesterol-normal-poursuivre-statines.html",
+      "version": "3daf82d7f0adaadb067a5b0c4d86a0169e747f62770cc75e509ea5885ab659c6"
+    },
+    {
+      "kind": "fiche",
+      "id": "levure-riz-rouge-cholesterol-efficace",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "83f98f3cfea7bbc8412d247e96d403fb2cfd3477f3670efb5fa86f715cd4c0f0",
+      "url": "fiches-seo/levure-riz-rouge-cholesterol-efficace.html",
+      "version": "18e57d0ebb1e5910325a03e1c2623ffa1f2dc42a42f11966c6bed3988900e0ff"
+    },
+    {
+      "kind": "fiche",
+      "id": "cholesterol-sans-symptomes",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "0a75f281af92779b4c801ee870d9d46621cb9359896be0648df67b174c32599c",
+      "url": "fiches-seo/cholesterol-sans-symptomes.html",
+      "version": "a92f410d4a5cd02a5a89ce12477d8e97fba9a478522c03829aea3679c6f04e69"
+    },
+    {
+      "kind": "magazine",
+      "id": "enlicitide-cholesterol-traitement-oral",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": null,
+      "url": "mag-enlicitide-cholesterol-traitement-oral.html",
+      "version": "6be4f534ccbea9a32ebf1efa8104274119194dcd82c353b52a873cf9da594644"
+    }
+  ]
+}

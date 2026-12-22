@@ -13838,6 +13838,110 @@
         "contentHash": "ba6437a46ac2c8d8257da6fe017ae775b728a3479dc7f3f718016dc1e2e54a7c",
         "snapshotHash": "9af2edc8d7ad045b5fc5d92cd6a0a9ed54d536e40e7b70df6b327c0afe5d649c"
       }
+    },
+    {
+      "id": "alcool-coeur-digestion-sommeil",
+      "title": "Un verre de vin pour le cœur, un digestif pour l’estomac : faut-il encore y croire ?",
+      "date": "2026-12-22",
+      "category": "Décryptage",
+      "theme": "Prévention & dépistage",
+      "keywords": [
+        "alcool",
+        "vin",
+        "reflux",
+        "palpitations",
+        "sommeil"
+      ],
+      "answer": "Le vin censé protéger les artères, le digestif censé aider l’estomac et le dernier verre pour mieux dormir ont en commun une réputation que les données scientifiques ne confirment pas.",
+      "url": "mag-alcool-coeur-digestion-sommeil.html",
+      "format": "article",
+      "standalone": true,
+      "html": "<h1>Un verre de vin pour le cœur, un digestif pour l’estomac : faut-il encore y croire ?</h1><p>Le vin censé protéger les artères, le digestif censé aider l’estomac et le dernier verre pour mieux dormir ont en commun une réputation que les données scientifiques ne confirment pas.</p><h2>Le vin est-il un allié du cœur ?</h2><p>Les polyphénols du vin sont étudiés depuis longtemps. Mais les associations observées chez certains buveurs modérés ne démontrent pas un effet protecteur de l’alcool. Les données actuelles ne justifient pas de recommander le vin en prévention cardiovasculaire. L’alcool peut favoriser une hypertension, des troubles du rythme et certains cancers.</p><h2>Le digestif aide-t-il à digérer ?</h2><p>La sensation de bien-être après un verre ne traduit pas forcément une amélioration de la digestion. L’alcool peut favoriser le reflux et perturber la motricité du tube digestif. Une marche douce et le fait de rester en position verticale après le repas sont préférables.</p><h2>Pourquoi le cœur peut-il s’emballer après une soirée ?</h2><p>L’alcool est un déclencheur possible d’arythmies, notamment de fibrillation atriale. Un épisode persistant ou un pouls irrégulier mérite une évaluation médicale. Si les palpitations s’accompagnent d’un malaise important, d’une douleur thoracique ou d’un essoufflement, appelez le 15 ou le 112.</p><h2>Un verre avant de dormir : une fausse bonne idée</h2><p>Une revue systématique de 27 études publiée en 2025 montre que l’alcool perturbe le sommeil paradoxal, même à faible dose. Une consommation importante peut accélérer l’endormissement, tout en aggravant ces perturbations. S’endormir plus vite ne signifie donc pas mieux dormir.</p><h2>Que retenir pour les repas de fête ?</h2><p>Si vous choisissez de boire, les repères français pour les adultes sont au maximum dix verres standard par semaine, deux par jour, avec des jours sans alcool. Ce sont des plafonds de réduction du risque, non des objectifs ni des garanties de sécurité. Alternez avec de l’eau et n’incitez pas les personnes abstinentes à boire. En cas de dépendance, demander un accompagnement médical avant un arrêt brutal est important.</p><p>L’alcool relève du plaisir éventuel, pas d’une prescription de santé.</p><h2>Sources</h2><ul><li><a href=\"https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health\">OMS Europe — Alcool et risques pour la santé, 2023</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements\">Assurance maladie — Reflux gastro-œsophagien : diagnostic et traitement</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/34461028/\">Marcus et al. — Acute Consumption of Alcohol and Discrete Atrial Fibrillation Events. Ann Intern Med, 2021</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/palpitations-cardiaques/bons-reflexes\">Assurance maladie — Que faire en cas de palpitations cardiaques ?</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/39631226/\">Gardiner et al. — The effect of alcohol on subsequent sleep in healthy adults. Sleep Med Rev, 2025</a></li><li><a href=\"https://www.santepubliquefrance.fr/alcool/donnees\">Santé publique France — Repères de consommation d’alcool</a></li><li><a href=\"https://www.has-sante.fr/upload/docs/application/pdf/2023-10/guide_agir_en_premier_recours_pour_diminuer_le_risque_alcool.pdf\">HAS — Agir en premier recours pour diminuer le risque alcool, 2023</a></li></ul>",
+      "sources": [
+        {
+          "label": "OMS Europe — Alcool et risques pour la santé, 2023",
+          "url": "https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health"
+        },
+        {
+          "label": "Assurance maladie — Reflux gastro-œsophagien : diagnostic et traitement",
+          "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements"
+        },
+        {
+          "label": "Marcus et al. — Acute Consumption of Alcohol and Discrete Atrial Fibrillation Events. Ann Intern Med, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34461028/"
+        },
+        {
+          "label": "Assurance maladie — Que faire en cas de palpitations cardiaques ?",
+          "url": "https://www.ameli.fr/assure/sante/themes/palpitations-cardiaques/bons-reflexes"
+        },
+        {
+          "label": "Gardiner et al. — The effect of alcohol on subsequent sleep in healthy adults. Sleep Med Rev, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39631226/"
+        },
+        {
+          "label": "Santé publique France — Repères de consommation d’alcool",
+          "url": "https://www.santepubliquefrance.fr/alcool/donnees"
+        },
+        {
+          "label": "HAS — Agir en premier recours pour diminuer le risque alcool, 2023",
+          "url": "https://www.has-sante.fr/upload/docs/application/pdf/2023-10/guide_agir_en_premier_recours_pour_diminuer_le_risque_alcool.pdf"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "contentHash": "b7625d507c03afd650710ae6199b40c0490f864a0109840fd7048b7e67efdac7",
+        "snapshotHash": "846f609882acc0c5227b920322d22f1cda547ad19b53956d4ff6c243c2dc00fc"
+      }
+    },
+    {
+      "id": "enlicitide-cholesterol-traitement-oral",
+      "title": "Cholestérol : un nouveau comprimé pourrait-il remplacer les statines ?",
+      "date": "2026-12-22",
+      "category": "Actualité santé",
+      "theme": "Cœur & circulation",
+      "keywords": [
+        "enlicitide",
+        "PCSK9",
+        "cholestérol",
+        "statines",
+        "CORALreef"
+      ],
+      "answer": "L’enlicitide, un inhibiteur oral de PCSK9, a obtenu un avis favorable du comité scientifique de l’Agence européenne des médicaments le 10 décembre 2026. Ses résultats sur le LDL-cholestérol sont prometteurs, mais il ne remplace pas d’emblée les statines.",
+      "url": "mag-enlicitide-cholesterol-traitement-oral.html",
+      "format": "article",
+      "standalone": true,
+      "html": "<h1>Cholestérol : un nouveau comprimé pourrait-il remplacer les statines ?</h1><p>L’enlicitide, un inhibiteur oral de PCSK9, a obtenu un avis favorable du comité scientifique de l’Agence européenne des médicaments le 10 décembre 2026. Ses résultats sur le LDL-cholestérol sont prometteurs, mais il ne remplace pas d’emblée les statines.</p><h2>Un nouveau mécanisme sous forme de comprimé</h2><p>La protéine PCSK9 intervient dans la dégradation des récepteurs du LDL à la surface des cellules du foie. L’enlicitide limite cette dégradation, ce qui facilite l’élimination du LDL circulant. Des inhibiteurs de PCSK9 injectables existent déjà ; la particularité de cette nouvelle molécule est sa prise orale.</p><h2>Que montrent les essais ?</h2><p>L’étude CORALreef Lipids, publiée dans le New England Journal of Medicine en février 2026, a inclus 2 909 adultes ayant une maladie cardiovasculaire athéroscléreuse ou un risque d’en développer une. À 24 semaines, le LDL avait baissé en moyenne de 57,1 % par rapport au départ sous enlicitide, contre une hausse de 3,0 % sous placebo. La différence ajustée entre groupes était de 55,8 points de pourcentage en faveur de l’enlicitide.</p><p>La fréquence globale des effets indésirables était comparable dans les deux groupes de cet essai. L’avis européen mentionne notamment des diarrhées et des vertiges peu fréquents. L’étude était financée par le fabricant.</p><h2>Faire baisser le LDL n’est pas encore prévenir les infarctus</h2><p>Cet essai établit l’efficacité sur le marqueur biologique, mais ne démontre pas à lui seul une réduction des infarctus, AVC ou décès cardiovasculaires. L’essai CORALreef Outcomes évalue précisément ces événements. Ses résultats ne sont pas encore disponibles au 22 décembre 2026.</p><h2>À qui ce médicament pourrait-il s’adresser ?</h2><p>L’avis du CHMP concerne notamment certains adultes dont l’objectif de LDL n’est pas atteint avec la dose maximale tolérée d’une statine, ainsi que ceux qui ne peuvent pas prendre de statine en raison d’une intolérance ou d’une contre-indication. Il ne préconise pas un remplacement systématique des statines.</p><h2>Est-il disponible en France ?</h2><p>Au 22 décembre 2026, l’avis scientifique européen est favorable, mais ne vaut pas encore autorisation de mise sur le marché par la Commission européenne. La commercialisation et les conditions de remboursement en France ne sont pas établies.</p><p>Les statines et les autres traitements ayant démontré un bénéfice clinique conservent leur place. Ne modifiez pas votre traitement en attendant une nouveauté thérapeutique.</p><h2>Sources</h2><ul><li><a href=\"https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra\">EMA — Lipfendra : avis du CHMP du 10 décembre 2026</a></li><li><a href=\"https://doi.org/10.1056/NEJMoa2511002\">Navar et al. — A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide. NEJM, 2026</a></li><li><a href=\"https://clinicaltrials.gov/study/NCT06008756\">ClinicalTrials.gov — CORALreef Outcomes, NCT06008756</a></li><li><a href=\"https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/\">ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025</a></li></ul>",
+      "sources": [
+        {
+          "label": "EMA — Lipfendra : avis du CHMP du 10 décembre 2026",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra"
+        },
+        {
+          "label": "Navar et al. — A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide. NEJM, 2026",
+          "url": "https://doi.org/10.1056/NEJMoa2511002"
+        },
+        {
+          "label": "ClinicalTrials.gov — CORALreef Outcomes, NCT06008756",
+          "url": "https://clinicaltrials.gov/study/NCT06008756"
+        },
+        {
+          "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+          "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-22T14:15:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
+        "contentHash": "6be4f534ccbea9a32ebf1efa8104274119194dcd82c353b52a873cf9da594644",
+        "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685"
+      }
     }
   ],
   "editions": [
