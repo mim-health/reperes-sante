@@ -1,0 +1,348 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-2312-v1",
+    "items": [
+      {
+        "kind": "fiche",
+        "baseVersion": "18e57d0ebb1e5910325a03e1c2623ffa1f2dc42a42f11966c6bed3988900e0ff",
+        "body": {
+          "id": "levure-riz-rouge-cholesterol-efficace",
+          "title": "La levure de riz rouge est-elle une alternative naturelle aux statines ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "levure de riz rouge",
+            "monacoline K",
+            "statines",
+            "LDL",
+            "compléments alimentaires"
+          ],
+          "answer": "Non. La levure de riz rouge contient notamment de la monacoline K, une substance chimiquement identique à la lovastatine. Son origine naturelle ne la protège pas des effets indésirables.\n\nCertaines préparations de levure de riz rouge réduisent le LDL-cholestérol, car elles contiennent notamment de la monacoline K, chimiquement identique à la lovastatine. Elles ne constituent pas pour autant une alternative plus sûre aux statines.",
+          "detail": "Une méta-analyse d’essais randomisés publiée en 2023 retrouve une baisse du LDL avec les préparations étudiées. Leur composition et leur teneur en substances actives varient : ces résultats ne sont pas transposables à tous les produits commercialisés.\n\nL’action pharmacologique de la monacoline K explique aussi des risques similaires à ceux des statines : douleurs musculaires, atteintes du foie et, rarement, destruction musculaire grave. Des interactions médicamenteuses sont possibles. En 2025, l’EFSA n’a pas pu identifier de niveau de consommation de monacolines dans les compléments alimentaires considéré comme sûr.\n\nCertaines préparations ont fait l’objet d’études, mais on ne peut pas supposer que tous les compléments disponibles préviennent les infarctus et les AVC aussi efficacement qu’un médicament dont le bénéfice clinique a été établi.\n\nActualité réglementaire — 23 décembre 2026\n\nCertains compléments alimentaires à base de levure de riz rouge peuvent diminuer le taux de LDL-cholestérol. Cependant, ils peuvent également provoquer des effets indésirables musculaires et hépatiques.\n\nL'Union européenne a décidé d'interdire les monacolines issues de la levure de riz rouge à compter du 29 décembre 2026, avec une période transitoire pour les produits déjà commercialisés.",
+          "usefulInfo": "N’associez pas la levure de riz rouge à une statine et ne l’utilisez pas en automédication pour contourner une intolérance aux statines. Le médecin peut proposer une adaptation du traitement ou un autre médicament validé selon votre situation.\n\nNe remplacez pas votre traitement prescrit par un complément alimentaire sans avis médical. Si vous consommez déjà de la levure de riz rouge, parlez-en à votre médecin ou à votre pharmacien.",
+          "watch": "Évitez ces produits en cas de grossesse, d’allaitement, chez les mineurs, après 70 ans et en présence de certaines maladies hépatiques, rénales ou musculaires. En cas de douleurs musculaires importantes, de faiblesse marquée ou d’urines foncées, arrêtez le complément et demandez rapidement un avis médical.\n\nDes douleurs musculaires importantes, une faiblesse inhabituelle ou des urines foncées nécessitent une évaluation médicale rapide.",
+          "sources": [
+            {
+              "label": "ANSES — Compléments alimentaires à base de levure de riz rouge, 2014",
+              "url": "https://www.anses.fr/fr/content/complements-alimentaires-base-de-levure-de-riz-rouge-avant-consommation-prenez-conseil"
+            },
+            {
+              "label": "EFSA — Avis scientifique sur la sécurité des monacolines, 2025",
+              "url": "https://doi.org/10.2903/j.efsa.2025.9276"
+            },
+            {
+              "label": "Rahmani et al. — Impact of red yeast rice supplementation on lipid profile, méta-analyse, 2023",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36259545/"
+            },
+            {
+              "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
+              "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+            },
+            {
+              "label": "Commission européenne — Règlement (UE) 2026/2677 du 8 décembre 2026, notamment articles 1 à 3",
+              "url": "https://eur-lex.europa.eu/eli/reg/2026/2677/oj"
+            },
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+            }
+          ],
+          "nextAuditAt": "2027-03-23",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "statines-douleurs-musculaires",
+          "title": "Les douleurs musculaires sont-elles toujours causées par les statines ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "statines",
+            "douleurs musculaires",
+            "myalgies",
+            "tolérance",
+            "cholestérol"
+          ],
+          "answer": "Non. Les statines peuvent provoquer des douleurs musculaires, mais toutes les douleurs survenant pendant un traitement ne sont pas nécessairement liées au médicament.",
+          "detail": "Une importante méta-analyse d'essais randomisés publiée dans The Lancet en 2022 a montré un faible excès de symptômes musculaires chez les patients prenant une statine par rapport au placebo.\n\nLes douleurs peuvent également avoir une origine articulaire, musculaire, métabolique ou être liées à un autre médicament.\n\nCela ne signifie pas que les symptômes doivent être ignorés.",
+          "usefulInfo": "En cas de douleurs, consultez votre médecin afin d'en rechercher la cause. Une adaptation du traitement, un changement de molécule ou une autre stratégie thérapeutique peuvent être envisagés.",
+          "sources": [
+            {
+              "label": "Cholesterol Treatment Trialists’ Collaboration. Effect of statin therapy on muscle symptoms. Lancet. 2022;400:832–845.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/36049498/"
+            }
+          ],
+          "nextAuditAt": "2027-03-23",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "statines-stabilisation-plaques-atherome",
+          "title": "Les statines peuvent-elles stabiliser les plaques d'athérome ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "statines",
+            "athérome",
+            "plaques",
+            "LDL",
+            "prévention cardiovasculaire"
+          ],
+          "answer": "Oui. En diminuant le LDL-cholestérol, les statines contribuent à réduire le risque cardiovasculaire et peuvent favoriser la stabilisation des plaques d'athérome.",
+          "detail": "Une plaque d'athérome peut évoluer progressivement dans la paroi d'une artère. Certaines plaques peuvent se rompre et favoriser la formation d'un caillot.\n\nLes statines participent à la prévention de ces complications. Des travaux récents présentés lors du congrès EACVI 2026 suggèrent également des modifications de la composition des plaques sous traitement prolongé.\n\nCes résultats d'imagerie ne signifient pas que les artères sont entièrement débarrassées de leurs plaques.",
+          "usefulInfo": "Le traitement doit s'intégrer dans une stratégie globale comprenant notamment l'activité physique, l'arrêt du tabac, l'alimentation et le contrôle de la pression artérielle.",
+          "sources": [
+            {
+              "label": "ESC — Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering. Communiqué scientifique EACVI, 4 décembre 2026.",
+              "url": "https://www.escardio.org/news/press/press-releases/statins-alter-the-composition-of-atherosclerotic-plaques-independently-of-cholesterol-lowering/"
+            }
+          ],
+          "nextAuditAt": "2027-03-23",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "objectif-ldl-cholesterol-individuel",
+          "title": "Pourquoi mon objectif de cholestérol est-il différent de celui de mon voisin ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "LDL",
+            "cholestérol",
+            "risque cardiovasculaire",
+            "objectifs",
+            "prévention"
+          ],
+          "answer": "Parce que l'objectif de LDL-cholestérol dépend du risque cardiovasculaire individuel et pas uniquement du résultat de la prise de sang.",
+          "detail": "Les antécédents cardiovasculaires, le diabète, le tabagisme, l'âge, la pression artérielle et certaines maladies rénales influencent le risque de complications.\n\nUne personne ayant déjà présenté un infarctus peut ainsi avoir besoin d'un objectif de LDL plus bas qu'une personne sans antécédent cardiovasculaire.",
+          "usefulInfo": "Ne comparez pas directement vos résultats à ceux de votre entourage. Demandez à votre médecin quel objectif correspond à votre situation personnelle.",
+          "sources": [
+            {
+              "label": "HAS — Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours, argumentaire, octobre 2026.",
+              "url": "https://www.has-sante.fr/jcms/p_4613745/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire-argumentaire"
+            },
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+            }
+          ],
+          "nextAuditAt": "2027-03-23",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "interdiction-monacolines-levure-riz-rouge",
+          "title": "Cholestérol : pourquoi l'Europe interdit les monacolines de la levure de riz rouge",
+          "date": "2026-12-23",
+          "category": "Cœur & circulation",
+          "theme": "Cholestérol et prévention cardiovasculaire",
+          "keywords": [
+            "monacolines",
+            "levure de riz rouge",
+            "règlement européen",
+            "cholestérol"
+          ],
+          "answer": "Pendant plusieurs années, la levure de riz rouge a été présentée comme une solution naturelle pour lutter contre l'excès de cholestérol. Pourtant, l'une de ses substances actives possède les mêmes caractéristiques chimiques qu'une statine.",
+          "url": "article-interdiction-monacolines-levure-riz-rouge.html",
+          "format": "article",
+          "standalone": true,
+          "html": "<p><a href=\"magazine.html\">← Le Mag</a></p><article><div class=\"inside\"><p class=\"eyebrow\">LE MAG · CŒUR & CIRCULATION · 23 DÉCEMBRE 2026</p><h1>Cholestérol : pourquoi l'Europe interdit les monacolines de la levure de riz rouge</h1><p class=\"lead\">Pendant plusieurs années, la levure de riz rouge a été présentée comme une solution naturelle pour lutter contre l'excès de cholestérol. Pourtant, l'une de ses substances actives possède les mêmes caractéristiques chimiques qu'une statine.</p>\n<p>La Commission européenne a décidé d'interdire les monacolines issues de la levure de riz rouge dans les denrées alimentaires à partir du 29 décembre 2026.</p>\n<p>Cette décision fait suite aux interrogations des autorités sanitaires sur leur sécurité. Des effets indésirables musculaires et hépatiques ont notamment été signalés.</p>\n<p>Les produits légalement commercialisés avant cette date pourront toutefois rester disponibles jusqu'au 29 décembre 2027.</p>\n<p>Cette actualité rappelle une règle essentielle : un produit naturel n'est pas nécessairement un produit sans danger.</p>\n<p>Si vous prenez un complément alimentaire pour votre cholestérol, demandez conseil à un professionnel de santé. Des alternatives thérapeutiques existent lorsque les statines sont mal tolérées.</p><h2>Sources</h2><ul><li><a href=\"https://eur-lex.europa.eu/eli/reg/2026/2677/oj\">Commission européenne — Règlement (UE) 2026/2677 du 8 décembre 2026, notamment articles 1 à 3</a></li><li><a href=\"https://www.anses.fr/fr/content/complements-alimentaires-base-de-levure-de-riz-rouge-avant-consommation-prenez-conseil\">ANSES — Compléments alimentaires à base de levure de riz rouge, 2014</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement\">Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?</a></li></ul></div></article>",
+          "sources": [
+            {
+              "label": "Commission européenne — Règlement (UE) 2026/2677 du 8 décembre 2026, notamment articles 1 à 3",
+              "url": "https://eur-lex.europa.eu/eli/reg/2026/2677/oj"
+            },
+            {
+              "label": "ANSES — Compléments alimentaires à base de levure de riz rouge, 2014",
+              "url": "https://www.anses.fr/fr/content/complements-alimentaires-base-de-levure-de-riz-rouge-avant-consommation-prenez-conseil"
+            },
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "nettoyer-arteres-cholesterol",
+          "title": "Cholestérol : peut-on vraiment nettoyer ses artères ?",
+          "date": "2026-12-23",
+          "category": "Cœur & circulation",
+          "theme": "Cholestérol et prévention cardiovasculaire",
+          "keywords": [
+            "athérome",
+            "artères",
+            "cholestérol",
+            "prévention",
+            "statines"
+          ],
+          "answer": "L'expression « nettoyer ses artères » est régulièrement utilisée pour promouvoir des aliments, des compléments alimentaires ou des cures.",
+          "url": "article-nettoyer-arteres-cholesterol.html",
+          "format": "article",
+          "standalone": true,
+          "html": "<p><a href=\"magazine.html\">← Le Mag</a></p><article><div class=\"inside\"><p class=\"eyebrow\">LE MAG · CŒUR & CIRCULATION · 23 DÉCEMBRE 2026</p><h1>Cholestérol : peut-on vraiment nettoyer ses artères ?</h1><p class=\"lead\">L'expression « nettoyer ses artères » est régulièrement utilisée pour promouvoir des aliments, des compléments alimentaires ou des cures.</p>\n<p>Mais les plaques d'athérome ne sont pas de simples dépôts que l'on pourrait éliminer avec une boisson ou une cure de quelques jours.</p>\n<p>La prévention cardiovasculaire repose sur une action durable : réduction du LDL-cholestérol lorsque nécessaire, alimentation équilibrée, activité physique, arrêt du tabac et contrôle des autres facteurs de risque.</p>\n<p>Les traitements hypolipémiants peuvent contribuer à stabiliser les plaques et à diminuer le risque de complications.</p>\n<p>L'objectif n'est donc pas de réaliser un nettoyage ponctuel, mais de protéger ses artères sur le long terme.</p><h2>Sources</h2><ul><li><a href=\"https://www.escardio.org/news/press/press-releases/statins-alter-the-composition-of-atherosclerotic-plaques-independently-of-cholesterol-lowering/\">ESC — Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering. Communiqué scientifique EACVI, 4 décembre 2026.</a></li><li><a href=\"https://www.has-sante.fr/jcms/p_4613745/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire-argumentaire\">HAS — Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours, argumentaire, octobre 2026.</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement\">Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?</a></li></ul></div></article>",
+          "sources": [
+            {
+              "label": "ESC — Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering. Communiqué scientifique EACVI, 4 décembre 2026.",
+              "url": "https://www.escardio.org/news/press/press-releases/statins-alter-the-composition-of-atherosclerotic-plaques-independently-of-cholesterol-lowering/"
+            },
+            {
+              "label": "HAS — Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours, argumentaire, octobre 2026.",
+              "url": "https://www.has-sante.fr/jcms/p_4613745/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire-argumentaire"
+            },
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+            }
+          ]
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-23T13:50:03.347Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-23T13:50:03.606Z",
+      "approval": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-23T14:49:35+01:00",
+        "action": "je valide et publie",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2312 V1 — 23/12/2026 :\nF01 — Levure de riz rouge : Validé\nF02 — Statines et douleurs musculaires : Validé\nF03 — Stabilisation des plaques d'athérome : Validé\nF04 — Objectifs individualisés de LDL : Validé\nMAG01 — Interdiction européenne des monacolines : Validé\nMAG02 — Peut-on nettoyer ses artères ? : Validé\nRS01 — Anticholestérol naturel interdit : Refusé\nRS02 — Statines et douleurs : Refusé\nRS03 — Nettoyer ses artères : Refusé\nObservations : \nIntégrer les contenus validés après vérification des doublons, effectuer le commit et vérifier la publication.",
+        "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "levure-riz-rouge-cholesterol-efficace",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "91470f97776ddcf1a9bbece9b52deca4b08dc7e2d662c536736007fcf497f458",
+          "url": "fiches-seo/levure-riz-rouge-cholesterol-efficace.html",
+          "version": "5a5241ef90fbdff9ea3435c548163ca48b18fa621d207c89398f8ea757faf00d"
+        },
+        {
+          "kind": "fiche",
+          "id": "statines-douleurs-musculaires",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "c8961e1bb74f6a03515f08a60bb865b4daa02694c3f2920bec4fce23bfa2e882",
+          "url": "fiches-seo/statines-douleurs-musculaires.html",
+          "version": "e32b6311deae86a9832faf5cd27e4aacdec5cb1317f2ccf1f5cdc625280d6a62"
+        },
+        {
+          "kind": "fiche",
+          "id": "statines-stabilisation-plaques-atherome",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "f7ab3265051dbaa5989faa5167ad7a4c71ab285b1c81cf5b62015467d6145ab2",
+          "url": "fiches-seo/statines-stabilisation-plaques-atherome.html",
+          "version": "6f569da69e3195bdc25c328556a57125f26bdd55fa530fb0c20c2ffc6c89d770"
+        },
+        {
+          "kind": "fiche",
+          "id": "objectif-ldl-cholesterol-individuel",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "293bebe3d4ac938d6127010f45b14a68c29e3bae490d09df32a56727fdc2a4d6",
+          "url": "fiches-seo/objectif-ldl-cholesterol-individuel.html",
+          "version": "cb95559426d3d9e609e8e438d67dfa90925a2a8f645a1371b87aa9f317fc920a"
+        },
+        {
+          "kind": "magazine",
+          "id": "interdiction-monacolines-levure-riz-rouge",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": null,
+          "url": "article-interdiction-monacolines-levure-riz-rouge.html",
+          "version": "5a25dfcf9df7ce951b93452276da44e2b938468e37ac8492f51d8bde3f5a7f83"
+        },
+        {
+          "kind": "magazine",
+          "id": "nettoyer-arteres-cholesterol",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": null,
+          "url": "article-nettoyer-arteres-cholesterol.html",
+          "version": "ae2b0f2bdf7469f4c81bec454898f62c46cbd63eaf172fefc2b85e6fd2e48da6"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-23T14:49:35+01:00",
+    "action": "je valide et publie",
+    "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2312 V1 — 23/12/2026 :\nF01 — Levure de riz rouge : Validé\nF02 — Statines et douleurs musculaires : Validé\nF03 — Stabilisation des plaques d'athérome : Validé\nF04 — Objectifs individualisés de LDL : Validé\nMAG01 — Interdiction européenne des monacolines : Validé\nMAG02 — Peut-on nettoyer ses artères ? : Validé\nRS01 — Anticholestérol naturel interdit : Refusé\nRS02 — Statines et douleurs : Refusé\nRS03 — Nettoyer ses artères : Refusé\nObservations : \nIntégrer les contenus validés après vérification des doublons, effectuer le commit et vérifier la publication.",
+    "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "levure-riz-rouge-cholesterol-efficace",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "91470f97776ddcf1a9bbece9b52deca4b08dc7e2d662c536736007fcf497f458",
+      "url": "fiches-seo/levure-riz-rouge-cholesterol-efficace.html",
+      "version": "5a5241ef90fbdff9ea3435c548163ca48b18fa621d207c89398f8ea757faf00d"
+    },
+    {
+      "kind": "fiche",
+      "id": "statines-douleurs-musculaires",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "c8961e1bb74f6a03515f08a60bb865b4daa02694c3f2920bec4fce23bfa2e882",
+      "url": "fiches-seo/statines-douleurs-musculaires.html",
+      "version": "e32b6311deae86a9832faf5cd27e4aacdec5cb1317f2ccf1f5cdc625280d6a62"
+    },
+    {
+      "kind": "fiche",
+      "id": "statines-stabilisation-plaques-atherome",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "f7ab3265051dbaa5989faa5167ad7a4c71ab285b1c81cf5b62015467d6145ab2",
+      "url": "fiches-seo/statines-stabilisation-plaques-atherome.html",
+      "version": "6f569da69e3195bdc25c328556a57125f26bdd55fa530fb0c20c2ffc6c89d770"
+    },
+    {
+      "kind": "fiche",
+      "id": "objectif-ldl-cholesterol-individuel",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "293bebe3d4ac938d6127010f45b14a68c29e3bae490d09df32a56727fdc2a4d6",
+      "url": "fiches-seo/objectif-ldl-cholesterol-individuel.html",
+      "version": "cb95559426d3d9e609e8e438d67dfa90925a2a8f645a1371b87aa9f317fc920a"
+    },
+    {
+      "kind": "magazine",
+      "id": "interdiction-monacolines-levure-riz-rouge",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": null,
+      "url": "article-interdiction-monacolines-levure-riz-rouge.html",
+      "version": "5a25dfcf9df7ce951b93452276da44e2b938468e37ac8492f51d8bde3f5a7f83"
+    },
+    {
+      "kind": "magazine",
+      "id": "nettoyer-arteres-cholesterol",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": null,
+      "url": "article-nettoyer-arteres-cholesterol.html",
+      "version": "ae2b0f2bdf7469f4c81bec454898f62c46cbd63eaf172fefc2b85e6fd2e48da6"
+    }
+  ]
+}

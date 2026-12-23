@@ -3332,10 +3332,10 @@
         "LDL",
         "compléments alimentaires"
       ],
-      "answer": "Certaines préparations de levure de riz rouge réduisent le LDL-cholestérol, car elles contiennent notamment de la monacoline K, chimiquement identique à la lovastatine. Elles ne constituent pas pour autant une alternative plus sûre aux statines.",
-      "detail": "Une méta-analyse d’essais randomisés publiée en 2023 retrouve une baisse du LDL avec les préparations étudiées. Leur composition et leur teneur en substances actives varient : ces résultats ne sont pas transposables à tous les produits commercialisés.\n\nL’action pharmacologique de la monacoline K explique aussi des risques similaires à ceux des statines : douleurs musculaires, atteintes du foie et, rarement, destruction musculaire grave. Des interactions médicamenteuses sont possibles. En 2025, l’EFSA n’a pas pu identifier de niveau de consommation de monacolines dans les compléments alimentaires considéré comme sûr.\n\nCertaines préparations ont fait l’objet d’études, mais on ne peut pas supposer que tous les compléments disponibles préviennent les infarctus et les AVC aussi efficacement qu’un médicament dont le bénéfice clinique a été établi.",
-      "usefulInfo": "N’associez pas la levure de riz rouge à une statine et ne l’utilisez pas en automédication pour contourner une intolérance aux statines. Le médecin peut proposer une adaptation du traitement ou un autre médicament validé selon votre situation.",
-      "watch": "Évitez ces produits en cas de grossesse, d’allaitement, chez les mineurs, après 70 ans et en présence de certaines maladies hépatiques, rénales ou musculaires. En cas de douleurs musculaires importantes, de faiblesse marquée ou d’urines foncées, arrêtez le complément et demandez rapidement un avis médical.",
+      "answer": "Non. La levure de riz rouge contient notamment de la monacoline K, une substance chimiquement identique à la lovastatine. Son origine naturelle ne la protège pas des effets indésirables.\n\nCertaines préparations de levure de riz rouge réduisent le LDL-cholestérol, car elles contiennent notamment de la monacoline K, chimiquement identique à la lovastatine. Elles ne constituent pas pour autant une alternative plus sûre aux statines.",
+      "detail": "Une méta-analyse d’essais randomisés publiée en 2023 retrouve une baisse du LDL avec les préparations étudiées. Leur composition et leur teneur en substances actives varient : ces résultats ne sont pas transposables à tous les produits commercialisés.\n\nL’action pharmacologique de la monacoline K explique aussi des risques similaires à ceux des statines : douleurs musculaires, atteintes du foie et, rarement, destruction musculaire grave. Des interactions médicamenteuses sont possibles. En 2025, l’EFSA n’a pas pu identifier de niveau de consommation de monacolines dans les compléments alimentaires considéré comme sûr.\n\nCertaines préparations ont fait l’objet d’études, mais on ne peut pas supposer que tous les compléments disponibles préviennent les infarctus et les AVC aussi efficacement qu’un médicament dont le bénéfice clinique a été établi.\n\nActualité réglementaire — 23 décembre 2026\n\nCertains compléments alimentaires à base de levure de riz rouge peuvent diminuer le taux de LDL-cholestérol. Cependant, ils peuvent également provoquer des effets indésirables musculaires et hépatiques.\n\nL'Union européenne a décidé d'interdire les monacolines issues de la levure de riz rouge à compter du 29 décembre 2026, avec une période transitoire pour les produits déjà commercialisés.",
+      "usefulInfo": "N’associez pas la levure de riz rouge à une statine et ne l’utilisez pas en automédication pour contourner une intolérance aux statines. Le médecin peut proposer une adaptation du traitement ou un autre médicament validé selon votre situation.\n\nNe remplacez pas votre traitement prescrit par un complément alimentaire sans avis médical. Si vous consommez déjà de la levure de riz rouge, parlez-en à votre médecin ou à votre pharmacien.",
+      "watch": "Évitez ces produits en cas de grossesse, d’allaitement, chez les mineurs, après 70 ans et en présence de certaines maladies hépatiques, rénales ou musculaires. En cas de douleurs musculaires importantes, de faiblesse marquée ou d’urines foncées, arrêtez le complément et demandez rapidement un avis médical.\n\nDes douleurs musculaires importantes, une faiblesse inhabituelle ou des urines foncées nécessitent une évaluation médicale rapide.",
       "sources": [
         {
           "label": "ANSES — Compléments alimentaires à base de levure de riz rouge, 2014",
@@ -3352,18 +3352,26 @@
         {
           "label": "ESC/EAS — Actualisation des recommandations sur les dyslipidémies, 2025",
           "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"
+        },
+        {
+          "label": "Commission européenne — Règlement (UE) 2026/2677 du 8 décembre 2026, notamment articles 1 à 3",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/2677/oj"
+        },
+        {
+          "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+          "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
         }
       ],
-      "nextAuditAt": "2027-03-22",
+      "nextAuditAt": "2027-03-23",
       "auditIntervalMonths": 3,
       "medicalStatus": "VALIDATED",
       "publicationStatus": "PUBLISHED",
       "validation": {
         "validator": "Dr Romain BEDDOK",
-        "validatedAt": "2026-12-22T14:15:58+01:00",
-        "evidence": "Décisions médicales du Dr Romain BEDDOK — 22/12/2026 :\nMACA-2012 V2 — F01 — Vin rouge et artères : Validé\nMACA-2012 V2 — F02 — Alcool et reflux : Validé\nMACA-2012 V2 — F03 — Alcool et palpitations : Validé\nMACA-2012 V2 — MAG01 — Alcool, cœur, digestion et sommeil : Validé\nMACA-2112 V2 — F01 — Poursuite des statines : Validé\nMACA-2112 V2 — F02 — Levure de riz rouge : Validé\nMACA-2112 V2 — F03 — Cholestérol sans symptômes : Validé\nMACA-2112 V2 — MAG01 — Enlicitide : Validé\nREG01 : En attente. Je valide et publie les contenus sélectionnés des versions V2 sauvegardées, branche feat/v0-magazine, articles Mag autonomes, avec vérification des URL et synchronisation de l’assistant.",
-        "contentHash": "18e57d0ebb1e5910325a03e1c2623ffa1f2dc42a42f11966c6bed3988900e0ff",
-        "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685"
+        "validatedAt": "2026-12-23T14:49:35+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2312 V1 — 23/12/2026 :\nF01 — Levure de riz rouge : Validé\nF02 — Statines et douleurs musculaires : Validé\nF03 — Stabilisation des plaques d'athérome : Validé\nF04 — Objectifs individualisés de LDL : Validé\nMAG01 — Interdiction européenne des monacolines : Validé\nMAG02 — Peut-on nettoyer ses artères ? : Validé\nRS01 — Anticholestérol naturel interdit : Refusé\nRS02 — Statines et douleurs : Refusé\nRS03 — Nettoyer ses artères : Refusé\nObservations : \nIntégrer les contenus validés après vérification des doublons, effectuer le commit et vérifier la publication.",
+        "contentHash": "5a5241ef90fbdff9ea3435c548163ca48b18fa621d207c89398f8ea757faf00d",
+        "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
       }
     },
     {
@@ -3555,6 +3563,106 @@
         "evidence": "Décisions médicales du Dr Romain BEDDOK — VASC-06 V1 du 23/12/2026 :\nF01 — Insuffisance veineuse sans varices visibles : Validé\nF02 — Dermite ocre et pigmentation des chevilles : Validé\nMAG01 — Varices : quand faut-il traiter ? : Validé\nRS01 — Vos chevilles deviennent brunes ? : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après vérification des doublons. Effectuer le commit et vérifier les URL publiques. En cas de blocage, fournir le dossier complet prêt à intégrer.",
         "contentHash": "21f4983e4770398f5e8179ce03b1681c481f56b7ab69dbdc17ed4904fd30e971",
         "snapshotHash": "2db1b7711174d8e24cfb785452495b37e0fee228e6f930ded1c28a6403d3eed1"
+      }
+    },
+    {
+      "id": "statines-douleurs-musculaires",
+      "title": "Les douleurs musculaires sont-elles toujours causées par les statines ?",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "statines",
+        "douleurs musculaires",
+        "myalgies",
+        "tolérance",
+        "cholestérol"
+      ],
+      "answer": "Non. Les statines peuvent provoquer des douleurs musculaires, mais toutes les douleurs survenant pendant un traitement ne sont pas nécessairement liées au médicament.",
+      "detail": "Une importante méta-analyse d'essais randomisés publiée dans The Lancet en 2022 a montré un faible excès de symptômes musculaires chez les patients prenant une statine par rapport au placebo.\n\nLes douleurs peuvent également avoir une origine articulaire, musculaire, métabolique ou être liées à un autre médicament.\n\nCela ne signifie pas que les symptômes doivent être ignorés.",
+      "usefulInfo": "En cas de douleurs, consultez votre médecin afin d'en rechercher la cause. Une adaptation du traitement, un changement de molécule ou une autre stratégie thérapeutique peuvent être envisagés.",
+      "sources": [
+        {
+          "label": "Cholesterol Treatment Trialists’ Collaboration. Effect of statin therapy on muscle symptoms. Lancet. 2022;400:832–845.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36049498/"
+        }
+      ],
+      "nextAuditAt": "2027-03-23",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-23T14:49:35+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2312 V1 — 23/12/2026 :\nF01 — Levure de riz rouge : Validé\nF02 — Statines et douleurs musculaires : Validé\nF03 — Stabilisation des plaques d'athérome : Validé\nF04 — Objectifs individualisés de LDL : Validé\nMAG01 — Interdiction européenne des monacolines : Validé\nMAG02 — Peut-on nettoyer ses artères ? : Validé\nRS01 — Anticholestérol naturel interdit : Refusé\nRS02 — Statines et douleurs : Refusé\nRS03 — Nettoyer ses artères : Refusé\nObservations : \nIntégrer les contenus validés après vérification des doublons, effectuer le commit et vérifier la publication.",
+        "contentHash": "e32b6311deae86a9832faf5cd27e4aacdec5cb1317f2ccf1f5cdc625280d6a62",
+        "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
+      }
+    },
+    {
+      "id": "statines-stabilisation-plaques-atherome",
+      "title": "Les statines peuvent-elles stabiliser les plaques d'athérome ?",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "statines",
+        "athérome",
+        "plaques",
+        "LDL",
+        "prévention cardiovasculaire"
+      ],
+      "answer": "Oui. En diminuant le LDL-cholestérol, les statines contribuent à réduire le risque cardiovasculaire et peuvent favoriser la stabilisation des plaques d'athérome.",
+      "detail": "Une plaque d'athérome peut évoluer progressivement dans la paroi d'une artère. Certaines plaques peuvent se rompre et favoriser la formation d'un caillot.\n\nLes statines participent à la prévention de ces complications. Des travaux récents présentés lors du congrès EACVI 2026 suggèrent également des modifications de la composition des plaques sous traitement prolongé.\n\nCes résultats d'imagerie ne signifient pas que les artères sont entièrement débarrassées de leurs plaques.",
+      "usefulInfo": "Le traitement doit s'intégrer dans une stratégie globale comprenant notamment l'activité physique, l'arrêt du tabac, l'alimentation et le contrôle de la pression artérielle.",
+      "sources": [
+        {
+          "label": "ESC — Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering. Communiqué scientifique EACVI, 4 décembre 2026.",
+          "url": "https://www.escardio.org/news/press/press-releases/statins-alter-the-composition-of-atherosclerotic-plaques-independently-of-cholesterol-lowering/"
+        }
+      ],
+      "nextAuditAt": "2027-03-23",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-23T14:49:35+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2312 V1 — 23/12/2026 :\nF01 — Levure de riz rouge : Validé\nF02 — Statines et douleurs musculaires : Validé\nF03 — Stabilisation des plaques d'athérome : Validé\nF04 — Objectifs individualisés de LDL : Validé\nMAG01 — Interdiction européenne des monacolines : Validé\nMAG02 — Peut-on nettoyer ses artères ? : Validé\nRS01 — Anticholestérol naturel interdit : Refusé\nRS02 — Statines et douleurs : Refusé\nRS03 — Nettoyer ses artères : Refusé\nObservations : \nIntégrer les contenus validés après vérification des doublons, effectuer le commit et vérifier la publication.",
+        "contentHash": "6f569da69e3195bdc25c328556a57125f26bdd55fa530fb0c20c2ffc6c89d770",
+        "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
+      }
+    },
+    {
+      "id": "objectif-ldl-cholesterol-individuel",
+      "title": "Pourquoi mon objectif de cholestérol est-il différent de celui de mon voisin ?",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "LDL",
+        "cholestérol",
+        "risque cardiovasculaire",
+        "objectifs",
+        "prévention"
+      ],
+      "answer": "Parce que l'objectif de LDL-cholestérol dépend du risque cardiovasculaire individuel et pas uniquement du résultat de la prise de sang.",
+      "detail": "Les antécédents cardiovasculaires, le diabète, le tabagisme, l'âge, la pression artérielle et certaines maladies rénales influencent le risque de complications.\n\nUne personne ayant déjà présenté un infarctus peut ainsi avoir besoin d'un objectif de LDL plus bas qu'une personne sans antécédent cardiovasculaire.",
+      "usefulInfo": "Ne comparez pas directement vos résultats à ceux de votre entourage. Demandez à votre médecin quel objectif correspond à votre situation personnelle.",
+      "sources": [
+        {
+          "label": "HAS — Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours, argumentaire, octobre 2026.",
+          "url": "https://www.has-sante.fr/jcms/p_4613745/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire-argumentaire"
+        },
+        {
+          "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+          "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+        }
+      ],
+      "nextAuditAt": "2027-03-23",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-23T14:49:35+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2312 V1 — 23/12/2026 :\nF01 — Levure de riz rouge : Validé\nF02 — Statines et douleurs musculaires : Validé\nF03 — Stabilisation des plaques d'athérome : Validé\nF04 — Objectifs individualisés de LDL : Validé\nMAG01 — Interdiction européenne des monacolines : Validé\nMAG02 — Peut-on nettoyer ses artères ? : Validé\nRS01 — Anticholestérol naturel interdit : Refusé\nRS02 — Statines et douleurs : Refusé\nRS03 — Nettoyer ses artères : Refusé\nObservations : \nIntégrer les contenus validés après vérification des doublons, effectuer le commit et vérifier la publication.",
+        "contentHash": "cb95559426d3d9e609e8e438d67dfa90925a2a8f645a1371b87aa9f317fc920a",
+        "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
       }
     }
   ]

@@ -13984,6 +13984,89 @@
         "contentHash": "1344ac36ecfb442261bc3d5e004848a905a792a70ba4d9c5eedaa3cc425b65db",
         "snapshotHash": "2db1b7711174d8e24cfb785452495b37e0fee228e6f930ded1c28a6403d3eed1"
       }
+    },
+    {
+      "id": "interdiction-monacolines-levure-riz-rouge",
+      "title": "Cholestérol : pourquoi l'Europe interdit les monacolines de la levure de riz rouge",
+      "date": "2026-12-23",
+      "category": "Cœur & circulation",
+      "theme": "Cholestérol et prévention cardiovasculaire",
+      "keywords": [
+        "monacolines",
+        "levure de riz rouge",
+        "règlement européen",
+        "cholestérol"
+      ],
+      "answer": "Pendant plusieurs années, la levure de riz rouge a été présentée comme une solution naturelle pour lutter contre l'excès de cholestérol. Pourtant, l'une de ses substances actives possède les mêmes caractéristiques chimiques qu'une statine.",
+      "url": "article-interdiction-monacolines-levure-riz-rouge.html",
+      "format": "article",
+      "standalone": true,
+      "html": "<p><a href=\"magazine.html\">← Le Mag</a></p><article><div class=\"inside\"><p class=\"eyebrow\">LE MAG · CŒUR & CIRCULATION · 23 DÉCEMBRE 2026</p><h1>Cholestérol : pourquoi l'Europe interdit les monacolines de la levure de riz rouge</h1><p class=\"lead\">Pendant plusieurs années, la levure de riz rouge a été présentée comme une solution naturelle pour lutter contre l'excès de cholestérol. Pourtant, l'une de ses substances actives possède les mêmes caractéristiques chimiques qu'une statine.</p>\n<p>La Commission européenne a décidé d'interdire les monacolines issues de la levure de riz rouge dans les denrées alimentaires à partir du 29 décembre 2026.</p>\n<p>Cette décision fait suite aux interrogations des autorités sanitaires sur leur sécurité. Des effets indésirables musculaires et hépatiques ont notamment été signalés.</p>\n<p>Les produits légalement commercialisés avant cette date pourront toutefois rester disponibles jusqu'au 29 décembre 2027.</p>\n<p>Cette actualité rappelle une règle essentielle : un produit naturel n'est pas nécessairement un produit sans danger.</p>\n<p>Si vous prenez un complément alimentaire pour votre cholestérol, demandez conseil à un professionnel de santé. Des alternatives thérapeutiques existent lorsque les statines sont mal tolérées.</p><h2>Sources</h2><ul><li><a href=\"https://eur-lex.europa.eu/eli/reg/2026/2677/oj\">Commission européenne — Règlement (UE) 2026/2677 du 8 décembre 2026, notamment articles 1 à 3</a></li><li><a href=\"https://www.anses.fr/fr/content/complements-alimentaires-base-de-levure-de-riz-rouge-avant-consommation-prenez-conseil\">ANSES — Compléments alimentaires à base de levure de riz rouge, 2014</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement\">Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?</a></li></ul></div></article>",
+      "sources": [
+        {
+          "label": "Commission européenne — Règlement (UE) 2026/2677 du 8 décembre 2026, notamment articles 1 à 3",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/2677/oj"
+        },
+        {
+          "label": "ANSES — Compléments alimentaires à base de levure de riz rouge, 2014",
+          "url": "https://www.anses.fr/fr/content/complements-alimentaires-base-de-levure-de-riz-rouge-avant-consommation-prenez-conseil"
+        },
+        {
+          "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+          "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-23T14:49:35+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2312 V1 — 23/12/2026 :\nF01 — Levure de riz rouge : Validé\nF02 — Statines et douleurs musculaires : Validé\nF03 — Stabilisation des plaques d'athérome : Validé\nF04 — Objectifs individualisés de LDL : Validé\nMAG01 — Interdiction européenne des monacolines : Validé\nMAG02 — Peut-on nettoyer ses artères ? : Validé\nRS01 — Anticholestérol naturel interdit : Refusé\nRS02 — Statines et douleurs : Refusé\nRS03 — Nettoyer ses artères : Refusé\nObservations : \nIntégrer les contenus validés après vérification des doublons, effectuer le commit et vérifier la publication.",
+        "contentHash": "5a25dfcf9df7ce951b93452276da44e2b938468e37ac8492f51d8bde3f5a7f83",
+        "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
+      }
+    },
+    {
+      "id": "nettoyer-arteres-cholesterol",
+      "title": "Cholestérol : peut-on vraiment nettoyer ses artères ?",
+      "date": "2026-12-23",
+      "category": "Cœur & circulation",
+      "theme": "Cholestérol et prévention cardiovasculaire",
+      "keywords": [
+        "athérome",
+        "artères",
+        "cholestérol",
+        "prévention",
+        "statines"
+      ],
+      "answer": "L'expression « nettoyer ses artères » est régulièrement utilisée pour promouvoir des aliments, des compléments alimentaires ou des cures.",
+      "url": "article-nettoyer-arteres-cholesterol.html",
+      "format": "article",
+      "standalone": true,
+      "html": "<p><a href=\"magazine.html\">← Le Mag</a></p><article><div class=\"inside\"><p class=\"eyebrow\">LE MAG · CŒUR & CIRCULATION · 23 DÉCEMBRE 2026</p><h1>Cholestérol : peut-on vraiment nettoyer ses artères ?</h1><p class=\"lead\">L'expression « nettoyer ses artères » est régulièrement utilisée pour promouvoir des aliments, des compléments alimentaires ou des cures.</p>\n<p>Mais les plaques d'athérome ne sont pas de simples dépôts que l'on pourrait éliminer avec une boisson ou une cure de quelques jours.</p>\n<p>La prévention cardiovasculaire repose sur une action durable : réduction du LDL-cholestérol lorsque nécessaire, alimentation équilibrée, activité physique, arrêt du tabac et contrôle des autres facteurs de risque.</p>\n<p>Les traitements hypolipémiants peuvent contribuer à stabiliser les plaques et à diminuer le risque de complications.</p>\n<p>L'objectif n'est donc pas de réaliser un nettoyage ponctuel, mais de protéger ses artères sur le long terme.</p><h2>Sources</h2><ul><li><a href=\"https://www.escardio.org/news/press/press-releases/statins-alter-the-composition-of-atherosclerotic-plaques-independently-of-cholesterol-lowering/\">ESC — Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering. Communiqué scientifique EACVI, 4 décembre 2026.</a></li><li><a href=\"https://www.has-sante.fr/jcms/p_4613745/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire-argumentaire\">HAS — Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours, argumentaire, octobre 2026.</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement\">Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?</a></li></ul></div></article>",
+      "sources": [
+        {
+          "label": "ESC — Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering. Communiqué scientifique EACVI, 4 décembre 2026.",
+          "url": "https://www.escardio.org/news/press/press-releases/statins-alter-the-composition-of-atherosclerotic-plaques-independently-of-cholesterol-lowering/"
+        },
+        {
+          "label": "HAS — Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours, argumentaire, octobre 2026.",
+          "url": "https://www.has-sante.fr/jcms/p_4613745/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire-argumentaire"
+        },
+        {
+          "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+          "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-23T14:49:35+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2312 V1 — 23/12/2026 :\nF01 — Levure de riz rouge : Validé\nF02 — Statines et douleurs musculaires : Validé\nF03 — Stabilisation des plaques d'athérome : Validé\nF04 — Objectifs individualisés de LDL : Validé\nMAG01 — Interdiction européenne des monacolines : Validé\nMAG02 — Peut-on nettoyer ses artères ? : Validé\nRS01 — Anticholestérol naturel interdit : Refusé\nRS02 — Statines et douleurs : Refusé\nRS03 — Nettoyer ses artères : Refusé\nObservations : \nIntégrer les contenus validés après vérification des doublons, effectuer le commit et vérifier la publication.",
+        "contentHash": "ae2b0f2bdf7469f4c81bec454898f62c46cbd63eaf172fefc2b85e6fd2e48da6",
+        "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
+      }
     }
   ],
   "editions": [
