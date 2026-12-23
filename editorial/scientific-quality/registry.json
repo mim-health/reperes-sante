@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 473,
-  "overdue": 202,
+  "count": 474,
+  "overdue": 204,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -5132,22 +5132,6 @@
       "review": null
     },
     {
-      "id": "dermite-ocre-maladie-veineuse",
-      "title": "Dermite ocre : pourquoi la peau des jambes devient-elle brune ?",
-      "category": "Cœur & circulation",
-      "revision": "bf6a6500f49e44dba05687887476f9679b4f4721f741a66c210cafa6962efa1d",
-      "historicalDate": "2026-10-02",
-      "deadline": "2027-01-02",
-      "sensitive": false,
-      "sourceCount": 4,
-      "flags": [],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "thon-intoxication-histamine-scombrotoxisme",
       "title": "Après avoir mangé du thon, rougeurs et palpitations : est-ce une allergie ?",
       "category": "Santé au quotidien",
@@ -8071,6 +8055,42 @@
       "sensitive": false,
       "sourceCount": 11,
       "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "insuffisance-veineuse-sans-varices",
+      "title": "Peut-on avoir une insuffisance veineuse sans varices visibles ?",
+      "category": "Cœur & circulation",
+      "revision": "d8d598c6b92523ce3116018f0450789938a4a0653f784b4d1ac3428a7077ef28",
+      "historicalDate": "2026-12-23",
+      "deadline": "2027-03-23",
+      "sensitive": false,
+      "sourceCount": 1,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "dermite-ocre-maladie-veineuse",
+      "title": "Pourquoi la peau devient-elle brune autour des chevilles ?",
+      "category": "Cœur & circulation",
+      "revision": "719ee5f3b657b3bd83c401f051ff92594d058ad0930dfc1593ae8b5c73ae26e1",
+      "historicalDate": "2026-12-23",
+      "deadline": "2027-03-23",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
