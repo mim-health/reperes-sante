@@ -1,0 +1,191 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "vasc-06-v1-20261223",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "insuffisance-veineuse-sans-varices",
+          "title": "Peut-on avoir une insuffisance veineuse sans varices visibles ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "insuffisance veineuse",
+            "maladie veineuse chronique",
+            "varices visibles",
+            "reflux",
+            "écho-Doppler",
+            "œdème",
+            "jambes lourdes"
+          ],
+          "answer": "Oui. Une maladie veineuse chronique peut exister sans varices apparentes.\n\nLe mauvais fonctionnement des veines peut concerner des vaisseaux superficiels ou profonds qui ne sont pas visibles à travers la peau.\n\nCependant, des jambes lourdes ou gonflées ne sont pas nécessairement synonymes d'insuffisance veineuse.",
+          "detail": "Comment fonctionne normalement la circulation veineuse ?\n\nLes veines des jambes ramènent le sang vers le cœur.\n\nCe retour veineux repose notamment sur deux mécanismes :\n\n- La contraction des muscles du mollet pendant la marche.\n- Les valvules veineuses, qui limitent le reflux du sang vers les pieds.\n\nLorsque les valvules fonctionnent mal ou qu'un obstacle gêne la circulation, la pression veineuse peut augmenter dans les membres inférieurs.\n\nPourquoi les varices ne sont-elles pas toujours visibles ?\n\nCertaines anomalies veineuses ne s'accompagnent pas de dilatations visibles. Une obstruction ou des séquelles d'une ancienne thrombose peuvent également perturber le retour veineux.\n\nL'aspect extérieur des jambes ne suffit donc pas à évaluer leur fonctionnement.\n\nQuels symptômes peuvent évoquer une origine veineuse ?\n\nLes symptômes sont variables. Ils peuvent comprendre des lourdeurs, une sensation de tension, un gonflement des chevilles ou un inconfort accentué par la station debout prolongée.\n\nUne amélioration lors de la marche ou de la surélévation des jambes peut orienter vers une origine veineuse, sans toutefois la confirmer.\n\nQuelles autres maladies peuvent provoquer ces symptômes ?\n\nIl faut notamment envisager :\n\n- Une insuffisance cardiaque.\n- Une maladie rénale.\n- Un lymphœdème.\n- Les effets indésirables de certains médicaments, notamment des inhibiteurs calciques.\n- Des troubles articulaires ou neurologiques.\n- Une thrombose veineuse profonde.\n\nPlusieurs causes peuvent coexister, particulièrement chez les personnes âgées.\n\nL'écho-Doppler est-il nécessaire ?\n\nL'écho-Doppler veineux permet d'étudier la circulation, de rechercher un reflux ou une obstruction et d'examiner les réseaux veineux superficiel et profond.\n\nIl peut être indiqué lorsque l'examen clinique évoque une maladie veineuse ou lorsque les symptômes persistent sans explication suffisante.\n\nIl n'est pas nécessaire de le réaliser systématiquement chez toute personne présentant des jambes lourdes.",
+          "usefulInfo": "Que peut-on faire au quotidien ?\n\nLa marche régulière, la mobilisation des chevilles, la limitation des périodes prolongées d'immobilité et la surélévation des jambes peuvent contribuer à améliorer certains symptômes.\n\nUne compression médicale peut être proposée après évaluation clinique et prise en compte de l'état de la circulation artérielle.",
+          "watch": "Quand faut-il consulter rapidement ?\n\nUn gonflement récent et inhabituel d'une seule jambe nécessite une évaluation médicale rapide, notamment pour rechercher une thrombose.\n\nEn cas d'essoufflement soudain, de douleur thoracique inexpliquée ou de malaise important, appelez le 15 ou le 112.\n\nÀ retenir\n\nL'absence de varices visibles n'exclut pas une maladie veineuse. Mais tous les symptômes des jambes ne sont pas d'origine veineuse.\n\nLimites : les symptômes veineux sont peu spécifiques. Le diagnostic repose sur la confrontation entre les symptômes, l'examen clinique et les éventuelles explorations complémentaires.",
+          "sources": [
+            {
+              "label": "De Maeseneer MG et al. — ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. European Journal of Vascular and Endovascular Surgery. 2022.",
+              "url": "https://doi.org/10.1016/j.ejvs.2021.12.024"
+            }
+          ],
+          "nextAuditAt": "2027-03-23",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "dermite-ocre-maladie-veineuse",
+          "title": "Pourquoi la peau devient-elle brune autour des chevilles ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "dermite ocre",
+            "pigmentation des chevilles",
+            "hémosidérine",
+            "insuffisance veineuse",
+            "CEAP",
+            "eczéma veineux",
+            "ulcère"
+          ],
+          "answer": "Une coloration brune progressive de la peau autour des chevilles peut être liée à une insuffisance veineuse chronique.\n\nCette pigmentation, parfois appelée dermite ocre, résulte notamment de l'accumulation de pigments issus de la dégradation des globules rouges dans les tissus.\n\nElle peut traduire une atteinte cutanée liée à une hypertension veineuse prolongée et mérite une évaluation médicale.",
+          "detail": "Comment cette coloration apparaît-elle ?\n\nLorsque la pression augmente durablement dans les petites veines, des globules rouges peuvent sortir des capillaires et pénétrer dans les tissus.\n\nLeur dégradation libère notamment du fer, qui peut s'accumuler sous forme d'hémosidérine.\n\nCe pigment contribue à donner à la peau une coloration brunâtre.\n\nÀ quoi ressemble une dermite ocre ?\n\nElle apparaît généralement dans la partie inférieure des jambes, notamment autour des chevilles.\n\nElle peut s'accompagner d'un gonflement, de démangeaisons, d'un eczéma ou d'une modification de la souplesse de la peau.\n\nToutefois, toutes les taches brunes des jambes ne sont pas des dermites ocres.\n\nEst-ce uniquement un problème esthétique ?\n\nNon, lorsqu'elle est d'origine veineuse.\n\nLa pigmentation cutanée appartient aux manifestations de la maladie veineuse chronique classées C4a dans la classification internationale CEAP.\n\nD'autres complications cutanées peuvent apparaître au cours de l'évolution de la maladie.\n\nClasse clinique — Manifestation\nC2 — Varices\nC3 — Œdème veineux\nC4a — Pigmentation ou eczéma\nC4b — Lipodermatosclérose ou atrophie blanche\nC4c — Couronne de petites veines autour du pied et de la cheville\nC5 — Ulcère veineux cicatrisé\nC6 — Ulcère veineux actif\n\nCes classes décrivent des manifestations cliniques. Elles ne constituent pas une succession obligatoire d'étapes chez chaque patient.\n\nPeut-on faire disparaître les taches ?\n\nLa pigmentation peut persister malgré une amélioration de la circulation veineuse.\n\nLa prise en charge vise principalement à traiter la cause lorsqu'elle est identifiable, à soulager les symptômes et à limiter les complications.\n\nLes crèmes dépigmentantes ne constituent pas le traitement de l'insuffisance veineuse.",
+          "usefulInfo": "Comment limiter l'aggravation ?\n\nLa prise en charge peut comprendre une compression adaptée, une activité physique régulière, des soins cutanés et, lorsqu'il existe une indication, le traitement d'un reflux veineux.\n\nUn émollient peut être utile en cas de sécheresse cutanée.\n\nUn bilan artériel peut être nécessaire avant la mise en place d'une compression significative.",
+          "watch": "Quand faut-il consulter ?\n\nUne coloration brune progressive des chevilles justifie une consultation, même en l'absence de douleur.\n\nUne plaie persistante, une rougeur rapidement extensive, une douleur inhabituelle ou de la fièvre nécessitent une évaluation plus rapide.\n\nUn gonflement brutal d'une jambe doit faire rechercher une thrombose. Un essoufflement soudain associé impose d'appeler le 15 ou le 112.\n\nÀ retenir\n\nDes chevilles qui brunissent ne traduisent pas toujours un simple vieillissement de la peau. Elles peuvent révéler une maladie veineuse chronique nécessitant une prise en charge.\n\nLimites : la pigmentation n'est pas spécifique d'une origine veineuse. Les preuves concernant sa régression après traitement du reflux restent limitées.",
+          "sources": [
+            {
+              "label": "De Maeseneer MG et al. — ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. European Journal of Vascular and Endovascular Surgery. 2022.",
+              "url": "https://doi.org/10.1016/j.ejvs.2021.12.024"
+            },
+            {
+              "label": "SVS/AVF/AVLS 2023 — Recommandations américaines sur la prise en charge des varices, texte intégral PubMed Central.",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/"
+            }
+          ],
+          "nextAuditAt": "2027-03-23",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "varices-quand-traiter",
+          "title": "Varices : quand faut-il traiter pour des raisons médicales ?",
+          "answer": "Les varices sont souvent considérées comme un problème esthétique. Pourtant, certaines manifestations de la maladie veineuse chronique justifient une véritable prise en charge médicale.",
+          "html": "<p><a href=\"magazine.html\">← Le Mag</a></p><article><div class=\"inside\"><p class=\"eyebrow\">LE MAG · CŒUR & CIRCULATION · 23 DÉCEMBRE 2026</p><h1>Varices : quand faut-il traiter pour des raisons médicales ?</h1><p class=\"lead\"><em>Les varices sont souvent considérées comme un problème esthétique. Pourtant, certaines manifestations de la maladie veineuse chronique justifient une véritable prise en charge médicale.</em></p>\n<h2>Toutes les varices doivent-elles être traitées ?</h2><p>Non. La présence de varices ne signifie pas automatiquement qu'une intervention est nécessaire.</p><p>Certaines personnes présentent des veines très visibles sans gêne importante. D'autres présentent des symptômes ou des complications alors que leurs varices sont relativement discrètes.</p><p>La décision dépend de l'examen clinique, du retentissement sur la qualité de vie et des résultats de l'écho-Doppler.</p>\n<h2>Quels signes doivent inciter à consulter ?</h2><p>Des douleurs persistantes, un gonflement des jambes, des modifications de la peau ou une plaie autour de la cheville peuvent révéler une maladie veineuse nécessitant une prise en charge.</p><ul><li><strong>Varices sans gêne importante</strong> : Pas d'intervention systématique.</li><li><strong>Varices symptomatiques</strong> : Évaluation médicale et discussion des traitements.</li><li><strong>Pigmentation, eczéma, peau indurée</strong> : Recherche d'une complication de la maladie veineuse.</li><li><strong>Ulcère ou saignement d'une varice</strong> : Prise en charge rapide, urgente si saignement important.</li></ul>\n<h2>Les bas de compression suffisent-ils ?</h2><p>La compression peut améliorer certains symptômes et contribuer à la prise en charge des œdèmes et des complications cutanées.</p><p>Cependant, elle ne corrige pas directement le reflux responsable de certaines varices.</p><p>Un traitement interventionnel peut être discuté lorsqu'un reflux significatif est identifié et que le contexte clinique le justifie.</p>\n<h2>Quels traitements sont disponibles ?</h2><p>Selon l'anatomie des veines et la situation médicale, différentes techniques peuvent être proposées : laser endoveineux, radiofréquence, sclérothérapie ou chirurgie.</p><p>Le choix dépend notamment de la localisation du reflux, des antécédents et des préférences du patient.</p><p>Aucune technique ne garantit l'absence de récidive.</p>\n<h2>Faut-il traiter les varices pour éviter une embolie pulmonaire ?</h2><p>Les varices et la maladie thromboembolique veineuse sont deux entités différentes.</p><p>Une thrombose superficielle peut compliquer une maladie variqueuse, mais le traitement systématique de toutes les varices dans le seul but d'éviter une embolie pulmonaire n'est pas justifié.</p><p>Une indication de traitement doit reposer sur une évaluation médicale individualisée.</p>\n<h2>Que faire si une varice saigne ?</h2><p>Il faut s'allonger si possible, surélever la jambe et exercer une pression directe et continue sur la zone qui saigne à l'aide d'un linge propre.</p><p>Il ne faut pas placer de garrot.</p><p>Si le saignement est important, persiste malgré la compression ou s'accompagne d'un malaise, appelez le 15 ou le 112.</p><p>Même après l'arrêt du saignement, une consultation est nécessaire pour limiter le risque de récidive.</p>\n<h2>L'avis médical MACASANTÉ</h2><p><strong>Traiter une maladie veineuse ne consiste pas simplement à faire disparaître des veines visibles. L'objectif est aussi d'améliorer les symptômes, de préserver la qualité de vie et de prendre en charge les complications lorsqu'elles existent.</strong></p><p>Les recommandations européennes soulignent l'intérêt du traitement du reflux superficiel chez les patients présentant certaines complications cutanées, lorsque ce reflux est responsable de leur maladie.</p>\n<h2>Sources scientifiques</h2><ul><li><a href=\"https://doi.org/10.1016/j.ejvs.2021.12.024\">De Maeseneer MG et al. — ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. European Journal of Vascular and Endovascular Surgery. 2022.</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/\">SVS/AVF/AVLS 2023 — Recommandations américaines sur la prise en charge des varices, texte intégral PubMed Central.</a></li></ul><p><strong>Limites :</strong> les bénéfices attendus dépendent du stade clinique, de l'origine des symptômes et du type de reflux. Les résultats concernant la cicatrisation des ulcères ne doivent pas être extrapolés à toutes les manifestations cutanées.</p></div></article>",
+          "sources": [
+            {
+              "label": "De Maeseneer MG et al. — ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. European Journal of Vascular and Endovascular Surgery. 2022.",
+              "url": "https://doi.org/10.1016/j.ejvs.2021.12.024"
+            },
+            {
+              "label": "SVS/AVF/AVLS 2023 — Recommandations américaines sur la prise en charge des varices, texte intégral PubMed Central.",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/"
+            }
+          ],
+          "url": "article-varices-quand-traiter.html",
+          "date": "2026-12-23",
+          "format": "article",
+          "ficheId": "varices-que-signifie",
+          "theme": "Maladie veineuse chronique",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "varices",
+            "indications de traitement",
+            "compression",
+            "reflux veineux",
+            "ablation",
+            "sclérothérapie",
+            "saignement"
+          ],
+          "standalone": true,
+          "nextAuditAt": "2027-03-23"
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "2db1b7711174d8e24cfb785452495b37e0fee228e6f930ded1c28a6403d3eed1",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-23T13:40:58.858Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-23T13:40:59.072Z",
+      "approval": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-23T14:40:58+01:00",
+        "action": "je valide et publie",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — VASC-06 V1 du 23/12/2026 :\nF01 — Insuffisance veineuse sans varices visibles : Validé\nF02 — Dermite ocre et pigmentation des chevilles : Validé\nMAG01 — Varices : quand faut-il traiter ? : Validé\nRS01 — Vos chevilles deviennent brunes ? : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après vérification des doublons. Effectuer le commit et vérifier les URL publiques. En cas de blocage, fournir le dossier complet prêt à intégrer.",
+        "snapshotHash": "2db1b7711174d8e24cfb785452495b37e0fee228e6f930ded1c28a6403d3eed1"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "insuffisance-veineuse-sans-varices",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "92e59db775cb707df70eaddca854c1623af330f311ec130a11e1bbc28ae53d2c",
+          "url": "fiches-seo/insuffisance-veineuse-sans-varices.html",
+          "version": "6f19c274f6d8cc9e6623ad96043e30b06c3cba35bb1a0e89abee46d2eddeabfc"
+        },
+        {
+          "kind": "fiche",
+          "id": "dermite-ocre-maladie-veineuse",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "74e8b414da94985c3be32cca05de88b39ac3a6fef2974a33aaa2deb4dbedf5da",
+          "url": "fiches-seo/dermite-ocre-maladie-veineuse.html",
+          "version": "21f4983e4770398f5e8179ce03b1681c481f56b7ab69dbdc17ed4904fd30e971"
+        },
+        {
+          "kind": "magazine",
+          "id": "varices-quand-traiter",
+          "assistantPolicy": null,
+          "ficheId": "varices-que-signifie",
+          "textHash": null,
+          "url": "article-varices-quand-traiter.html",
+          "version": "1344ac36ecfb442261bc3d5e004848a905a792a70ba4d9c5eedaa3cc425b65db"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-23T14:40:58+01:00",
+    "action": "je valide et publie",
+    "evidence": "Décisions médicales du Dr Romain BEDDOK — VASC-06 V1 du 23/12/2026 :\nF01 — Insuffisance veineuse sans varices visibles : Validé\nF02 — Dermite ocre et pigmentation des chevilles : Validé\nMAG01 — Varices : quand faut-il traiter ? : Validé\nRS01 — Vos chevilles deviennent brunes ? : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après vérification des doublons. Effectuer le commit et vérifier les URL publiques. En cas de blocage, fournir le dossier complet prêt à intégrer.",
+    "snapshotHash": "2db1b7711174d8e24cfb785452495b37e0fee228e6f930ded1c28a6403d3eed1"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "insuffisance-veineuse-sans-varices",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "92e59db775cb707df70eaddca854c1623af330f311ec130a11e1bbc28ae53d2c",
+      "url": "fiches-seo/insuffisance-veineuse-sans-varices.html",
+      "version": "6f19c274f6d8cc9e6623ad96043e30b06c3cba35bb1a0e89abee46d2eddeabfc"
+    },
+    {
+      "kind": "fiche",
+      "id": "dermite-ocre-maladie-veineuse",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "74e8b414da94985c3be32cca05de88b39ac3a6fef2974a33aaa2deb4dbedf5da",
+      "url": "fiches-seo/dermite-ocre-maladie-veineuse.html",
+      "version": "21f4983e4770398f5e8179ce03b1681c481f56b7ab69dbdc17ed4904fd30e971"
+    },
+    {
+      "kind": "magazine",
+      "id": "varices-quand-traiter",
+      "assistantPolicy": null,
+      "ficheId": "varices-que-signifie",
+      "textHash": null,
+      "url": "article-varices-quand-traiter.html",
+      "version": "1344ac36ecfb442261bc3d5e004848a905a792a70ba4d9c5eedaa3cc425b65db"
+    }
+  ]
+}

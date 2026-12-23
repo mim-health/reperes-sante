@@ -13942,6 +13942,48 @@
         "contentHash": "6be4f534ccbea9a32ebf1efa8104274119194dcd82c353b52a873cf9da594644",
         "snapshotHash": "0cba4bb42d02a4708b39ebca36790d7e9f13a8e79e14720f6a5c443d81319685"
       }
+    },
+    {
+      "id": "varices-quand-traiter",
+      "title": "Varices : quand faut-il traiter pour des raisons médicales ?",
+      "answer": "Les varices sont souvent considérées comme un problème esthétique. Pourtant, certaines manifestations de la maladie veineuse chronique justifient une véritable prise en charge médicale.",
+      "html": "<p><a href=\"magazine.html\">← Le Mag</a></p><article><div class=\"inside\"><p class=\"eyebrow\">LE MAG · CŒUR & CIRCULATION · 23 DÉCEMBRE 2026</p><h1>Varices : quand faut-il traiter pour des raisons médicales ?</h1><p class=\"lead\"><em>Les varices sont souvent considérées comme un problème esthétique. Pourtant, certaines manifestations de la maladie veineuse chronique justifient une véritable prise en charge médicale.</em></p>\n<h2>Toutes les varices doivent-elles être traitées ?</h2><p>Non. La présence de varices ne signifie pas automatiquement qu'une intervention est nécessaire.</p><p>Certaines personnes présentent des veines très visibles sans gêne importante. D'autres présentent des symptômes ou des complications alors que leurs varices sont relativement discrètes.</p><p>La décision dépend de l'examen clinique, du retentissement sur la qualité de vie et des résultats de l'écho-Doppler.</p>\n<h2>Quels signes doivent inciter à consulter ?</h2><p>Des douleurs persistantes, un gonflement des jambes, des modifications de la peau ou une plaie autour de la cheville peuvent révéler une maladie veineuse nécessitant une prise en charge.</p><ul><li><strong>Varices sans gêne importante</strong> : Pas d'intervention systématique.</li><li><strong>Varices symptomatiques</strong> : Évaluation médicale et discussion des traitements.</li><li><strong>Pigmentation, eczéma, peau indurée</strong> : Recherche d'une complication de la maladie veineuse.</li><li><strong>Ulcère ou saignement d'une varice</strong> : Prise en charge rapide, urgente si saignement important.</li></ul>\n<h2>Les bas de compression suffisent-ils ?</h2><p>La compression peut améliorer certains symptômes et contribuer à la prise en charge des œdèmes et des complications cutanées.</p><p>Cependant, elle ne corrige pas directement le reflux responsable de certaines varices.</p><p>Un traitement interventionnel peut être discuté lorsqu'un reflux significatif est identifié et que le contexte clinique le justifie.</p>\n<h2>Quels traitements sont disponibles ?</h2><p>Selon l'anatomie des veines et la situation médicale, différentes techniques peuvent être proposées : laser endoveineux, radiofréquence, sclérothérapie ou chirurgie.</p><p>Le choix dépend notamment de la localisation du reflux, des antécédents et des préférences du patient.</p><p>Aucune technique ne garantit l'absence de récidive.</p>\n<h2>Faut-il traiter les varices pour éviter une embolie pulmonaire ?</h2><p>Les varices et la maladie thromboembolique veineuse sont deux entités différentes.</p><p>Une thrombose superficielle peut compliquer une maladie variqueuse, mais le traitement systématique de toutes les varices dans le seul but d'éviter une embolie pulmonaire n'est pas justifié.</p><p>Une indication de traitement doit reposer sur une évaluation médicale individualisée.</p>\n<h2>Que faire si une varice saigne ?</h2><p>Il faut s'allonger si possible, surélever la jambe et exercer une pression directe et continue sur la zone qui saigne à l'aide d'un linge propre.</p><p>Il ne faut pas placer de garrot.</p><p>Si le saignement est important, persiste malgré la compression ou s'accompagne d'un malaise, appelez le 15 ou le 112.</p><p>Même après l'arrêt du saignement, une consultation est nécessaire pour limiter le risque de récidive.</p>\n<h2>L'avis médical MACASANTÉ</h2><p><strong>Traiter une maladie veineuse ne consiste pas simplement à faire disparaître des veines visibles. L'objectif est aussi d'améliorer les symptômes, de préserver la qualité de vie et de prendre en charge les complications lorsqu'elles existent.</strong></p><p>Les recommandations européennes soulignent l'intérêt du traitement du reflux superficiel chez les patients présentant certaines complications cutanées, lorsque ce reflux est responsable de leur maladie.</p>\n<h2>Sources scientifiques</h2><ul><li><a href=\"https://doi.org/10.1016/j.ejvs.2021.12.024\">De Maeseneer MG et al. — ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. European Journal of Vascular and Endovascular Surgery. 2022.</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/\">SVS/AVF/AVLS 2023 — Recommandations américaines sur la prise en charge des varices, texte intégral PubMed Central.</a></li></ul><p><strong>Limites :</strong> les bénéfices attendus dépendent du stade clinique, de l'origine des symptômes et du type de reflux. Les résultats concernant la cicatrisation des ulcères ne doivent pas être extrapolés à toutes les manifestations cutanées.</p></div></article>",
+      "sources": [
+        {
+          "label": "De Maeseneer MG et al. — ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. European Journal of Vascular and Endovascular Surgery. 2022.",
+          "url": "https://doi.org/10.1016/j.ejvs.2021.12.024"
+        },
+        {
+          "label": "SVS/AVF/AVLS 2023 — Recommandations américaines sur la prise en charge des varices, texte intégral PubMed Central.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/"
+        }
+      ],
+      "url": "article-varices-quand-traiter.html",
+      "date": "2026-12-23",
+      "format": "article",
+      "ficheId": "varices-que-signifie",
+      "theme": "Maladie veineuse chronique",
+      "category": "Cœur & circulation",
+      "keywords": [
+        "varices",
+        "indications de traitement",
+        "compression",
+        "reflux veineux",
+        "ablation",
+        "sclérothérapie",
+        "saignement"
+      ],
+      "standalone": true,
+      "nextAuditAt": "2027-03-23",
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-23T14:40:58+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — VASC-06 V1 du 23/12/2026 :\nF01 — Insuffisance veineuse sans varices visibles : Validé\nF02 — Dermite ocre et pigmentation des chevilles : Validé\nMAG01 — Varices : quand faut-il traiter ? : Validé\nRS01 — Vos chevilles deviennent brunes ? : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après vérification des doublons. Effectuer le commit et vérifier les URL publiques. En cas de blocage, fournir le dossier complet prêt à intégrer.",
+        "contentHash": "1344ac36ecfb442261bc3d5e004848a905a792a70ba4d9c5eedaa3cc425b65db",
+        "snapshotHash": "2db1b7711174d8e24cfb785452495b37e0fee228e6f930ded1c28a6403d3eed1"
+      }
     }
   ],
   "editions": [
