@@ -7520,5 +7520,30 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": null,
     "version": "6be4f534ccbea9a32ebf1efa8104274119194dcd82c353b52a873cf9da594644"
+  },
+  {
+    "id": "varices-quand-traiter",
+    "url": "article-varices-quand-traiter.html",
+    "title": "Varices : quand faut-il traiter pour des raisons médicales ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Maladie veineuse chronique",
+    "date": "2026-12-23",
+    "status": "PUBLISHED",
+    "excerpt": "Les varices sont souvent considérées comme un problème esthétique. Pourtant, certaines manifestations de la maladie veineuse chronique justifient une véritable prise en charge médicale.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "varices",
+      "indications de traitement",
+      "compression",
+      "reflux veineux",
+      "ablation",
+      "sclérothérapie",
+      "saignement"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "varices-que-signifie",
+    "version": "1344ac36ecfb442261bc3d5e004848a905a792a70ba4d9c5eedaa3cc425b65db"
   }
 ];
