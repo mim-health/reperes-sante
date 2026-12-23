@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-23",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 474,
+  "count": 477,
   "overdue": 204,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -8017,11 +8017,11 @@
       "id": "levure-riz-rouge-cholesterol-efficace",
       "title": "La levure de riz rouge est-elle une alternative naturelle aux statines ?",
       "category": "Cœur & circulation",
-      "revision": "58eb95498ebe387089046b92ad8bb07697b40843cedc7a75979ba683433dcbb6",
-      "historicalDate": "2026-12-22",
-      "deadline": "2027-03-22",
+      "revision": "5e81803c27098cb6c368dc735348cd7b587fa07575f9efb4bc4e9c1d6a9d4f32",
+      "historicalDate": "2026-12-23",
+      "deadline": "2027-03-23",
       "sensitive": false,
-      "sourceCount": 4,
+      "sourceCount": 6,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -8084,6 +8084,60 @@
       "title": "Pourquoi la peau devient-elle brune autour des chevilles ?",
       "category": "Cœur & circulation",
       "revision": "719ee5f3b657b3bd83c401f051ff92594d058ad0930dfc1593ae8b5c73ae26e1",
+      "historicalDate": "2026-12-23",
+      "deadline": "2027-03-23",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "statines-douleurs-musculaires",
+      "title": "Les douleurs musculaires sont-elles toujours causées par les statines ?",
+      "category": "Cœur & circulation",
+      "revision": "d4888f1b5080a199c361b187ead1cd093315f2de5d30487af6149fbd307f657a",
+      "historicalDate": "2026-12-23",
+      "deadline": "2027-03-23",
+      "sensitive": false,
+      "sourceCount": 1,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "statines-stabilisation-plaques-atherome",
+      "title": "Les statines peuvent-elles stabiliser les plaques d'athérome ?",
+      "category": "Cœur & circulation",
+      "revision": "26dd329849e63dee87960cc070d59756a272d89d353ce4ff86e70fe4712a53e3",
+      "historicalDate": "2026-12-23",
+      "deadline": "2027-03-23",
+      "sensitive": false,
+      "sourceCount": 1,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "objectif-ldl-cholesterol-individuel",
+      "title": "Pourquoi mon objectif de cholestérol est-il différent de celui de mon voisin ?",
+      "category": "Cœur & circulation",
+      "revision": "8028a1e7f5717afb521a6a8ed8b3db1485010f1f6a2381e89ba4db4dc1daff86",
       "historicalDate": "2026-12-23",
       "deadline": "2027-03-23",
       "sensitive": false,
