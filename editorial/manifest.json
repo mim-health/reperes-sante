@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "95d410ad5580f024e3ec141981f34e4f8cf53e373fb9dfac0babacb37ab6296c",
+  "sourceFingerprint": "cfbf1f38a54c337b5c665f09a565c5120045faad16340e9459aa1c90d441ac43",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
@@ -11,6 +11,18 @@
       "id": "mag-varices-quand-traiter",
       "version": "1344ac36ecfb442261bc3d5e004848a905a792a70ba4d9c5eedaa3cc425b65db",
       "url": "article-varices-quand-traiter.html",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "mag-interdiction-monacolines-levure-riz-rouge",
+      "version": "5a25dfcf9df7ce951b93452276da44e2b938468e37ac8492f51d8bde3f5a7f83",
+      "url": "article-interdiction-monacolines-levure-riz-rouge.html",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "mag-nettoyer-arteres-cholesterol",
+      "version": "ae2b0f2bdf7469f4c81bec454898f62c46cbd63eaf172fefc2b85e6fd2e48da6",
+      "url": "article-nettoyer-arteres-cholesterol.html",
       "date": "2026-12-23"
     },
     {

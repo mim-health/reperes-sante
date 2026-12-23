@@ -7545,5 +7545,50 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "varices-que-signifie",
     "version": "1344ac36ecfb442261bc3d5e004848a905a792a70ba4d9c5eedaa3cc425b65db"
+  },
+  {
+    "id": "interdiction-monacolines-levure-riz-rouge",
+    "url": "article-interdiction-monacolines-levure-riz-rouge.html",
+    "title": "Cholestérol : pourquoi l'Europe interdit les monacolines de la levure de riz rouge",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Cholestérol et prévention cardiovasculaire",
+    "date": "2026-12-23",
+    "status": "PUBLISHED",
+    "excerpt": "Pendant plusieurs années, la levure de riz rouge a été présentée comme une solution naturelle pour lutter contre l'excès de cholestérol. Pourtant, l'une de ses substances actives possède les mêmes caractéristiques chimiques qu'une statine.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "monacolines",
+      "levure de riz rouge",
+      "règlement européen",
+      "cholestérol"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "5a25dfcf9df7ce951b93452276da44e2b938468e37ac8492f51d8bde3f5a7f83"
+  },
+  {
+    "id": "nettoyer-arteres-cholesterol",
+    "url": "article-nettoyer-arteres-cholesterol.html",
+    "title": "Cholestérol : peut-on vraiment nettoyer ses artères ?",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Cholestérol et prévention cardiovasculaire",
+    "date": "2026-12-23",
+    "status": "PUBLISHED",
+    "excerpt": "L'expression « nettoyer ses artères » est régulièrement utilisée pour promouvoir des aliments, des compléments alimentaires ou des cures.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "athérome",
+      "artères",
+      "cholestérol",
+      "prévention",
+      "statines"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "ae2b0f2bdf7469f4c81bec454898f62c46cbd63eaf172fefc2b85e6fd2e48da6"
   }
 ];
