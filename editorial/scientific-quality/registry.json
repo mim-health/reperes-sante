@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-25",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 477,
-  "overdue": 204,
+  "count": 478,
+  "overdue": 211,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -8145,6 +8145,22 @@
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "daraxonrasib-cancer-pancreas",
+      "title": "Cancer du pancréas : qu'est-ce que le daraxonrasib (Rasonque®) ?",
+      "category": "Cancer",
+      "revision": "b90bfc17cec06681455880b48e36c936474e0143e2c5e8253a3c9407faf4a3fd",
+      "historicalDate": "2026-12-25",
+      "deadline": "2027-03-25",
+      "sensitive": true,
+      "sourceCount": 7,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
