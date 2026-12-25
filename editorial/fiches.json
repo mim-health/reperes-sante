@@ -3664,6 +3664,64 @@
         "contentHash": "cb95559426d3d9e609e8e438d67dfa90925a2a8f645a1371b87aa9f317fc920a",
         "snapshotHash": "458a1ffe9974913e00bf0a5d303468f7fa659d6d06f463926ba2292d363cd221"
       }
+    },
+    {
+      "id": "daraxonrasib-cancer-pancreas",
+      "title": "Cancer du pancréas : qu'est-ce que le daraxonrasib (Rasonque®) ?",
+      "category": "Cancer",
+      "keywords": [
+        "daraxonrasib",
+        "Rasonque",
+        "cancer du pancréas",
+        "adénocarcinome pancréatique métastatique",
+        "KRAS",
+        "RAS",
+        "thérapie ciblée",
+        "disponibilité France"
+      ],
+      "answer": "Le daraxonrasib est un nouveau médicament ciblé destiné à certains patients atteints d'un cancer du pancréas métastatique. Il permet de ralentir la progression de la maladie et d'améliorer la survie, sans toutefois permettre actuellement sa guérison.",
+      "detail": "Comment fonctionne ce traitement ?\n\nLa grande majorité des adénocarcinomes du pancréas présentent des mutations touchant les gènes de la famille RAS, notamment KRAS.\n\nCes anomalies favorisent la multiplication incontrôlée des cellules cancéreuses.\n\nLe daraxonrasib bloque l'activité de certaines protéines RAS, freinant ainsi les mécanismes responsables de la croissance tumorale.\n\nContrairement aux chimiothérapies conventionnelles, il agit directement sur une voie biologique impliquée dans le développement du cancer.\n\nÀ quels patients s'adresse-t-il ?\n\nSon autorisation européenne concerne les adultes atteints d'un adénocarcinome du pancréas métastatique ayant déjà reçu au moins un traitement systémique.\n\nSon utilisation dès le diagnostic ou dans les formes localisées reste en cours d'évaluation.\n\nQuels sont les résultats ?\n\nUne étude internationale portant sur 500 patients a montré une amélioration importante de la survie par rapport à la chimiothérapie conventionnelle.\n\nSelon les données actualisées européennes, la survie médiane atteint 12,4 mois contre 6,7 mois sous chimiothérapie.\n\nCes résultats concernent une population précise de patients et ne permettent pas de prédire individuellement l'évolution de la maladie.\n\nExiste-t-il des effets secondaires ?\n\nOui. Les principaux effets indésirables comprennent :\n\n- Des diarrhées.\n- Des éruptions cutanées.\n- Des inflammations de la bouche.\n- Des nausées et des vomissements.\n\nDes complications plus graves sont également possibles, notamment pulmonaires et digestives.\n\nUne surveillance oncologique spécialisée est indispensable.\n\nCe traitement est-il disponible en France ?\n\nAutorisé dans l'Union européenne depuis novembre 2026, le daraxonrasib n'est pas encore accessible en routine en France selon les dernières informations disponibles au 22 décembre 2026.\n\nLa Haute Autorité de santé a demandé au laboratoire d'engager une procédure d'accès précoce.\n\nLes patients concernés doivent en discuter avec leur oncologue.\n\nÀ retenir\n\nLe daraxonrasib représente une avancée importante dans le traitement du cancer du pancréas métastatique. Il ne constitue cependant pas un traitement permettant de guérir la maladie.\n\nDernière actualisation : 25 décembre 2026.",
+      "sources": [
+        {
+          "label": "O’Reilly et coll. — Daraxonrasib or Chemotherapy in Previously Treated Metastatic Pancreatic Cancer. NEJM, 2026;395:325–337.",
+          "url": "https://doi.org/10.1056/NEJMoa2605555"
+        },
+        {
+          "label": "PubMed — Essai RASolute 302 (PMID 42223072)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42223072/"
+        },
+        {
+          "label": "EMA — Évaluation du daraxonrasib (Rasonque®), autorisation européenne du 16 novembre 2026",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque"
+        },
+        {
+          "label": "EMA — Recommandation du CHMP, octobre 2026",
+          "url": "https://www.ema.europa.eu/en/news/ema-recommends-authorisation-rasonque-metastatic-pancreatic-cancer"
+        },
+        {
+          "label": "HAS — Communiqué du 18 décembre 2026 sur l’accès précoce au Rasonque®",
+          "url": "https://www.has-sante.fr/jcms/p_4641632/fr/cancer-du-pancreas-la-has-appelle-le-laboratoire-a-solliciter-sans-delai-un-acces-precoce-au-rasonque"
+        },
+        {
+          "label": "FDA — Autorisation américaine du 26 août 2026 (indication américaine distincte)",
+          "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+        },
+        {
+          "label": "SNFGE — Thésaurus national de cancérologie digestive, Cancer du pancréas (prise en charge de référence ; antérieur à l’AMM européenne du daraxonrasib)",
+          "url": "https://www.snfge.org/tncd/cancer-du-pancreas"
+        }
+      ],
+      "nextAuditAt": "2027-03-25",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-25T07:40:27Z",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-2512-ONCO V1 — 25/12/2026 :\nF05 — Daraxonrasib et cancer du pancréas : Validé\nMAG03 — Nouveau traitement du cancer du pancréas : Validé\nObservations : \nVérifier les doublons, intégrer les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, effectuer le commit et vérifier la publication et la synchronisation de l'assistant.",
+        "contentHash": "0a65b5122865e31a4b7bf6952ca6b8df9bd53ccb54fb2b6f8be02356b2ad5122",
+        "snapshotHash": "878ee73a13adc050ecf94e2c2b8585402a630b84a445ad52c3c301c12662eb3d"
+      }
     }
   ]
 }
