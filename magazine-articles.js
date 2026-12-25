@@ -7590,5 +7590,31 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": null,
     "version": "ae2b0f2bdf7469f4c81bec454898f62c46cbd63eaf172fefc2b85e6fd2e48da6"
+  },
+  {
+    "id": "cancer-pancreas-nouveau-traitement-rasonque",
+    "url": "article-cancer-pancreas-nouveau-traitement-rasonque.html",
+    "title": "Cancer du pancréas : un nouveau traitement suscite un espoir majeur",
+    "format": "article",
+    "category": "Actualité santé",
+    "theme": "Cancer du pancréas",
+    "date": "2026-12-25",
+    "status": "PUBLISHED",
+    "excerpt": "Le daraxonrasib, une nouvelle thérapie ciblée, améliore significativement la survie de certains patients atteints d'un cancer du pancréas métastatique. Déjà autorisé en Europe, ce médicament reste très attendu en France.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "daraxonrasib",
+      "Rasonque",
+      "cancer du pancréas",
+      "adénocarcinome pancréatique métastatique",
+      "KRAS",
+      "RAS",
+      "thérapie ciblée",
+      "disponibilité France"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "daraxonrasib-cancer-pancreas",
+    "version": "c42dcc374ddfc411bdc57ff533489728541f3bba20b5b0639def931bacfa0e92"
   }
 ];

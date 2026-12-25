@@ -2,11 +2,17 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "cfbf1f38a54c337b5c665f09a565c5120045faad16340e9459aa1c90d441ac43",
+  "sourceFingerprint": "cfb04cc98b4aa9385290f71931ae739ae209fadcd138ec94ddffc8dc5b3d7b9e",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-cancer-pancreas-nouveau-traitement-rasonque",
+      "version": "c42dcc374ddfc411bdc57ff533489728541f3bba20b5b0639def931bacfa0e92",
+      "url": "article-cancer-pancreas-nouveau-traitement-rasonque.html",
+      "date": "2026-12-25"
+    },
     {
       "id": "mag-varices-quand-traiter",
       "version": "1344ac36ecfb442261bc3d5e004848a905a792a70ba4d9c5eedaa3cc425b65db",
