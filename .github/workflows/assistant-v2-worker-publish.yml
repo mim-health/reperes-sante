@@ -8,6 +8,7 @@ on:
       - 'assistant-v2/patient-language-retrieval.js'
       - 'ipp-retrieval-policy.js'
       - 'scripts/test-assistant-v2-grounding.js'
+      - 'scripts/test-assistant-v2-ars.js'
       - 'scripts/test-assistant-v2-correctives-live.js'
       - 'scripts/test-assistant-v2-model-grounding.js'
       - '.github/workflows/assistant-v2-worker-publish.yml'
@@ -31,6 +32,7 @@ jobs:
           node scripts/build-assistant-v2-corpus.js
           node scripts/test-ipp-retrieval.js
           node scripts/test-assistant-v2-grounding.js
+          node scripts/test-assistant-v2-ars.js --live
           node scripts/test-assistant-v2-canonical.js
           node scripts/test-assistant-v2-patient-language.js
       - name: Verify real model source fidelity before deployment
