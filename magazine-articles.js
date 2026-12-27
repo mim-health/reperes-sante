@@ -7406,7 +7406,7 @@ window.MACA_MAGAZINE_ARTICLES=[
     ],
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "crise-de-foie-mythe-digestion",
-    "version": "bdf807d3d0aa4459dc5329923868cfb60b58bb702bd1838030118644940012d3"
+    "version": "18fd62e8bedf6a81f7032edb8f7918b3f9f18c70ef062ab9d032e91079dc6eec"
   },
   {
     "id": "mag-conservation-restes-reveillon",
@@ -7616,5 +7616,30 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "daraxonrasib-cancer-pancreas",
     "version": "c42dcc374ddfc411bdc57ff533489728541f3bba20b5b0639def931bacfa0e92"
+  },
+  {
+    "id": "evaluation-risque-cardiovasculaire-has-2026",
+    "url": "article-evaluation-risque-cardiovasculaire-has-2026.html",
+    "title": "Risque cardiovasculaire : pourquoi le cholestérol ne suffit pas à tout expliquer",
+    "format": "article",
+    "category": "Prévention",
+    "theme": "Prévention cardiovasculaire",
+    "date": "2026-12-27",
+    "status": "PUBLISHED",
+    "excerpt": "Deux personnes ayant exactement le même taux de LDL-cholestérol peuvent présenter des risques très différents d'infarctus ou d'AVC. Les recommandations de la HAS publiées à l'automne 2026 rappellent l'importance d'une évaluation individualisée.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "risque cardiovasculaire",
+      "HAS",
+      "SCORE2",
+      "LDL",
+      "prévention",
+      "infarctus",
+      "AVC"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "objectif-ldl-cholesterol-individuel",
+    "version": "361c0dc5f66a7c7fd30934cfb0a8aa896b4c9560a7697b7075f1d05f9aef7e31"
   }
 ];
