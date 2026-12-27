@@ -1,0 +1,379 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-2612-v2",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "bilan-lipidique-a-jeun",
+          "title": "Faut-il être à jeun pour faire un bilan lipidique ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "cholestérol",
+            "bilan lipidique",
+            "prise de sang",
+            "jeûne",
+            "LDL",
+            "triglycérides"
+          ],
+          "answer": "Pas systématiquement. Un bilan lipidique sans jeûne peut suffire dans de nombreuses situations, mais un prélèvement à jeun reste utile dans certains cas. Respectez les consignes de votre médecin et de votre laboratoire.",
+          "detail": "Le bilan lipidique mesure notamment le cholestérol total, le LDL, le HDL et les triglycérides. Après un repas habituel, les triglycérides peuvent augmenter temporairement ; les autres paramètres sont généralement moins modifiés.\n\nLe consensus européen EAS/EFLM de 2016 et le consensus des sociétés savantes françaises de 2026 ne considèrent plus le jeûne comme systématiquement nécessaire. L'Assurance maladie recommande encore un prélèvement après 12 heures de jeûne.\n\nUn contrôle à jeun peut notamment être utile lorsque les triglycérides sont très élevés ou que le médecin souhaite préciser une anomalie lipidique. La décision dépend aussi des autres analyses prescrites.",
+          "usefulInfo": "Si un prélèvement à jeun est demandé, l'eau est autorisée. N'interrompez pas vos médicaments de votre propre initiative. En cas de diabète traité, demandez comment organiser le prélèvement pour éviter une hypoglycémie.",
+          "sources": [
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : diagnostic et surveillance",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/diagnostic-surveillance"
+            },
+            {
+              "label": "SFE, SFD, NSFA, SFC — Management of dyslipidemia in adults, consensus français 2026",
+              "url": "https://www.sfdiabete.org/sites/www.sfdiabete.org/files/files/ressources/management_of_dyslipidemia_in_adults._guidelines_sfe_sfd_nsfa_sfc_2026.pdf"
+            },
+            {
+              "label": "EAS/EFLM — Fasting is not routinely required for determination of a lipid profile, consensus 2016",
+              "url": "https://eas-society.org/content/fasting-is-not-routinely-required-for-determination-of-a-lipid-profile-clinical-and-laboratory-implications-including-flagging-at-desirable-concentration-cut-points-a-joint-consensus-statemen/"
+            }
+          ],
+          "nextAuditAt": "2027-03-27",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "cholesterol-apres-repas-fetes",
+          "title": "Un repas de fête fait-il monter durablement le cholestérol ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "cholestérol",
+            "repas de fête",
+            "réveillon",
+            "triglycérides",
+            "LDL",
+            "alcool"
+          ],
+          "answer": "Un repas copieux peut surtout augmenter temporairement les triglycérides. Il ne suffit pas à lui seul à déterminer votre niveau de risque cardiovasculaire, qui dépend de facteurs et d'habitudes durables.",
+          "detail": "Les graisses absorbées après un repas circulent temporairement dans le sang. Les triglycérides sont particulièrement sensibles à ce phénomène, à l'alcool et aux excès répétés de sucres.\n\nLe LDL-cholestérol est généralement moins influencé par un repas habituel. Les données disponibles sur ces variations concernent surtout les repas ordinaires : elles ne permettent pas de prédire l'effet exact d'un réveillon exceptionnel.\n\nDes habitudes alimentaires régulièrement riches en graisses saturées peuvent en revanche contribuer à augmenter le LDL. Le risque cardiovasculaire dépend aussi de l'âge, du tabac, de la pression artérielle, du diabète et des antécédents.",
+          "usefulInfo": "Reprenez vos habitudes alimentaires équilibrées, hydratez-vous et poursuivez vos traitements prescrits. Il n'est pas nécessaire de compenser le repas par un jeûne ou une cure détox. Si une prise de sang est prévue, suivez les consignes du laboratoire et signalez un repas inhabituel. En cas d'hypertriglycéridémie sévère, respectez les conseils spécifiques de votre médecin.",
+          "sources": [
+            {
+              "label": "EAS/EFLM — Fasting is not routinely required for determination of a lipid profile, consensus 2016",
+              "url": "https://eas-society.org/content/fasting-is-not-routinely-required-for-determination-of-a-lipid-profile-clinical-and-laboratory-implications-including-flagging-at-desirable-concentration-cut-points-a-joint-consensus-statemen/"
+            },
+            {
+              "label": "SFE, SFD, NSFA, SFC — Management of dyslipidemia in adults, consensus français 2026",
+              "url": "https://www.sfdiabete.org/sites/www.sfdiabete.org/files/files/ressources/management_of_dyslipidemia_in_adults._guidelines_sfe_sfd_nsfa_sfc_2026.pdf"
+            },
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+            }
+          ],
+          "nextAuditAt": "2027-03-27",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "fibres-solubles-cholesterol-ldl",
+          "title": "Les fibres alimentaires peuvent-elles faire baisser le cholestérol ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "fibres",
+            "fibres solubles",
+            "avoine",
+            "orge",
+            "bêta-glucanes",
+            "LDL",
+            "cholestérol"
+          ],
+          "answer": "Oui. Certaines fibres solubles, notamment les bêta-glucanes de l'avoine et de l'orge, peuvent contribuer à réduire modestement le LDL-cholestérol. Elles complètent, mais ne remplacent pas, un traitement lorsqu'il est indiqué.",
+          "detail": "Les fibres solubles visqueuses agissent notamment en modifiant la réabsorption intestinale des acides biliaires. Le foie utilise alors davantage de cholestérol pour en produire.\n\nUne méta-analyse d'essais randomisés publiée en 2016 a observé, pour un apport médian de 3,5 g par jour de bêta-glucanes d'avoine, une diminution moyenne du LDL d'environ 0,07 g/L par rapport aux groupes témoins. Il s'agit de grammes de bêta-glucanes, et non de grammes d'avoine.\n\nL'effet varie selon les personnes et les produits. Ces essais mesuraient principalement des paramètres biologiques, et ne prouvent pas à eux seuls qu'une consommation isolée d'avoine évite les infarctus.",
+          "usefulInfo": "Privilégiez une alimentation variée comportant des légumes secs, des fruits, des légumes et des céréales complètes. Augmentez progressivement vos apports en fibres selon votre tolérance digestive et buvez suffisamment, sauf restriction médicale particulière. Ne remplacez pas votre statine ou un autre traitement prescrit par un aliment ou un complément.",
+          "sources": [
+            {
+              "label": "Assurance maladie — Les fibres alimentaires : définition et aliments riches en fibres",
+              "url": "https://www.ameli.fr/assure/sante/themes/alimentation/fibres-alimentaires/fibres-alimentaires-aliments"
+            },
+            {
+              "label": "Ho et coll. — Bêta-glucanes de l’avoine et LDL, méta-analyse d’essais randomisés, Br J Nutr 2016;116:1369–1382",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27724985/"
+            },
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+            },
+            {
+              "label": "SFE, SFD, NSFA, SFC — Management of dyslipidemia in adults, consensus français 2026",
+              "url": "https://www.sfdiabete.org/sites/www.sfdiabete.org/files/files/ressources/management_of_dyslipidemia_in_adults._guidelines_sfe_sfd_nsfa_sfc_2026.pdf"
+            }
+          ],
+          "nextAuditAt": "2027-03-27",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "hypercholesterolemie-familiale-depistage",
+          "title": "Peut-on hériter d'un excès de cholestérol ?",
+          "category": "Cœur & circulation",
+          "keywords": [
+            "hypercholestérolémie familiale",
+            "génétique",
+            "LDL",
+            "dépistage familial",
+            "cholestérol héréditaire",
+            "infarctus précoce"
+          ],
+          "answer": "Oui. L'hypercholestérolémie familiale est une maladie génétique qui peut entraîner un taux de LDL-cholestérol élevé dès l'enfance et accroître le risque de maladie cardiovasculaire précoce.",
+          "detail": "Dans les formes les plus courantes, certaines anomalies génétiques réduisent la capacité du foie à éliminer le LDL du sang. La maladie peut toucher une personne mince, active et ayant une alimentation équilibrée.\n\nLe consensus français de 2026 recommande d'évoquer une forme hétérozygote lorsque le LDL non traité dépasse 1,9 g/L chez l'adulte, en particulier si plusieurs membres de la famille sont concernés ou si des maladies cardiovasculaires sont survenues précocement. Ce chiffre est un signal d'alerte, pas un diagnostic à lui seul.\n\nLe médecin recherche d'autres causes possibles et peut proposer une consultation spécialisée ou une analyse génétique. Les formes homozygotes sont beaucoup plus rares et généralement plus sévères.",
+          "usefulInfo": "Si le diagnostic est retenu, un dépistage des proches, notamment parents, frères, sœurs et enfants, peut être proposé. Une prise en charge précoce, associant mode de vie et médicaments hypolipémiants selon la situation, vise à réduire le risque cardiovasculaire.",
+          "sources": [
+            {
+              "label": "SFE, SFD, NSFA, SFC — Management of dyslipidemia in adults, consensus français 2026",
+              "url": "https://www.sfdiabete.org/sites/www.sfdiabete.org/files/files/ressources/management_of_dyslipidemia_in_adults._guidelines_sfe_sfd_nsfa_sfc_2026.pdf"
+            },
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : diagnostic et surveillance",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/diagnostic-surveillance"
+            },
+            {
+              "label": "HAS/CEDRA — PNDS hypercholestérolémie familiale homozygote, janvier 2026 (formes rares et sévères)",
+              "url": "https://www.has-sante.fr/upload/docs/application/pdf/2026-01/dir3/synthese_mg_hypercholesterolemie_familiale_homozygote.pdf"
+            }
+          ],
+          "nextAuditAt": "2027-03-27",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "mag-foie-repos-apres-fetes",
+          "title": "Après les fêtes, faut-il vraiment mettre son foie au repos ?",
+          "sources": [
+            {
+              "label": "Assurance maladie — Dyspepsie et mauvaise digestion",
+              "url": "https://www.ameli.fr/assure/sante/themes/dyspepsie-mauvaise-digestion/consulter-agir-dyspepsie-mauvaise-digestion"
+            },
+            {
+              "label": "Klein et Kiat — Revue critique des régimes détox, 2015",
+              "url": "https://doi.org/10.1111/jhn.12286"
+            },
+            {
+              "label": "NCCIH — Detoxes and Cleanses",
+              "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know"
+            },
+            {
+              "label": "Anses — Compléments alimentaires à base de plantes : risques et information des consommateurs",
+              "url": "https://www.anses.fr/fr/actualite/complements-alimentaires-base-plantes-meilleure-information-consommateurs"
+            },
+            {
+              "label": "Assurance maladie — Mal de ventre : que faire et quand consulter ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/mal-ventre/que-faire-cas-faut-consulter"
+            }
+          ],
+          "nextAuditAt": "2027-12-16",
+          "html": "<p>Après un repas particulièrement copieux, beaucoup de personnes ressentent le besoin de mettre leur organisme au repos. Eau citronnée, tisanes, jeûne et compléments alimentaires sont alors présentés comme des solutions permettant de nettoyer le foie.</p><p>Pourtant, une sensation de digestion difficile ne signifie pas nécessairement que le foie est en souffrance.</p><h2>C'est souvent l'estomac qui explique les symptômes</h2><p>Un repas volumineux peut provoquer une distension gastrique. Les graisses peuvent ralentir la vidange de l'estomac, tandis que certains aliments et boissons favorisent les ballonnements.</p><p>Le foie, quant à lui, continue d'assurer ses fonctions métaboliques. Il n'existe pas de preuve qu'une cure de quelques jours permette de le débarrasser des conséquences d'un repas excessif.</p><h2>Les cures détox sont-elles vraiment utiles ?</h2><p>La meilleure démarche consiste généralement à retrouver ses habitudes alimentaires, à limiter l'alcool et à reprendre une activité physique adaptée.</p><p>Il n'est pas nécessaire de compenser un repas copieux par un jeûne prolongé. Cette pratique peut même être inadaptée chez les personnes âgées fragiles ou chez certains patients diabétiques.</p><h2>Les produits détox ne sont pas forcément anodins</h2><p>Une revue critique de la littérature publiée en 2015 a retrouvé des études peu nombreuses, de petite taille et souvent méthodologiquement fragiles. Les données ne permettent pas de recommander ces cures pour éliminer des toxines après un repas de fête.</p><p>Les mélanges de plantes et les compléments alimentaires peuvent avoir des effets indésirables ou interagir avec des médicaments. Les laxatifs ou préparations destinés à « nettoyer » l'intestin ne sont pas un moyen de compenser un repas copieux.</p><p>Buvez de l'eau, retrouvez des repas réguliers et variés et bougez selon votre état de santé. En cas de douleur abdominale intense, de vomissements persistants, de jaunisse ou de malaise, demandez rapidement un avis médical. Une douleur brutale et intense ou un malaise important justifie un appel au 15 ou au 112.</p><h2>Attention aux symptômes que l'on attribue trop facilement aux excès</h2><p>En revanche, des symptômes importants ou persistants ne doivent pas être systématiquement attribués aux excès alimentaires. Une douleur biliaire, une pancréatite ou une autre maladie digestive peuvent parfois se révéler à cette occasion.</p><h2>L'avis MACASANTÉ</h2><p>Profiter d'un repas de fête ne nécessite pas ensuite de nettoyer son organisme. Les habitudes de santé régulières sont plus importantes qu'une cure ponctuelle.</p><p><a href=\"fiches-seo/crise-de-foie-mythe-digestion.html\">La crise de foie existe-t-elle vraiment ?</a></p><p><a href=\"fiches-seo/citron-detox-foie-mythe.html\">Boire du citron le matin permet-il de détoxifier le foie ?</a></p><p><a href=\"fiches-seo/douleur-vesicule-biliaire-colique-hepatique.html\">Comment reconnaître une douleur de la vésicule biliaire ?</a></p><h2>Sources</h2><ul><li><a href=\"https://www.ameli.fr/assure/sante/themes/dyspepsie-mauvaise-digestion/consulter-agir-dyspepsie-mauvaise-digestion\">Assurance maladie — Dyspepsie et mauvaise digestion</a></li><li><a href=\"https://doi.org/10.1111/jhn.12286\">Klein et Kiat — Revue critique des régimes détox, 2015</a></li><li><a href=\"https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know\">NCCIH — Detoxes and Cleanses</a></li><li><a href=\"https://www.anses.fr/fr/actualite/complements-alimentaires-base-plantes-meilleure-information-consommateurs\">Anses — Compléments alimentaires à base de plantes : risques et information des consommateurs</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/mal-ventre/que-faire-cas-faut-consulter\">Assurance maladie — Mal de ventre : que faire et quand consulter ?</a></li></ul>",
+          "answer": "Après un repas copieux, les cures détox, les tisanes et le citron sont souvent présentés comme des solutions pour nettoyer le foie. Mais cette démarche repose-t-elle réellement sur des données scientifiques ?",
+          "seoTitle": "Après les fêtes, faut-il vraiment mettre son foie au repos ?",
+          "date": "2026-12-16",
+          "standalone": true,
+          "format": "article",
+          "url": "article-mag-foie-repos-apres-fetes.html",
+          "ficheId": "crise-de-foie-mythe-digestion",
+          "category": "Digestion & urinaire",
+          "theme": "Nutrition",
+          "keywords": [
+            "foie",
+            "repos",
+            "apres",
+            "fetes"
+          ],
+          "updatedAt": "2026-12-27"
+        },
+        "baseVersion": "bdf807d3d0aa4459dc5329923868cfb60b58bb702bd1838030118644940012d3"
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "evaluation-risque-cardiovasculaire-has-2026",
+          "title": "Risque cardiovasculaire : pourquoi le cholestérol ne suffit pas à tout expliquer",
+          "date": "2026-12-27",
+          "category": "Prévention",
+          "theme": "Prévention cardiovasculaire",
+          "keywords": [
+            "risque cardiovasculaire",
+            "HAS",
+            "SCORE2",
+            "LDL",
+            "prévention",
+            "infarctus",
+            "AVC"
+          ],
+          "answer": "Deux personnes ayant exactement le même taux de LDL-cholestérol peuvent présenter des risques très différents d'infarctus ou d'AVC. Les recommandations de la HAS publiées à l'automne 2026 rappellent l'importance d'une évaluation individualisée.",
+          "url": "article-evaluation-risque-cardiovasculaire-has-2026.html",
+          "format": "article",
+          "standalone": true,
+          "ficheId": "objectif-ldl-cholesterol-individuel",
+          "html": "<article><p class=\"eyebrow\">LE MAG · PRÉVENTION · 27 DÉCEMBRE 2026</p><h1>Risque cardiovasculaire : pourquoi le cholestérol ne suffit pas à tout expliquer</h1><p class=\"lead\">Deux personnes ayant exactement le même taux de LDL-cholestérol peuvent présenter des risques très différents d'infarctus ou d'AVC. Les recommandations de la HAS publiées à l'automne 2026 rappellent l'importance d'une évaluation individualisée.</p><h2>Pourquoi regarder au-delà du cholestérol ?</h2><p>Le LDL-cholestérol joue un rôle majeur dans la formation des plaques d'athérome. Mais le risque d'accident cardiovasculaire dépend également de l'âge, du tabagisme, de la pression artérielle, du diabète, de la fonction rénale et des antécédents personnels ou familiaux.</p><p>Ces facteurs interagissent. Un même chiffre de LDL peut donc conduire à des décisions différentes selon la situation de chaque personne.</p><h2>À quoi servent les scores de risque ?</h2><p>Chez certaines personnes n'ayant jamais présenté de maladie cardiovasculaire athéroscléreuse, le médecin peut utiliser SCORE2 entre 40 et 69 ans, SCORE2-OP à partir de 70 ans, ou SCORE2-Diabète dans les situations adaptées.</p><p>Ces outils estiment la probabilité de certains événements cardiovasculaires au cours des dix prochaines années, mais ne prédisent pas tous les événements et n'établissent pas un diagnostic individuel. La HAS souligne que l'utilisation de ces scores, à elle seule, n'a pas démontré une réduction de la mortalité ou des complications.</p><h2>Quand le score ne suffit pas</h2><p>Des antécédents d'infarctus ou d'AVC ischémique, certaines maladies rénales ou une hypercholestérolémie familiale peuvent nécessiter une prise en charge spécifique sans recourir à un score standard. D'autres éléments, tels que la sédentarité, les antécédents de prééclampsie ou une ménopause précoce, peuvent moduler l'évaluation.</p><p>L'objectif de LDL-cholestérol et l'intérêt éventuel des médicaments se discutent donc avec le médecin en tenant compte du risque, des bénéfices attendus et de la tolérance.</p><h2>Le regard MACASANTÉ</h2><p>Faire de la prévention cardiovasculaire, ce n'est pas simplement surveiller un chiffre sur une analyse. C'est agir sur les facteurs modifiables : ne pas fumer, bouger régulièrement, privilégier une alimentation équilibrée et contrôler la pression artérielle ou le diabète lorsqu'ils sont concernés.</p><p>Ne modifiez pas un traitement de votre propre initiative. Votre médecin peut vous aider à définir les priorités adaptées à votre situation.</p><h2>Sources</h2><ul><li><a href=\"https://www.has-sante.fr/upload/docs/application/pdf/2026-11/dir2/recommandation_risque_cardiovasculaire_premier_recours.pdf\">HAS — Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours, octobre 2026</a></li><li><a href=\"https://www.sfdiabete.org/sites/www.sfdiabete.org/files/files/ressources/management_of_dyslipidemia_in_adults._guidelines_sfe_sfd_nsfa_sfc_2026.pdf\">SFE, SFD, NSFA, SFC — Management of dyslipidemia in adults, consensus français 2026</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement\">Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?</a></li></ul></article>",
+          "sources": [
+            {
+              "label": "HAS — Risque cardiovasculaire global : évaluation et prise en charge en médecine de premier recours, octobre 2026",
+              "url": "https://www.has-sante.fr/upload/docs/application/pdf/2026-11/dir2/recommandation_risque_cardiovasculaire_premier_recours.pdf"
+            },
+            {
+              "label": "SFE, SFD, NSFA, SFC — Management of dyslipidemia in adults, consensus français 2026",
+              "url": "https://www.sfdiabete.org/sites/www.sfdiabete.org/files/files/ressources/management_of_dyslipidemia_in_adults._guidelines_sfe_sfd_nsfa_sfc_2026.pdf"
+            },
+            {
+              "label": "Assurance maladie — Cholestérol et/ou triglycérides élevés : quel traitement ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/trop-cholesterol-triglycerides-dans-sang-dyslipidemie/traitement"
+            }
+          ]
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "bb830e0958cc62b9ddc9893106a25b75185a31fcd0bbbc4b15a63ce9f0c5a2cc",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-27T08:19:29.820Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-27T08:19:29.896Z",
+      "approval": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-27T08:19:29Z",
+        "action": "je valide et publie",
+        "evidence": "Je valide et publie les six textes complets et sourcés du dossier MACA-2612 V2, Dr Romain BEDDOK. Publier le snapshot archivé bb830e0958cc62b9ddc9893106a25b75185a31fcd0bbbc4b15a63ce9f0c5a2cc dans mim-health/reperes-sante, feat/v0-magazine, vérifier la publication et la synchronisation de l'assistant. Aucun contenu social.",
+        "snapshotHash": "bb830e0958cc62b9ddc9893106a25b75185a31fcd0bbbc4b15a63ce9f0c5a2cc"
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "bilan-lipidique-a-jeun",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "5ce5bb8b02f3d2e3967d5175b5d0d6347f934226afc667b2f1fb753fff8db6cf",
+          "url": "fiches-seo/bilan-lipidique-a-jeun.html",
+          "version": "bce8a28142cef103ce0d38f63a161e88f1416b3d31ce34763b8a0fcbbe6d3966"
+        },
+        {
+          "kind": "fiche",
+          "id": "cholesterol-apres-repas-fetes",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "77cbe3c79054877f62918090ace07f257da8110673b0b818543a9f5b46d143c0",
+          "url": "fiches-seo/cholesterol-apres-repas-fetes.html",
+          "version": "06d61e09e02bdf3c5c3dc8d18b248d7df38a6ec33b4ab569b196ab759f0a5bdb"
+        },
+        {
+          "kind": "fiche",
+          "id": "fibres-solubles-cholesterol-ldl",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "b8429d8cff02a74b2d97a8c157341b6abcfd7dd43b770e0abb4d0920e0f0c52a",
+          "url": "fiches-seo/fibres-solubles-cholesterol-ldl.html",
+          "version": "2214cf5766993e83235c01be8eb3a91d5dc0f11c69d0a8890c526ca6589a3a7b"
+        },
+        {
+          "kind": "fiche",
+          "id": "hypercholesterolemie-familiale-depistage",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "9176f16e1859692e1256ea71bf2274be7961730bd2341f4e28c1cdaa63635048",
+          "url": "fiches-seo/hypercholesterolemie-familiale-depistage.html",
+          "version": "f4b372b214528c7aff3e7505106a631663fdec280cb7654abe5d28200200192b"
+        },
+        {
+          "kind": "magazine",
+          "id": "mag-foie-repos-apres-fetes",
+          "assistantPolicy": null,
+          "ficheId": "crise-de-foie-mythe-digestion",
+          "textHash": null,
+          "url": "article-mag-foie-repos-apres-fetes.html",
+          "version": "18fd62e8bedf6a81f7032edb8f7918b3f9f18c70ef062ab9d032e91079dc6eec"
+        },
+        {
+          "kind": "magazine",
+          "id": "evaluation-risque-cardiovasculaire-has-2026",
+          "assistantPolicy": null,
+          "ficheId": "objectif-ldl-cholesterol-individuel",
+          "textHash": null,
+          "url": "article-evaluation-risque-cardiovasculaire-has-2026.html",
+          "version": "361c0dc5f66a7c7fd30934cfb0a8aa896b4c9560a7697b7075f1d05f9aef7e31"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-27T08:19:29Z",
+    "action": "je valide et publie",
+    "evidence": "Je valide et publie les six textes complets et sourcés du dossier MACA-2612 V2, Dr Romain BEDDOK. Publier le snapshot archivé bb830e0958cc62b9ddc9893106a25b75185a31fcd0bbbc4b15a63ce9f0c5a2cc dans mim-health/reperes-sante, feat/v0-magazine, vérifier la publication et la synchronisation de l'assistant. Aucun contenu social.",
+    "snapshotHash": "bb830e0958cc62b9ddc9893106a25b75185a31fcd0bbbc4b15a63ce9f0c5a2cc"
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "bilan-lipidique-a-jeun",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "5ce5bb8b02f3d2e3967d5175b5d0d6347f934226afc667b2f1fb753fff8db6cf",
+      "url": "fiches-seo/bilan-lipidique-a-jeun.html",
+      "version": "bce8a28142cef103ce0d38f63a161e88f1416b3d31ce34763b8a0fcbbe6d3966"
+    },
+    {
+      "kind": "fiche",
+      "id": "cholesterol-apres-repas-fetes",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "77cbe3c79054877f62918090ace07f257da8110673b0b818543a9f5b46d143c0",
+      "url": "fiches-seo/cholesterol-apres-repas-fetes.html",
+      "version": "06d61e09e02bdf3c5c3dc8d18b248d7df38a6ec33b4ab569b196ab759f0a5bdb"
+    },
+    {
+      "kind": "fiche",
+      "id": "fibres-solubles-cholesterol-ldl",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "b8429d8cff02a74b2d97a8c157341b6abcfd7dd43b770e0abb4d0920e0f0c52a",
+      "url": "fiches-seo/fibres-solubles-cholesterol-ldl.html",
+      "version": "2214cf5766993e83235c01be8eb3a91d5dc0f11c69d0a8890c526ca6589a3a7b"
+    },
+    {
+      "kind": "fiche",
+      "id": "hypercholesterolemie-familiale-depistage",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "9176f16e1859692e1256ea71bf2274be7961730bd2341f4e28c1cdaa63635048",
+      "url": "fiches-seo/hypercholesterolemie-familiale-depistage.html",
+      "version": "f4b372b214528c7aff3e7505106a631663fdec280cb7654abe5d28200200192b"
+    },
+    {
+      "kind": "magazine",
+      "id": "mag-foie-repos-apres-fetes",
+      "assistantPolicy": null,
+      "ficheId": "crise-de-foie-mythe-digestion",
+      "textHash": null,
+      "url": "article-mag-foie-repos-apres-fetes.html",
+      "version": "18fd62e8bedf6a81f7032edb8f7918b3f9f18c70ef062ab9d032e91079dc6eec"
+    },
+    {
+      "kind": "magazine",
+      "id": "evaluation-risque-cardiovasculaire-has-2026",
+      "assistantPolicy": null,
+      "ficheId": "objectif-ldl-cholesterol-individuel",
+      "textHash": null,
+      "url": "article-evaluation-risque-cardiovasculaire-has-2026.html",
+      "version": "361c0dc5f66a7c7fd30934cfb0a8aa896b4c9560a7697b7075f1d05f9aef7e31"
+    }
+  ]
+}
