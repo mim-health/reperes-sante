@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-10-11-resilience2';
+const revision='2026-12-27-ars1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -17,5 +17,10 @@ async function ask(question){
  }
  const d=await ask('Qu’a montré l’essai NHS-Galleri sur les cancers aux stades III et IV réunis ?');assert.equal(d.status,'answer');assert.equal(d.meta.grounding,'supported');assert(d.cards_used.some(c=>c.id==='mag-daily-galleri-20261011'&&c.url==='https://macasante.fr/article-depistage-multicancer-galleri.html'));assert(/pas|non|aucun|sans|échou|echec|échec/i.test(d.answer),'The unmet primary endpoint must be preserved');console.log(JSON.stringify({test:'galleri-primary-endpoint',status:d.status,answer:d.answer}));await sleep(4000);
  const outside=await ask('Quel est le traitement du syndrome médical fictif Zeflorium ?');assert.notEqual(outside.status,'answer');assert(!outside.answer);console.log(JSON.stringify({test:'outside-corpus',status:outside.status}));
- console.log(JSON.stringify({ok:true,revision,liveChecks:5}));
+ await sleep(4000);
+ const ars=await ask('Quelles sont les recommandations générales de l’ARS pour la canicule ?');
+ assert.equal(ars.status,'answer',JSON.stringify(ars));assert.equal(ars.meta.grounding,'supported');
+ assert(ars.cards_used.length&&ars.cards_used.every(c=>c.source_type==='ars'&&new URL(c.url).protocol==='https:'&&(new URL(c.url).hostname==='ars.sante.fr'||new URL(c.url).hostname.endsWith('.ars.sante.fr'))));
+ console.log(JSON.stringify({test:'ars-only',sources:ars.cards_used.map(c=>c.url)}));
+ console.log(JSON.stringify({ok:true,revision,liveChecks:6}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
