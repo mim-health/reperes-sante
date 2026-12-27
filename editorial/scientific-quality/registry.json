@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-27",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 478,
-  "overdue": 211,
+  "count": 482,
+  "overdue": 212,
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",
@@ -8160,6 +8160,70 @@
       "deadline": "2027-03-25",
       "sensitive": true,
       "sourceCount": 7,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "bilan-lipidique-a-jeun",
+      "title": "Faut-il être à jeun pour faire un bilan lipidique ?",
+      "category": "Cœur & circulation",
+      "revision": "156b61bd9a583d2353f611ce862ba6dd26ae54a2a4227c72f732a610e5969b32",
+      "historicalDate": "2026-12-27",
+      "deadline": "2027-03-27",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "cholesterol-apres-repas-fetes",
+      "title": "Un repas de fête fait-il monter durablement le cholestérol ?",
+      "category": "Cœur & circulation",
+      "revision": "7be733d256700a761143c3f61388e91e4c947d92bf604e9b60065acee46c3ec2",
+      "historicalDate": "2026-12-27",
+      "deadline": "2027-03-27",
+      "sensitive": false,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "fibres-solubles-cholesterol-ldl",
+      "title": "Les fibres alimentaires peuvent-elles faire baisser le cholestérol ?",
+      "category": "Cœur & circulation",
+      "revision": "3ab35caec10851e29282185bdc5c05658d55aca5a24e8ef90e5a834a5f41d448",
+      "historicalDate": "2026-12-27",
+      "deadline": "2027-03-27",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "hypercholesterolemie-familiale-depistage",
+      "title": "Peut-on hériter d'un excès de cholestérol ?",
+      "category": "Cœur & circulation",
+      "revision": "f355d260700f01b3855409258b2d2485c64509222c9a2cc31142f656c526bf9e",
+      "historicalDate": "2026-12-27",
+      "deadline": "2027-03-27",
+      "sensitive": false,
+      "sourceCount": 3,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
