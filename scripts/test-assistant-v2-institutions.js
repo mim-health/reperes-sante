@@ -29,7 +29,7 @@ vm.createContext(ctx);vm.runInContext(workerCode,ctx);
 (async()=>{
  for(const [kind,link] of [['ansm','https://ansm.sante.fr.evil.test/actualites/a'],['ansm','https://archive.ansm.sante.fr/a'],['ansm','https://ansm.sante.fr@evil.test/a'],['ameli','https://forum-assures.ameli.fr/assure/a'],['ameli','https://assure.ameli.fr/assure/a'],['ameli','http://www.ameli.fr/assure/a']])assert.equal(ctx.institutionUrl(kind,link),null);
  assert.equal(ctx.institutionTopic('ansm','Pierre Dupont, paracétamol grossesse'),'paracétamol grossesse');
- assert.equal(ctx.institutionTopic('ameli','Zeflorium'),null);
+ assert.equal(ctx.institutionTopic('ameli','Zeflorium'),null);assert.equal(ctx.arsText('&Agrave; ce jour, donn&eacute;es &rsquo;'), 'À ce jour, données ’');
  const env={OPENAI_API_KEY:'test',RATE_LIMIT_SALT:'test',RATE_LIMITER:{limit:async()=>({success:true})}};
  const ask=async question=>(await ctx.worker.fetch(new Request('https://worker.test/',{method:'POST',headers:{Origin:'https://macasante.fr','Content-Type':'application/json'},body:JSON.stringify({question})}),env)).json();
  for(const [question,kind,url] of [['Pierre Dupont : ANSM paracétamol grossesse autisme ?','ansm',ansmUrl],['Pierre Dupont : Ameli médecin traitant ?','ameli',ameliUrl]]){const d=await ask(question);assert.equal(d.status,'answer',JSON.stringify(d));assert.equal(d.meta.grounding,'supported');assert.equal(d.cards_used[0].source_type,kind);assert.equal(d.cards_used[0].url,url);}
@@ -44,7 +44,7 @@ vm.createContext(ctx);vm.runInContext(workerCode,ctx);
    if(kind==='ameli'&&!cards.length&&process.argv.includes('--ci')&&attempts.some(a=>a.url===expected&&(a.error||a.status>=400))){console.warn('::warning::Ameli inaccessible from GitHub runner; mandatory production answer test remains. '+JSON.stringify(attempts));continue;}
    assert(cards.length,'No directly retrievable '+kind+' document: '+JSON.stringify(attempts));
    assert(cards.some(c=>c.url===expected),kind+' expected article missing');
-   assert(cards.every(c=>ctx.institutionUrl(kind,c.url)&&c.content.answer.length>=180));
+   assert(cards.every(c=>ctx.institutionUrl(kind,c.url)&&(c.metadata.cached||c.content.answer.length>=180)));if(kind==='ameli'&&cards.some(c=>c.metadata.cached))console.warn('::warning::Ameli live unavailable, bounded verified excerpt only. '+JSON.stringify(attempts));
    console.log(JSON.stringify({live:kind,sources:cards.map(c=>c.url)}));
   }
  }
