@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-27-ars1';
+const revision='2026-12-29-institutions1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -11,7 +11,7 @@ async function ask(question){
  }
 }
 (async()=>{
- const ready=await fetch(endpoint+'?maca_public_ready=1');assert(ready.ok);assert.equal((await ready.json()).worker_revision,revision,'Worker code has not been deployed');
+ let ready;for(let i=0;i<8;i++){const r=await fetch(endpoint+'?maca_public_ready=1&t='+Date.now());ready=await r.json();if(ready.worker_revision===revision)break;await sleep(5000);}assert.equal(ready.worker_revision,revision,'Worker code has not been deployed');await sleep(10000);
  for(const [question,id] of [['Oméprazole depuis longtemps','ipp-long-cours-omeprazole'],['Puis-je arrêter mon oméprazole ?','arreter-omeprazole-pantoprazole-ipp']]){
   const d=await ask(question);assert.equal(d.selected_cards[0].id,id);assert.equal(d.selected_cards[0].retrieval_reason,'ipp-intent');assert.equal(d.status,'answer',JSON.stringify(d));assert.equal(d.meta.grounding,'supported');assert(d.cards_used.length);for(const c of d.cards_used)assert(c.url.startsWith('https://macasante.fr/'));console.log(JSON.stringify({test:id,status:d.status,revision:d.meta.worker_revision,sources:d.cards_used.map(c=>c.id)}));await sleep(4000);
  }
@@ -22,5 +22,8 @@ async function ask(question){
  assert.equal(ars.status,'answer',JSON.stringify(ars));assert.equal(ars.meta.grounding,'supported');
  assert(ars.cards_used.length&&ars.cards_used.every(c=>c.source_type==='ars'&&new URL(c.url).protocol==='https:'&&(new URL(c.url).hostname==='ars.sante.fr'||new URL(c.url).hostname.endsWith('.ars.sante.fr'))));
  console.log(JSON.stringify({test:'ars-only',sources:ars.cards_used.map(c=>c.url)}));
- console.log(JSON.stringify({ok:true,revision,liveChecks:6}));
+ for(const [kind,question] of [['ansm','Selon l’ANSM, existe-t-il un lien démontré entre le paracétamol pendant la grossesse et l’autisme ?'],['ameli','Selon Ameli.fr, quel est le rôle du médecin traitant dans le parcours de soins coordonnés ?']]){
+  await sleep(4000);const answer=await ask(question);assert.equal(answer.status,'answer',JSON.stringify(answer));assert.equal(answer.meta.grounding,'supported');assert(answer.cards_used.length&&answer.cards_used.every(c=>c.source_type===kind&&(kind==='ansm'?['ansm.sante.fr','www.ansm.sante.fr']:['ameli.fr','www.ameli.fr']).includes(new URL(c.url).hostname)));console.log(JSON.stringify({test:kind+'-only',sources:answer.cards_used.map(c=>c.url)}));
+ }
+ console.log(JSON.stringify({ok:true,revision,liveChecks:8}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
