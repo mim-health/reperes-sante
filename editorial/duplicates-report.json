@@ -106,7 +106,7 @@
       "occurrences": 2,
       "files": [
         "backlog-audited.js",
-        "backlog-audited-lot-i.js"
+        "corpus-bibliography-revisions-2026-12-28.js"
       ]
     },
     {
@@ -647,7 +647,7 @@
     }
   ],
   "counts": {
-    "manifestFiles": 159,
+    "manifestFiles": 160,
     "rawFiches": 504,
     "canonicalFiches": 482,
     "magContents": 396
