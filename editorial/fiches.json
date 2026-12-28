@@ -2174,8 +2174,8 @@
       "answer": "Les inhibiteurs de la pompe à protons peuvent, dans de rares situations, provoquer une diminution importante du magnésium sanguin.\n\nCet effet indésirable concerne principalement les traitements prolongés.\n\nUne surveillance biologique peut être pertinente chez certains patients, notamment lorsqu'ils prennent également des médicaments susceptibles de diminuer le magnésium.",
       "sources": [
         {
-          "label": "FDA. Drug Safety Communication: Low magnesium levels can be associated with long-term use of proton pump inhibitors.",
-          "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-low-magnesium-levels-can-be-associated-long-term-use-proton-pump"
+          "label": "FDA — PRILOSEC (oméprazole) : information de prescription, 2023, hypomagnésémie",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/022056s026lbl.pdf"
         },
         {
           "label": "Gommers LMM et al. Mechanisms of proton pump inhibitor-induced hypomagnesemia. Acta Physiologica. 2022.",
@@ -2201,11 +2201,11 @@
       "medicalStatus": "VALIDATED",
       "publicationStatus": "PUBLISHED",
       "validation": {
-        "validator": "Dr Romain BEDDOK",
-        "validatedAt": "2026-12-15T13:20:26Z",
-        "evidence": "maca-1512-v2 — VALIDÉ POUR PUBLICATION IMMÉDIATE — à publier stp",
-        "contentHash": "279a8ecb5159b36209ec6d754e21566d6bf656a65472c1aad5370450c8179454",
-        "snapshotHash": "08dcb4773deb95279106bea5bbaa6a24b317f734176ac499549eb7799364cc2f"
+        "validator": "Dr Romain Beddok",
+        "validatedAt": "2026-12-28T17:32:16Z",
+        "evidence": "Décision explicite « Validation » du Dr Romain BEDDOK le 28/12/2026 en réponse à l’audit bibliographique de 29 URL en 404 et au PMID erroné. Validation limitée aux remplacements bibliographiques présentés; textes cliniques inchangés; V2 non clôturés.",
+        "contentHash": "11b76fc707d34d005d02accee8a24fed7c85935259d25b8d9f77c414aa094a38",
+        "snapshotHash": "a5f94df4c503bf70b28a598946ca65ea3c5b5fd93b7bd1f1ffdde61a05a1739b"
       }
     },
     {
@@ -2847,16 +2847,12 @@
       "watch": "Que faire en cas de symptômes ?\n\nContacter rapidement un centre antipoison en précisant la nature des champignons consommés. Conserver l'emballage et les éventuels restes.\n\nEn cas de troubles neurologiques importants, de malaise ou d'altération de la conscience, appeler le 15.\n\nÀ retenir : réhydrater une morille séchée ne remplace jamais sa cuisson.\n\nNiveau de preuve : toxicovigilance et recommandations sanitaires.",
       "sources": [
         {
-          "label": "AFP — Alerte sanitaire sur les morilles séchées, 14 décembre 2026",
-          "url": "https://information.tv5monde.com/france/morilles-sechees-intoxications-parfois-graves-souvent-par-manque-de-cuisson-alerte-une-agence-sanitaire-2848938"
+          "label": "Vigil’Anses n° 30, décembre 2026 — Morilles séchées : les réhydrater et bien les cuire avant de les consommer (p. 6–9)",
+          "url": "https://www.anses.fr/system/files/VigilAnses_N30%20FR.pdf#page=6"
         },
         {
           "label": "ANSES — Conseils sanitaires pour les fêtes, 15 décembre 2026",
           "url": "https://www.anses.fr/fr/actualite/conseils-fetes-fin-dannee-risque"
-        },
-        {
-          "label": "Vigil’Anses n° 30, décembre 2026 — Morilles séchées : les réhydrater et bien les cuire avant de les consommer (p. 6–9)",
-          "url": "https://www.anses.fr/system/files/VigilAnses_N30%20FR.pdf#page=6"
         }
       ],
       "nextAuditAt": "2027-03-18",
@@ -2864,11 +2860,11 @@
       "medicalStatus": "VALIDATED",
       "publicationStatus": "PUBLISHED",
       "validation": {
-        "validator": "Dr Romain BEDDOK",
-        "validatedAt": "2026-12-18T12:12:02+01:00",
-        "evidence": "Décisions médicales MACA-1812 V1 du 18/12/2026 :\nF01 — Morilles séchées et intoxication : Validé\nF02 — Huîtres et gastro-entérite : Validé\nF03 — Intoxication alimentaire : signes de gravité : Validé\nMAG01 — Morilles : erreur de préparation : Validé\nRS01 — Attention aux morilles : Refusé\nRS02 — Le citron désinfecte-t-il les huîtres ? : Refusé\nRS03 — Conservation des restes : Refusé\nObservations : \nIntégrer immédiatement les contenus validés dans mim-health/reperes-sante, branche feat/v0-magazine, après contrôle des sources et des doublons. Préserver les validations antérieures et vérifier la publication.",
-        "contentHash": "58c2d5ce280926c3747c0a3cb437ba1ea0724f998a1553a54675064c14959a3c",
-        "snapshotHash": "82191bcbbef6506de6c54c5ae273f4f8dea312e8f37e3b920f483f1830e05053"
+        "validator": "Dr Romain Beddok",
+        "validatedAt": "2026-12-28T17:32:16Z",
+        "evidence": "Décision explicite « Validation » du Dr Romain BEDDOK le 28/12/2026 en réponse à l’audit bibliographique de 29 URL en 404 et au PMID erroné. Validation limitée aux remplacements bibliographiques présentés; textes cliniques inchangés; V2 non clôturés.",
+        "contentHash": "78940106bca0646b9a391c9fd1b4ce760d1f2a01ddd598d6b0f3ede621cf0b35",
+        "snapshotHash": "a5f94df4c503bf70b28a598946ca65ea3c5b5fd93b7bd1f1ffdde61a05a1739b"
       }
     },
     {
