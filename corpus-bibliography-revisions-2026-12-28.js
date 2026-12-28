@@ -374,5 +374,5 @@ function patch(card,r){
  }
  return hits;
 }
-for(const key of ["healthQuestions","extraAuditedQuestions"])if(Array.isArray(window[key]))window[key]=window[key].map(c=>{const rules=plan.filter(r=>r.id===c.id);if(!rules.length)return c;const copy={...c};for(const r of rules)patch(copy,r);return copy;});
+for(const key of ["healthQuestions","extraAuditedQuestions"])if(Array.isArray(window[key]))window[key]=window[key].map(c=>{const rules=plan.filter(r=>r.id===c.id);if(!rules.length)return c;const copy={...c};let hits=0;for(const r of rules)hits+=patch(copy,r);return hits?copy:c;});
 })();
