@@ -9,7 +9,7 @@ const OPENAI_EMBEDDINGS='https://api.openai.com/v1/embeddings';
 const OPENAI_RESPONSES='https://api.openai.com/v1/responses';
 const MODEL='gpt-5.6-terra';
 // Public endpoint: no client secret. Abuse protection is enforced server-side by RATE_LIMITER.
-const WORKER_REVISION='2026-12-29-institutions1';
+const WORKER_REVISION='2026-12-29-institutions2';
 const GENERAL_SCOPE_NOTE='Information générale issue des contenus MACASANTÉ ; elle ne remplace pas une consultation médicale et ne détermine pas une conduite individuelle.';
 const TOP_K=5;
 const MIN_GATE=0.30;
@@ -234,8 +234,9 @@ function arsUrl(value,base='https://www.ars.sante.fr/'){
     u.hash='';return u;
   }catch{return null;}
 }
+const HTML_ENTITIES={agrave:'à',acirc:'â',auml:'ä',aacute:'á',ccedil:'ç',eacute:'é',egrave:'è',ecirc:'ê',euml:'ë',icirc:'î',iuml:'ï',ocirc:'ô',ouml:'ö',ugrave:'ù',ucirc:'û',uuml:'ü',oelig:'œ',aelig:'æ',rsquo:'’',lsquo:'‘',rdquo:'”',ldquo:'“',laquo:'«',raquo:'»',ndash:'–',mdash:'—',hellip:'…'};
 function arsText(s){
-  return String(s||'').replace(/<[^>]*>/g,' ').replace(/&(?:nbsp|#160);/gi,' ').replace(/&amp;/gi,'&').replace(/&(?:quot|#34);/gi,'"').replace(/&(?:apos|#39|#039);/gi,"'").replace(/&#(\d{1,6});/g,(_,n)=>{const v=Number(n);return v<=0x10ffff?String.fromCodePoint(v):' ';}).replace(/\s+/g,' ').trim();
+  return String(s||'').replace(/<[^>]*>/g,' ').replace(/&(?:nbsp|#160);/gi,' ').replace(/&amp;/gi,'&').replace(/&(?:quot|#34);/gi,'"').replace(/&(?:apos|#39|#039);/gi,"'").replace(/&#(\d{1,6});/g,(_,n)=>{const v=Number(n);return v<=0x10ffff?String.fromCodePoint(v):' ';}).replace(/&#x([0-9a-f]{1,6});/gi,(_,n)=>{const v=parseInt(n,16);return v<=0x10ffff?String.fromCodePoint(v):' ';}).replace(/&([a-z]+);/gi,(m,n)=>{const v=HTML_ENTITIES[n.toLowerCase()];return v?(n[0]===n[0].toUpperCase()?v.toUpperCase():v):m;}).replace(/\s+/g,' ').trim();
 }
 function arsMain(html){
   return (html.match(/<main\b[^>]*>([\s\S]*?)<\/main\s*>/i)?.[1]||'').replace(/<(script|style|nav|form|footer|aside|noscript|template)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ');
@@ -394,8 +395,15 @@ function institutionCard(kind,source,i){
   const body=(kind==='ansm'?arsText(clean):[...clean.matchAll(/<(?:p|li)\b[^>]*>([\s\S]*?)<\/(?:p|li)\s*>/gi)].map(m=>arsText(m[1])).filter(t=>t.length>=30).join('\n')).slice(0,12000);
   if(body.length<180)return null;
   const date=kind==='ansm'?arsText(source.html.match(/<div\b[^>]*class=["'][^"']*(?:nce-date|thematic-date)[^"']*["'][^>]*>([\s\S]*?)<\/div>/i)?.[1]||''):arsText(content.match(/<time\b[^>]*>([\s\S]*?)<\/time>/i)?.[1]||'');
-  return {id:kind+'-'+(i+1),title,url:safe.href,primaryCategory:kind.toUpperCase(),content:{answer:body},metadata:{sourceType:kind,publishedAt:date||null}};
+  return {id:kind+'-'+(i+1),title,url:safe.href,primaryCategory:kind.toUpperCase(),content:{answer:(date?date+'\n':'')+body},metadata:{sourceType:kind,publishedAt:date||null}};
 }
+// Short, exact excerpts of two public Ameli pages retrieved and checked on 2026-12-29.
+// They are an explicitly dated, limited fallback, not an unrestricted mirror or a substitute for live information.
+const AMELI_VERIFIED_EXCERPTS={
+  'médecin traitant':{title:'Le rôle du médecin traitant et le parcours de soins coordonnés',url:'https://www.ameli.fr/assure/remboursements/etre-bien-rembourse/medecin-traitant-parcours-soins-coordonnes',answer:'Le médecin traitant est le médecin qui assure votre suivi médical régulier et coordonne votre parcours de soins.'},
+  'affection longue durée':{title:'Qu’est-ce que le dispositif appelé Affection Longue Durée (ALD) ?',url:'https://www.ameli.fr/assure/droits-demarches/maladie-accident-hospitalisation/affection-longue-duree-ald/affection-longue-duree-maladie-chronique',answer:"L'affection longue durée (ALD) concerne une maladie dont la gravité et/ou le caractère chronique nécessite un traitement prolongé."}
+};
+function cachedAmeli(topic){const s=AMELI_VERIFIED_EXCERPTS[topic];if(!s||Date.now()>Date.parse('2027-01-29T00:00:00Z'))return [];return [{id:'ameli-cache-1',title:s.title,url:s.url,primaryCategory:'AMELI',content:{answer:s.answer},metadata:{sourceType:'ameli',retrievedAt:'2026-12-29',cached:true}}];}
 async function getInstitutionCards(kind,topic,deadline){
   const validator=(value,base)=>institutionUrl(kind,value,base);
   const url=new URL(kind==='ansm'?'https://ansm.sante.fr/resultats-de-recherche':'https://www.ameli.fr/assure/recherche');
@@ -406,7 +414,7 @@ async function getInstitutionCards(kind,topic,deadline){
   const links=page?institutionLinks(kind,page.html,page.url).map(x=>x.url):[];
   const selected=[...new Set([...preferred,...links])].slice(0,4);
   const cards=await Promise.all(selected.map(async(u,i)=>{const source=await arsHtml(u,deadline,validator);return source?institutionCard(kind,source,i):null;}));
-  return cards.filter(Boolean);
+  const available=cards.filter(Boolean);return available.length?available:(kind==='ameli'?cachedAmeli(topic):[]);
 }
 function explicitSource(question){
   if(/\bANSM\b|agence nationale de s[ée]curit[ée] du m[ée]dicament/i.test(question))return 'ansm';
@@ -428,13 +436,19 @@ async function institutionalFallback(runtime,question,requested=null){
     // Interleave to keep evidence from each provider and bounded prompt size.
     for(let i=0;i<4;i++)for(const set of sets)if(set[i]&&cards.length<6)cards.push(set[i]);
     if(!cards.length||runtime.requestDeadline-Date.now()<8000)return null;
-    const checked=validate(await synthesize(runtime,question,cards,null,true),cards);
-    if(!checked.ok||checked.result.status!=='answer')return null;
-    const proof=await grounding(runtime,checked.result,new Map(cards.map(c=>[c.id,c])));
-    if(!proof.ok)return null;
+    let checked,proof,repair=null;
+    for(let i=0;i<2;i++){
+      const raw=await synthesize(runtime,question,cards,repair,true);
+      checked=validate(raw,cards);
+      if(checked.ok&&checked.result.status!=='answer')return null;
+      if(checked.ok){proof=await grounding(runtime,checked.result,new Map(cards.map(c=>[c.id,c])));if(proof.ok)break;}
+      if(runtime.requestDeadline-Date.now()<12500)return null;
+      repair={errors:checked.errors||[],previous_blocks:raw.blocks||[],verdicts:proof?.verdicts||[]};
+    }
+    if(!checked?.ok||!proof?.ok)return null;
     const used=checked.result.cards_used.map(id=>cards.find(x=>x.id===id));
     const names=[...new Set(used.map(c=>({ars:'ARS',ansm:'ANSM',ameli:'Ameli.fr'})[c.metadata.sourceType]))];
-    return {status:'answer',answer:checked.result.answer,category:null,cards_used:used.map(c=>({id:c.id,title:c.title,url:c.url,date:c.metadata.publishedAt||null,source_type:c.metadata.sourceType})),scope_note:'Information institutionnelle : '+names.join(', ')+'. Distincte du corpus médical validé de MACASANTÉ. Information générale, sans diagnostic ni conduite médicale individualisée.'};
+    return {status:'answer',answer:checked.result.answer,category:null,cards_used:used.map(c=>({id:c.id,title:c.title,url:c.url,date:c.metadata.publishedAt||null,source_type:c.metadata.sourceType,cached:!!c.metadata.cached,retrieved_at:c.metadata.retrievedAt||null})),scope_note:'Information institutionnelle : '+names.join(', ')+'. Distincte du corpus médical validé de MACASANTÉ. Information générale, sans diagnostic ni conduite médicale individualisée.'+(used.some(c=>c.metadata.cached)?' Extrait Ameli vérifié le 29/12/2026, consultation en direct indisponible.':'')};
   }catch{return null;}
 }
 
