@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-has1';
+const revision='2026-12-29-has-library1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -28,7 +28,7 @@ async function ask(question){
  await sleep(4000);
  const has=await ask('Selon la HAS, quelle place occupe l’activité physique dans la prise en charge de la lombalgie commune ?');
  assert.equal(has.status,'answer',JSON.stringify(has));assert.equal(has.meta.grounding,'supported');
- assert(has.cards_used.length&&has.cards_used.every(c=>c.source_type==='has'&&['has-sante.fr','www.has-sante.fr'].includes(new URL(c.url).hostname)&&c.date));
+ assert(has.cards_used.length&&has.cards_used.every(c=>c.source_type==='has'&&['has-sante.fr','www.has-sante.fr'].includes(new URL(c.url).hostname)&&c.date&&c.cached===true&&c.retrieved_at&&c.review_due));
  console.log(JSON.stringify({test:'has-only',sources:has.cards_used.map(c=>c.url)}));
  console.log(JSON.stringify({ok:true,revision,liveChecks:9}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
