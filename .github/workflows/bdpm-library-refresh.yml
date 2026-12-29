@@ -1,0 +1,53 @@
+name: BDPM verified library refresh
+on:
+  push:
+    branches: [tech/bdpm-library-20261229]
+    paths:
+      - 'assistant-v2/bdpm-library.js'
+      - 'scripts/build-bdpm-library.py'
+      - 'scripts/test-assistant-v2-bdpm.js'
+      - '.github/workflows/bdpm-library-refresh.yml'
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: maca-bdpm-library-refresh
+  cancel-in-progress: false
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'push' && github.ref || 'feat/v0-magazine' }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch and verify official fixed BDPM files
+        run: python3 scripts/build-bdpm-library.py "$RUNNER_TEMP/bdpm"
+      - name: Verify raw-field response contract and privacy
+        run: |
+          node --check assistant-v2/cloudflare-worker-public.js
+          node --check assistant-v2/bdpm-library.js
+          node --check maca-assistant-v2-unified.js
+          node scripts/test-assistant-v2-bdpm.js "$RUNNER_TEMP/bdpm"
+      - name: Check out dedicated data branch only
+        uses: actions/checkout@v4
+        with:
+          ref: data/bdpm
+          path: bdpm-publish
+      - name: Atomically publish verified snapshot to data branch
+        run: |
+          mkdir -p bdpm-publish/bdpm
+          cp "$RUNNER_TEMP/bdpm/"{manifest,dataset}.json bdpm-publish/bdpm/
+          cd bdpm-publish
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bdpm/manifest.json bdpm/dataset.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data(bdpm): verified official snapshot"
+          git push origin HEAD:refs/heads/data/bdpm
