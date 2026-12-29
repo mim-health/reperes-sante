@@ -35,7 +35,7 @@ function validSnapshot(d,m,now){
  for(const [id,r] of entries){
   if(!/^\d{8}$/.test(id)||!Array.isArray(r.identity)||r.identity.length!==12||r.identity[0]!==id||typeof r.identity[1]!=='string'||!r.identity[1]||!Array.isArray(r.composition)||!Array.isArray(r.prescription))return false;
   if(r.identity.some(v=>typeof v!=='string'))return false;
-  if(r.composition.some(a=>!Array.isArray(a)||a.length!==8||a[0]!==id||a.some(v=>typeof v!=='string')||!['SA','ST'].includes(a[6])))return false;
+  if(r.composition.some(a=>!Array.isArray(a)||a.length!==8||a[0]!==id||a.some(v=>typeof v!=='string')))return false;
   if(r.prescription.some(a=>!Array.isArray(a)||a.length!==2||a[0]!==id||a.some(v=>typeof v!=='string')))return false;
   c+=r.composition.length;p+=r.prescription.length;
  }
@@ -80,7 +80,7 @@ function render(snapshot,request,now=Date.now()){
   file=names[0];
   lines=[['Dénomination',identity[1]],['Forme pharmaceutique',identity[2]],['Voie(s) d’administration',identity[3]],['Statut administratif de l’AMM',identity[4]]].filter(x=>x[1]).map(x=>x.join(' : '));
  }else if(request.field==='composition'){
-  file=names[1];const sa=row.composition.filter(a=>a[6]==='SA');
+  file=names[1];if(row.composition.some(a=>!a[3]||!['SA','ST'].includes(a[6])))return null;const sa=row.composition.filter(a=>a[6]==='SA');
   if(!sa.length||sa.some(a=>!a[3]||!a[4]||!a[5])||sa.length>10)return null;
   lines=sa.map(a=>[a[3],a[4],a[5]].join(' — '));
  }else if(request.field==='prescription'){

@@ -12,3 +12,5 @@ Exemple : « Selon la BDPM, quelle est la composition du Doliprane 500 mg, compr
 Tests de conformité : scripts/test-assistant-v2-bdpm.js ; tests de production : scripts/test-assistant-v2-correctives-live.js.
 
 La branche data/bdpm ne déploie pas le site ni le Worker. En cas d'échec, consulter BDPM verified library refresh dans Actions; ne pas contourner les contrôles ni prolonger artificiellement la validité.
+
+Les lignes de composition dont la nature ou la substance n'est pas renseignée restent dans le snapshot pour réconciliation des comptes; toute réponse de composition pour leur spécialité est bloquée.

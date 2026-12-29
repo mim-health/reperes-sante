@@ -69,8 +69,9 @@ def build(out):
     for file,key in [('CIS_COMPO_bdpm.txt','composition'),('CIS_CPD_bdpm.txt','prescription')]:
         for r in datasets[file]:
             if r[0] not in records: raise ValueError('orphan CIS '+file)
-            if key=='composition' and (not r[3] or r[6] not in ('SA','ST')): raise ValueError('unknown composition format')
+            # Unknown or blank nature stays raw for reconciliation, but the complete specialty is ineligible for composition answers.
             records[r[0]][key].append(r)
+    print(json.dumps({'composition_quarantined':sum(any(not a[3] or a[6] not in ('SA','ST') for a in r['composition']) for r in records.values()),'nature_counts':{k:sum(a[6]==k for a in datasets['CIS_COMPO_bdpm.txt']) for k in sorted({a[6] for a in datasets['CIS_COMPO_bdpm.txt']})}}))
     if sum(bool(r['composition']) for r in records.values()) < .98*len(records): raise ValueError('composition coverage')
     if sum(bool(r['prescription']) for r in records.values()) < .5*len(records): raise ValueError('prescription coverage')
     # Re-read dates to avoid crossing a publication boundary during the download.
