@@ -7,6 +7,8 @@ on:
       - 'assistant-v2/grounding-contract.js'
       - 'assistant-v2/has-library.js'
       - 'assistant-v2/beh-library.js'
+      - 'assistant-v2/ministry-index.js'
+      - 'scripts/test-assistant-v2-ministry.js'
       - 'scripts/test-assistant-v2-beh.js'
       - 'assistant-v2/bdpm-library.js'
       - 'scripts/test-assistant-v2-bdpm.js'
@@ -43,6 +45,7 @@ jobs:
           node scripts/test-assistant-v2-institutions.js --live --ci
           node scripts/test-assistant-v2-has.js
           node scripts/test-assistant-v2-beh.js
+          node scripts/test-assistant-v2-ministry.js --live
           node scripts/test-assistant-v2-bdpm.js --remote
           node scripts/test-assistant-v2-canonical.js
           node scripts/test-assistant-v2-patient-language.js

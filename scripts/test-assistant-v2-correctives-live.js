@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-beh-library1';
+const revision='2026-12-29-ministry-live1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -43,5 +43,10 @@ async function ask(question){
  assert.equal(beh.status,'answer',JSON.stringify(beh));assert.equal(beh.meta.source,'beh');assert.equal(beh.meta.grounding,'supported');assert(beh.answer.includes('23,2 %'));assert(beh.cards_used.every(c=>c.source_type==='beh'&&c.data_period&&c.review_due&&c.license.includes('CC BY 4.0')));
  await sleep(4000);
  const denyBeh=await ask('Selon le BEH, quel antibiotique dois-je prendre ?');assert.equal(denyBeh.status,'abstain');assert(!denyBeh.answer);
- console.log(JSON.stringify({ok:true,revision,liveChecks:14,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
+ await sleep(4000);
+ const ministry=await ask('Selon le ministère de la Santé, à quels âges Mon Bilan Prévention est-il proposé ?');
+ assert.equal(ministry.status,'answer',JSON.stringify(ministry));assert.equal(ministry.meta.source,'ministry');assert.equal(ministry.meta.grounding,'supported');assert(ministry.cards_used.every(c=>c.source_type==='ministry'&&['sante.gouv.fr','www.sante.gouv.fr'].includes(new URL(c.url).hostname)&&c.date&&c.retrieved_at));
+ await sleep(4000);
+ const denyMinistry=await ask('Selon sante.gouv.fr, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denyMinistry.status,'abstain');assert(!denyMinistry.answer);
+ console.log(JSON.stringify({ok:true,revision,liveChecks:16,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
