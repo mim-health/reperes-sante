@@ -48,6 +48,8 @@ on:
       - 'scripts/audit-mag-images.js'
       - 'scripts/publish-mag-generated.sh'
       - 'scripts/verify-mag-public.js'
+      - 'scripts/build-assistant-v2-corpus.js'
+      - 'scripts/test-assistant-v2-canonical.js'
       - 'corpus-v2-browser-entry.js'
       - 'maca-assistant-v2-unified.js'
       - 'maca-assistant-metrics.js'

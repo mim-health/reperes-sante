@@ -13,6 +13,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const crypto = require('crypto');
+const {resolveSources,loadSourceRegistry}=require('./scientific-quality');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'assistant-v2');
@@ -63,13 +64,18 @@ function cleanStringArray(value) {
   return [];
 }
 
-function cleanSources(card) {
+function cleanSources(card, registry={}) {
   const out = [];
   const seen = new Set();
   const candidates = [];
 
   if (Array.isArray(card.sources)) candidates.push(...card.sources);
-  if (card.source) candidates.push(card.source);
+  // Keep the existing explicit references; only restore references that the public
+  // fiche already displays via historical sourceIds or source/url fallback.
+  const direct=(Array.isArray(card.sources)?card.sources:[]).some(s=>s&&/^https?:\/\//.test(String(s.url||'')));
+  const fallback=direct?[]:resolveSources(card,registry);
+  for(const s of fallback)candidates.push({label:[s.org,s.title||s.label||s.name,s.year].filter(Boolean).join(' · ')||'Source',url:s.url});
+  if (card.source&&!fallback.some(s=>s.title===card.source||s.label===card.source||s.name===card.source)) candidates.push(card.source);
 
   for (const item of candidates) {
     let source = null;
@@ -128,6 +134,7 @@ function build() {
 
   const canonical = Array.from(context.MACA_BUILD_CANONICAL_CORPUS());
   const patientLanguageAliases = loadPatientLanguageAliases();
+  const sourceRegistry=loadSourceRegistry(ROOT);
 
   runFile(context, 'maca-category-access.js');
   const categoryAccess = context.MACA_CATEGORY_ACCESS;
@@ -150,7 +157,7 @@ function build() {
     const watch = cleanString(card.watch || card.vigilance);
     // card.url can be a scientific reference, not the public MACA document.
     const url = `https://macasante.fr/fiche.html?id=${encodeURIComponent(id)}`;
-    const sources = cleanSources(card);
+    const sources = cleanSources(card,sourceRegistry);
     const patientAliases = aliasesForCard(patientLanguageAliases, id);
 
     return {
