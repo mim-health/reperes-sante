@@ -12,5 +12,5 @@ jobs:
       - name: Check public worker BDPM
         run: |
           node - <<'JS'
-          (async()=>{const r=await fetch('https://purple-voice-a8e3.dr-beddok.workers.dev/',{method:'POST',headers:{Origin:'https://macasante.fr','Content-Type':'application/json'},body:JSON.stringify({question:'Selon la BDPM, quelle est la composition du Doliprane 500 mg, comprimé ?'})});const d=await r.json();console.log(JSON.stringify({http:r.status,status:d.status,source:d.meta?.source,revision:d.meta?.worker_revision,scope:d.scope_note,cards:d.cards_used}));if(d.status!=='answer')process.exitCode=1;})();
+          (async()=>{const r=await fetch('https://purple-voice-a8e3.dr-beddok.workers.dev/',{method:'POST',headers:{Origin:'https://macasante.fr','Content-Type':'application/json'},body:JSON.stringify({question:'Selon la BDPM, quelle est la composition du Doliprane 500 mg, comprimé ?'})});const d=await r.json();console.log(JSON.stringify({http:r.status,status:d.status,source:d.meta?.source,revision:d.meta?.worker_revision,diagnostic:d.meta?.bdpm_status,scope:d.scope_note,cards:d.cards_used}));if(d.status!=='answer'||d.meta?.worker_revision!=='2026-12-29-bdpm-library2')process.exitCode=1;})();
           JS
