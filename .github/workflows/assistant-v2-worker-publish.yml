@@ -6,6 +6,8 @@ on:
       - 'assistant-v2/cloudflare-worker-public.js'
       - 'assistant-v2/grounding-contract.js'
       - 'assistant-v2/has-library.js'
+      - 'assistant-v2/bdpm-library.js'
+      - 'scripts/test-assistant-v2-bdpm.js'
       - 'assistant-v2/patient-language-retrieval.js'
       - 'ipp-retrieval-policy.js'
       - 'scripts/test-assistant-v2-grounding.js'
@@ -38,6 +40,7 @@ jobs:
           node scripts/test-assistant-v2-ars.js --live
           node scripts/test-assistant-v2-institutions.js --live --ci
           node scripts/test-assistant-v2-has.js
+          node scripts/test-assistant-v2-bdpm.js --remote
           node scripts/test-assistant-v2-canonical.js
           node scripts/test-assistant-v2-patient-language.js
       - name: Verify real model source fidelity before deployment
