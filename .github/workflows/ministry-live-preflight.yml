@@ -1,7 +1,7 @@
 name: Ministry live connector preflight
 on:
   push:
-    branches: [tech/ministry-live-20261229]
+    branches: [tech/ministry-live-20261229, tech/ministry-fix-20261229]
 permissions:
   contents: read
 jobs:
@@ -22,3 +22,7 @@ jobs:
           node scripts/test-assistant-v2-has.js
           node scripts/test-assistant-v2-beh.js
           node scripts/test-assistant-v2-bdpm.js --remote
+      - name: Verify the corrected short-list response with the real model
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/test-assistant-v2-ministry.js --live --model

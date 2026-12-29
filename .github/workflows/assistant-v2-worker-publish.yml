@@ -55,6 +55,7 @@ jobs:
         run: |
           node scripts/test-assistant-v2-model-grounding.js
           node scripts/test-assistant-v2-has.js --model
+          node scripts/test-assistant-v2-ministry.js --live --model
       - name: Check deployment configuration
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

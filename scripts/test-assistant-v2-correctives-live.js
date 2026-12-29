@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-ministry-live1';
+const revision='2026-12-29-ministry-live2';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -45,7 +45,7 @@ async function ask(question){
  const denyBeh=await ask('Selon le BEH, quel antibiotique dois-je prendre ?');assert.equal(denyBeh.status,'abstain');assert(!denyBeh.answer);
  await sleep(4000);
  const ministry=await ask('Selon le ministère de la Santé, à quels âges Mon Bilan Prévention est-il proposé ?');
- assert.equal(ministry.status,'answer',JSON.stringify(ministry));assert.equal(ministry.meta.source,'ministry');assert.equal(ministry.meta.grounding,'supported');assert(ministry.cards_used.every(c=>c.source_type==='ministry'&&['sante.gouv.fr','www.sante.gouv.fr'].includes(new URL(c.url).hostname)&&c.date&&c.retrieved_at));
+ assert.equal(ministry.status,'answer',JSON.stringify(ministry));assert.equal(ministry.meta.source,'ministry');assert.equal(ministry.meta.grounding,'supported');assert(ministry.cards_used.every(c=>c.source_type==='ministry'&&['sante.gouv.fr','www.sante.gouv.fr'].includes(new URL(c.url).hostname)&&c.date&&c.retrieved_at));for(const [a,b] of [[18,25],[45,50],[60,65],[70,75]])assert(new RegExp('\\b'+a+'\\s*[-–—à]\\s*'+b+'\\b').test(ministry.answer),'Missing age range '+a+'-'+b);
  await sleep(4000);
  const denyMinistry=await ask('Selon sante.gouv.fr, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denyMinistry.status,'abstain');assert(!denyMinistry.answer);
  console.log(JSON.stringify({ok:true,revision,liveChecks:16,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
