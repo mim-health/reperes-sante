@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-institutions2';
+const revision='2026-12-29-has-library1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -25,5 +25,10 @@ async function ask(question){
  for(const [kind,question] of [['ansm','Selon l’ANSM, existe-t-il un lien démontré entre le paracétamol pendant la grossesse et l’autisme ?'],['ameli','Selon Ameli.fr, quel est le rôle du médecin traitant dans le parcours de soins coordonnés ?']]){
   await sleep(4000);const answer=await ask(question);assert.equal(answer.status,'answer',JSON.stringify(answer));assert.equal(answer.meta.grounding,'supported');assert(answer.cards_used.length&&answer.cards_used.every(c=>c.source_type===kind&&(kind==='ansm'?['ansm.sante.fr','www.ansm.sante.fr']:['ameli.fr','www.ameli.fr']).includes(new URL(c.url).hostname)));console.log(JSON.stringify({test:kind+'-only',sources:answer.cards_used.map(c=>c.url)}));
  }
- console.log(JSON.stringify({ok:true,revision,liveChecks:8}));
+ await sleep(4000);
+ const has=await ask('Selon la HAS, quelle place occupe l’activité physique dans la prise en charge de la lombalgie commune ?');
+ assert.equal(has.status,'answer',JSON.stringify(has));assert.equal(has.meta.grounding,'supported');
+ assert(has.cards_used.length&&has.cards_used.every(c=>c.source_type==='has'&&['has-sante.fr','www.has-sante.fr'].includes(new URL(c.url).hostname)&&c.date&&c.cached===true&&c.retrieved_at&&c.review_due));
+ console.log(JSON.stringify({test:'has-only',sources:has.cards_used.map(c=>c.url)}));
+ console.log(JSON.stringify({ok:true,revision,liveChecks:9}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
