@@ -1,0 +1,19 @@
+name: BDPM automatic routing preflight
+on:
+  push:
+    branches: [tech/bdpm-auto-20261229]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check assistant-v2/cloudflare-worker-public.js
+          node --check assistant-v2/bdpm-library.js
+          node --check maca-assistant-v2-unified.js
+          node scripts/test-assistant-v2-bdpm.js --remote

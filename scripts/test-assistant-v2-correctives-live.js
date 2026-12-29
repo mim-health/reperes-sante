@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-bdpm-library2';
+const revision='2026-12-29-bdpm-auto1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -35,5 +35,8 @@ async function ask(question){
  assert.equal(bdpm.status,'answer',JSON.stringify(bdpm));assert.equal(bdpm.meta.source,'bdpm');assert.equal(bdpm.meta.grounding,'supported');
  assert(bdpm.cards_used.every(c=>c.source_type==='bdpm'&&c.url==='https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt'&&c.date&&c.retrieved_at&&c.library_version));assert(/parac[eé]tamol/i.test(bdpm.answer));
  await sleep(4000);const bdpmDeny=await ask('Selon la BDPM, puis-je prendre du Doliprane ?');assert.equal(bdpmDeny.status,'abstain');assert(!bdpmDeny.answer);
- console.log(JSON.stringify({ok:true,revision,liveChecks:11,bdpm:'supported',bdpmUnsupported:'abstain'}));
+ await sleep(4000);
+ const automatic=await ask('Que contient le Doliprane 500 mg, comprimé ?');
+ assert.equal(automatic.status,'answer',JSON.stringify(automatic));assert.equal(automatic.meta.source,'bdpm',JSON.stringify(automatic));assert.equal(automatic.meta.grounding,'supported');assert(automatic.cards_used.every(c=>c.source_type==='bdpm'&&c.date&&c.library_version));assert.equal(automatic.answer,bdpm.answer);
+ console.log(JSON.stringify({ok:true,revision,liveChecks:12,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
