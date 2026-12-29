@@ -1,0 +1,16 @@
+name: BDPM public diagnostic
+on:
+  push:
+    branches: [tech/bdpm-library-20261229]
+    paths: ['.github/workflows/bdpm-public-diagnostic.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check public worker BDPM
+        run: |
+          node - <<'JS'
+          (async()=>{const r=await fetch('https://purple-voice-a8e3.dr-beddok.workers.dev/',{method:'POST',headers:{Origin:'https://macasante.fr','Content-Type':'application/json'},body:JSON.stringify({question:'Selon la BDPM, quelle est la composition du Doliprane 500 mg, comprimé ?'})});const d=await r.json();console.log(JSON.stringify({http:r.status,status:d.status,source:d.meta?.source,revision:d.meta?.worker_revision,scope:d.scope_note,cards:d.cards_used}));if(d.status!=='answer')process.exitCode=1;})();
+          JS
