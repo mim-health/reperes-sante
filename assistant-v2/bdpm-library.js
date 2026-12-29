@@ -5,7 +5,7 @@ const ROOT='https://raw.githubusercontent.com/mim-health/reperes-sante/data/bdpm
 const OFFICIAL='https://base-donnees-publique.medicaments.gouv.fr';
 const names=['CIS_bdpm.txt','CIS_COMPO_bdpm.txt','CIS_CPD_bdpm.txt'];
 const DAY=86400000, TTL=300000, MAX=12000000;
-let active=null, lastCheck=0, pending=null;
+let active=null, lastCheck=0, pending=null, diagnostic='not_loaded';
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
 const explicit=q=>/\bBDPM\b|base de donn[ée]es publique des m[ée]dicaments/i.test(q);
 function intent(q){
@@ -45,26 +45,29 @@ async function load(fetcher=fetch,now=Date.now()){
  if(active&&fresh(active.data,now)&&now-lastCheck<TTL)return active;
  if(pending)return pending;
  pending=(async()=>{
+  let timer;
   try{
-   const opts={redirect:'error',headers:{'Cache-Control':'no-cache'},signal:AbortSignal.timeout(9000)};
+   diagnostic='manifest_fetch';
+   const controller=new AbortController();timer=setTimeout(()=>controller.abort(),15000);
+   const opts={redirect:'manual',headers:{'Cache-Control':'no-cache'},signal:controller.signal};
    const mr=await fetcher(ROOT+'manifest.json',opts);
-   if(!mr.ok)throw Error('manifest');
+   if(!mr.ok){diagnostic='manifest_http_'+mr.status;throw Error('manifest');}diagnostic='manifest_validation';
    const m=await mr.json();
    if(!fresh(m,now)||m.schema!==1||!/^[a-f0-9]{64}$/.test(m.sha256)||!Number.isInteger(m.bytes)||m.bytes<1000||m.bytes>MAX)throw Error('invalid manifest');
-   if(active?.sha===m.sha256&&fresh(active.data,now)){lastCheck=now;return active;}
+   if(active?.sha===m.sha256&&fresh(active.data,now)){lastCheck=now;diagnostic='ready';return active;}diagnostic='dataset_fetch';
    const res=await fetcher(ROOT+'dataset.json',opts);
-   if(!res.ok)throw Error('dataset');
+   if(!res.ok){diagnostic='dataset_http_'+res.status;throw Error('dataset');}diagnostic='dataset_integrity';
    const raw=await res.arrayBuffer();
    if(raw.byteLength!==m.bytes||await hash(raw)!==m.sha256)throw Error('integrity');
-   const d=JSON.parse(new TextDecoder().decode(raw));
+   diagnostic='dataset_schema';const d=JSON.parse(new TextDecoder().decode(raw));
    if(!validSnapshot(d,m,now))throw Error('schema');
    const index=new Map();
    for(const [id,r] of Object.entries(d.records)){
     const k=norm(r.identity[1]);const list=index.get(k)||[];list.push(id);index.set(k,list);
    }
-   active={sha:m.sha256,data:d,index};lastCheck=now;return active;
+   active={sha:m.sha256,data:d,index};lastCheck=now;diagnostic='ready';return active;
   }catch{active=null;lastCheck=0;return null;}
-  finally{pending=null;}
+  finally{if(timer)clearTimeout(timer);pending=null;}
  })();
  return pending;
 }
@@ -92,6 +95,6 @@ function render(snapshot,request,now=Date.now()){
  const answer=identity[1]+' (code CIS '+id+').\n'+(request.field==='composition'?'Composition en substance(s) active(s), dosage de la présentation (pas une posologie) :\n':request.field==='prescription'?'Conditions de prescription et de délivrance enregistrées :\n':'Identification documentaire :\n')+lines.join('\n');
  return {status:'answer',answer,category:null,cards_used:[{id:'bdpm-'+id+'-'+request.field,title:'BDPM — '+identity[1]+' — '+file,url:s.url,date:s.date,source_type:'bdpm',cached:true,retrieved_at:snapshot.data.checkedAt.slice(0,10),library_version:snapshot.sha}],scope_note:'Données brutes de la Base de données publique des médicaments, actualisées et contrôlées. Ni indication, ni posologie, ni conseil personnalisé. La composition n’inclut pas les excipients. Cette réutilisation ne constitue pas une information officielle de MACASANTÉ ni une caution de l’ANSM, HAS ou UNCAM.'};
 }
-async function answer(q){const req=intent(q);if(!req)return null;return render(await load(),req);}
-root.MACA_BDPM=Object.freeze({explicit,intent,load,render,answer,validSnapshot,hash});
+async function answer(q){const req=intent(q);if(!req){diagnostic='unsupported_request';return null;}const snap=await load();if(!snap)return null;const result=render(snap,req);if(!result)diagnostic='no_exact_raw_match';return result;}
+root.MACA_BDPM=Object.freeze({explicit,intent,load,render,answer,validSnapshot,hash,status:()=>diagnostic});
 })(globalThis);

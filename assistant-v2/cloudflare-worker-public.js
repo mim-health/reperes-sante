@@ -11,7 +11,7 @@ const OPENAI_EMBEDDINGS='https://api.openai.com/v1/embeddings';
 const OPENAI_RESPONSES='https://api.openai.com/v1/responses';
 const MODEL='gpt-5.6-terra';
 // Public endpoint: no client secret. Abuse protection is enforced server-side by RATE_LIMITER.
-const WORKER_REVISION='2026-12-29-bdpm-library1';
+const WORKER_REVISION='2026-12-29-bdpm-library2';
 const GENERAL_SCOPE_NOTE='Information générale issue des contenus MACASANTÉ ; elle ne remplace pas une consultation médicale et ne détermine pas une conduite individuelle.';
 const TOP_K=5;
 const MIN_GATE=0.30;
@@ -507,7 +507,7 @@ export default {
       const bdpm=globalThis.MACA_BDPM;
       const bdpmExplicit=bdpm?.explicit(question);
       const bdpmReply=async()=>{const extra=await bdpm?.answer(question);return extra?response(origin,allowed,200,{...extra,selected_cards:[],meta:{worker_revision:WORKER_REVISION,grounding:'supported',source:'bdpm',artifact_version:activeVersion||null}}):null;};
-      if(bdpmExplicit)return (await bdpmReply())||response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:[],scope_note:'BDPM : aucune donnée brute suffisamment précise et vérifiée pour cette question. Préciser le nom complet de la spécialité et sa présentation ou son code CIS. Pas de conseil de traitement.',meta:{worker_revision:WORKER_REVISION,grounding:'not_applicable',source:'bdpm'}});
+      if(bdpmExplicit)return (await bdpmReply())||response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:[],scope_note:'BDPM : aucune donnée brute suffisamment précise et vérifiée pour cette question. Préciser le nom complet de la spécialité et sa présentation ou son code CIS. Pas de conseil de traitement.',meta:{worker_revision:WORKER_REVISION,grounding:'not_applicable',source:'bdpm',bdpm_status:bdpm?.status()||'unavailable'}});
       const {corpus,embeddings,cardById}=await getData();
       const er=await openai(runtime,OPENAI_EMBEDDINGS,{model:embeddings.model,input:[question],dimensions:embeddings.dimensions,encoding_format:'float'});
       const q=er?.data?.[0]?.embedding;if(!q)throw new Error('embedding_missing');
