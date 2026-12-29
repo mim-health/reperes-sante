@@ -9,14 +9,18 @@ let active=null, lastCheck=0, pending=null, diagnostic='not_loaded';
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
 const explicit=q=>/\bBDPM\b|base de donn[ée]es publique des m[ée]dicaments/i.test(q);
 function intent(q){
- let n=norm(q).replace(/^(?:selon (?:la )?)?(?:bdpm|base de donnees publique des medicaments)\s*/,'').trim();
- // Exact, anchored questions only; do not infer a product from a clinical narrative.
+ let n=norm(q).replace(/^(?:selon (?:la )?)?(?:bdpm|base de donnees publique des medicaments)\s*/,'').replace(/\s+(?:s il vous plait|s il te plait|svp|stp|merci)$/,'').trim();
+ // Only documentary requests; complete match of the remaining product is mandatory.
  const patterns=[
-  ['composition',/^(?:quelle est la |donne moi la )?(?:composition|substance active|principe actif)(?: de la| du| de l| d| de)? (.+)$/],
-  ['prescription',/^(?:quelles sont les )?(?:conditions de prescription(?: et de delivrance)?|conditions de delivrance)(?: de la| du| de l| d| de)? (.+)$/],
-  ['identity',/^(?:fiche bdpm|fiche|identification|denomination|forme pharmaceutique|voie d administration|statut amm)(?: de la| du| de l| d| de)? (.+)$/]
+  ['composition',/^(?:(?:quelle est la|quel est le|quelles sont les|quels sont les|donnez moi la|donne moi la) )?(?:composition|substances? actives?|principes? actifs?)(?: de la| du| de l| d| de)? (.+)$/],
+  ['composition',/^(?:que contient|qu est ce que contient|qu y a t il dans|de quoi est composee?|de quoi se compose) (?:le |la |l )?(.+)$/],
+  ['composition',/^(.+) (?:contient quoi|contient quelle substance active|contient quel principe actif|est compose de quoi)$/],
+  ['prescription',/^(?:(?:quelles sont les|quelle est la) )?(?:conditions? de prescription(?: et de delivrance)?|conditions? de delivrance)(?: de la| du| de l| d| de)? (.+)$/],
+  ['prescription',/^(?:faut il une ordonnance pour|une ordonnance est elle necessaire pour) (?:le |la |l )?(.+)$/],
+  ['prescription',/^(.+) (?:est il|est elle)(?: delivre| delivree| disponible)? (?:sur ordonnance|sans ordonnance)$/],
+  ['identity',/^(?:(?:quelle est la|quel est le|quelles sont les|quels sont les) )?(?:fiche bdpm|fiche|identification|denomination|forme pharmaceutique|voies? d administration|statut amm|statut de l amm)(?: de la| du| de l| d| de)? (.+)$/]
  ];
- for(const [field,re] of patterns){const m=n.match(re);if(m&&m[1].length<=150)return {field,query:m[1]};}
+ for(const [field,re] of patterns){const m=n.match(re);if(m&&m[1].length<=150)return {field,query:m[1].replace(/^(?:le|la|l) /,'')};}
  return null;
 }
 function fresh(d,now){
@@ -95,6 +99,22 @@ function render(snapshot,request,now=Date.now()){
  const answer=identity[1]+' (code CIS '+id+').\n'+(request.field==='composition'?'Composition en substance(s) active(s), dosage de la présentation (pas une posologie) :\n':request.field==='prescription'?'Conditions de prescription et de délivrance enregistrées :\n':'Identification documentaire :\n')+lines.join('\n');
  return {status:'answer',answer,category:null,cards_used:[{id:'bdpm-'+id+'-'+request.field,title:'BDPM — '+identity[1]+' — '+file,url:s.url,date:s.date,source_type:'bdpm',cached:true,retrieved_at:snapshot.data.checkedAt.slice(0,10),library_version:snapshot.sha}],scope_note:'Données brutes de la Base de données publique des médicaments, actualisées et contrôlées. Ni indication, ni posologie, ni conseil personnalisé. La composition n’inclut pas les excipients. Cette réutilisation ne constitue pas une information officielle de MACASANTÉ ni une caution de l’ANSM, HAS ou UNCAM.'};
 }
-async function answer(q){const req=intent(q);if(!req){diagnostic='unsupported_request';return null;}const snap=await load();if(!snap)return null;const result=render(snap,req);if(!result)diagnostic='no_exact_raw_match';return result;}
-root.MACA_BDPM=Object.freeze({explicit,intent,load,render,answer,validSnapshot,hash,status:()=>diagnostic});
+function corpusCovers(request,result){
+ if(!request||result?.status!=='answer'||result.coverage!=='sufficient')return false;
+ const product=request.query.replace(/^code cis /,'').replace(/^cis /,'');
+ return !!product&&result.blocks?.some(b=>b.evidence?.some(e=>(' '+norm(e.quote)+' ').includes(' '+product+' ')));
+}
+function clarification(snapshot,request,now=Date.now()){
+ if(!snapshot||!fresh(snapshot.data,now)||!request)return null;
+ const query=request.query.replace(/^code cis /,'').replace(/^cis /,'');
+ if(query.length<3||/^\d+$/.test(query))return null;
+ const exact=snapshot.index.get(query)||[];
+ if(exact.length===1)return null;
+ const matches=exact.length>1?exact:[...snapshot.index.entries()].filter(([name])=>name.startsWith(query+' ')).flatMap(([,ids])=>ids);
+ if(!matches.length)return null;
+ const examples=matches.slice(0,4).map(id=>snapshot.data.records[id].identity[1]+' (CIS '+id+')');
+ return {status:'abstain',answer:'',category:null,cards_used:[],scope_note:'Pour identifier le médicament sans ambiguïté, préciser sa dénomination complète, son dosage et sa forme ou son code CIS. '+(matches.length>4?'Exemples de spécialités recensées : ':'Spécialité(s) recensée(s) : ')+examples.join(' ; ')+'. Aucune composition ni condition de prescription n’est déduite d’un nom incomplet.'};
+}
+async function answer(q){const req=intent(q);if(!req){diagnostic='unsupported_request';return null;}const snap=await load();if(!snap)return null;const result=render(snap,req);if(result)return result;diagnostic='no_exact_raw_match';return clarification(snap,req);}
+root.MACA_BDPM=Object.freeze({explicit,intent,load,render,clarification,corpusCovers,answer,validSnapshot,hash,status:()=>diagnostic});
 })(globalThis);

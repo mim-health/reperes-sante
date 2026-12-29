@@ -14,3 +14,6 @@ Tests de conformité : scripts/test-assistant-v2-bdpm.js ; tests de production :
 La branche data/bdpm ne déploie pas le site ni le Worker. En cas d'échec, consulter BDPM verified library refresh dans Actions; ne pas contourner les contrôles ni prolonger artificiellement la validité.
 
 Les lignes de composition dont la nature ou la substance n'est pas renseignée restent dans le snapshot pour réconciliation des comptes; toute réponse de composition pour leur spécialité est bloquée.
+
+## Routage automatique
+Les formulations documentaires courantes (composition, principe actif, forme, voie, statut AMM, ordonnance) sont reconnues sans mentionner la BDPM. Une réponse MACASANTÉ suffisamment documentée et propre à la spécialité reste prioritaire. En cas de couverture insuffisante, partielle, générique ou de rejet de fidélité, le module brut peut répondre si l'identification est certaine. Les questions cliniques, les posologies et interactions non couvertes restent exclues. Une spécialité ambiguë donne une demande de précision, sans déduction de composition. Tests de routage : `scripts/test-assistant-v2-bdpm.js` et test public sans mention de la BDPM.
