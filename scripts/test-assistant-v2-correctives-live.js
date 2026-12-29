@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-has-library1';
+const revision='2026-12-29-bdpm-library1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -30,5 +30,10 @@ async function ask(question){
  assert.equal(has.status,'answer',JSON.stringify(has));assert.equal(has.meta.grounding,'supported');
  assert(has.cards_used.length&&has.cards_used.every(c=>c.source_type==='has'&&['has-sante.fr','www.has-sante.fr'].includes(new URL(c.url).hostname)&&c.date&&c.cached===true&&c.retrieved_at&&c.review_due));
  console.log(JSON.stringify({test:'has-only',sources:has.cards_used.map(c=>c.url)}));
- console.log(JSON.stringify({ok:true,revision,liveChecks:9}));
+ await sleep(4000);
+ const bdpm=await ask('Selon la BDPM, quelle est la composition du Doliprane 500 mg, comprimé ?');
+ assert.equal(bdpm.status,'answer',JSON.stringify(bdpm));assert.equal(bdpm.meta.source,'bdpm');assert.equal(bdpm.meta.grounding,'supported');
+ assert(bdpm.cards_used.every(c=>c.source_type==='bdpm'&&c.url==='https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt'&&c.date&&c.retrieved_at&&c.library_version));assert(/parac[eé]tamol/i.test(bdpm.answer));
+ await sleep(4000);const bdpmDeny=await ask('Selon la BDPM, puis-je prendre du Doliprane ?');assert.equal(bdpmDeny.status,'abstain');assert(!bdpmDeny.answer);
+ console.log(JSON.stringify({ok:true,revision,liveChecks:11,bdpm:'supported',bdpmUnsupported:'abstain'}));
 })().catch(e=>{console.error(e);process.exitCode=1;});

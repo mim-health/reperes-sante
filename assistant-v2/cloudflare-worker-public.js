@@ -2,6 +2,7 @@ import '../ipp-retrieval-policy.js';
 import './patient-language-retrieval.js';
 import './grounding-contract.js';
 import './has-library.js';
+import './bdpm-library.js';
 'use strict';
 
 const ARTIFACT_ROOT='https://raw.githubusercontent.com/mim-health/reperes-sante/feat/v0-magazine/assistant-v2';
@@ -10,7 +11,7 @@ const OPENAI_EMBEDDINGS='https://api.openai.com/v1/embeddings';
 const OPENAI_RESPONSES='https://api.openai.com/v1/responses';
 const MODEL='gpt-5.6-terra';
 // Public endpoint: no client secret. Abuse protection is enforced server-side by RATE_LIMITER.
-const WORKER_REVISION='2026-12-29-has-library1';
+const WORKER_REVISION='2026-12-29-bdpm-library1';
 const GENERAL_SCOPE_NOTE='Information générale issue des contenus MACASANTÉ ; elle ne remplace pas une consultation médicale et ne détermine pas une conduite individuelle.';
 const TOP_K=5;
 const MIN_GATE=0.30;
@@ -503,6 +504,10 @@ export default {
     if(!question||question.length>MAX_QUESTION_CHARS)return response(origin,allowed,400,{error:'invalid_question'});
     try{
       const runtime=Object.assign(Object.create(env),{requestDeadline:Date.now()+40000});
+      const bdpm=globalThis.MACA_BDPM;
+      const bdpmExplicit=bdpm?.explicit(question);
+      const bdpmReply=async()=>{const extra=await bdpm?.answer(question);return extra?response(origin,allowed,200,{...extra,selected_cards:[],meta:{worker_revision:WORKER_REVISION,grounding:'supported',source:'bdpm',artifact_version:activeVersion||null}}):null;};
+      if(bdpmExplicit)return (await bdpmReply())||response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:[],scope_note:'BDPM : aucune donnée brute suffisamment précise et vérifiée pour cette question. Préciser le nom complet de la spécialité et sa présentation ou son code CIS. Pas de conseil de traitement.',meta:{worker_revision:WORKER_REVISION,grounding:'not_applicable',source:'bdpm'}});
       const {corpus,embeddings,cardById}=await getData();
       const er=await openai(runtime,OPENAI_EMBEDDINGS,{model:embeddings.model,input:[question],dimensions:embeddings.dimensions,encoding_format:'float'});
       const q=er?.data?.[0]?.embedding;if(!q)throw new Error('embedding_missing');
@@ -526,7 +531,7 @@ export default {
         matched_alias:r.matchedAlias||null
       }));
       let arsAttempted=false;
-      const fallback=async()=>{if(arsAttempted)return null;arsAttempted=true;const extra=await institutionalFallback(runtime,question,explicitSource(question));return extra?response(origin,allowed,200,{...extra,selected_cards:selectedCards,meta:{worker_revision:WORKER_REVISION,grounding:'supported',source:extra.cards_used[0]?.source_type||'institution',corpus_cards:corpus.cardCount,artifact_version:activeVersion}}):null;};
+      const fallback=async()=>{if(arsAttempted)return null;arsAttempted=true;if(!explicitSource(question)&&bdpm?.intent(question)){const local=await bdpmReply();if(local)return local;}const extra=await institutionalFallback(runtime,question,explicitSource(question));return extra?response(origin,allowed,200,{...extra,selected_cards:selectedCards,meta:{worker_revision:WORKER_REVISION,grounding:'supported',source:extra.cards_used[0]?.source_type||'institution',corpus_cards:corpus.cardCount,artifact_version:activeVersion}}):null;};
       if(explicitSource(question)){const extra=await fallback();if(extra)return extra;return response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:selectedCards,scope_note:'Aucune réponse suffisamment documentée dans la source institutionnelle demandée.',meta:{worker_revision:WORKER_REVISION,grounding:'not_applicable',corpus_cards:corpus.cardCount,artifact_version:activeVersion}});}
       if(!ranked.length||ranked[0].similarity<MIN_GATE)return (await fallback())||response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:selectedCards,scope_note:'',meta:{worker_revision:WORKER_REVISION,grounding:'not_applicable',corpus_cards:corpus.cardCount,artifact_version:activeVersion}});
       let result,proof,repair=null,rejection='contract_rejected';
