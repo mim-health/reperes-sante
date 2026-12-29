@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-bdpm-library1';
+const revision='2026-12-29-bdpm-library2';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
