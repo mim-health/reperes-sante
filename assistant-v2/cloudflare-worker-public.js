@@ -3,6 +3,7 @@ import './patient-language-retrieval.js';
 import './grounding-contract.js';
 import './has-library.js';
 import './bdpm-library.js';
+import './beh-library.js';
 'use strict';
 
 const ARTIFACT_ROOT='https://raw.githubusercontent.com/mim-health/reperes-sante/feat/v0-magazine/assistant-v2';
@@ -11,7 +12,7 @@ const OPENAI_EMBEDDINGS='https://api.openai.com/v1/embeddings';
 const OPENAI_RESPONSES='https://api.openai.com/v1/responses';
 const MODEL='gpt-5.6-terra';
 // Public endpoint: no client secret. Abuse protection is enforced server-side by RATE_LIMITER.
-const WORKER_REVISION='2026-12-29-bdpm-auto1';
+const WORKER_REVISION='2026-12-29-beh-library1';
 const GENERAL_SCOPE_NOTE='Information générale issue des contenus MACASANTÉ ; elle ne remplace pas une consultation médicale et ne détermine pas une conduite individuelle.';
 const TOP_K=5;
 const MIN_GATE=0.30;
@@ -504,6 +505,12 @@ export default {
     if(!question||question.length>MAX_QUESTION_CHARS)return response(origin,allowed,400,{error:'invalid_question'});
     try{
       const runtime=Object.assign(Object.create(env),{requestDeadline:Date.now()+40000});
+      const beh=globalThis.MACA_BEH;
+      const behReply=({selectedCards=[],corpusCount=null}={})=>{
+        const extra=beh?.answer(question);if(!extra)return null;
+        return response(origin,allowed,200,{...extra,selected_cards:selectedCards,meta:{worker_revision:WORKER_REVISION,grounding:'supported',source:'beh',corpus_cards:corpusCount,artifact_version:activeVersion||null}});
+      };
+      if(beh?.explicit(question))return behReply()||response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:[],scope_note:'Aucune donnée épidémiologique locale du BEH suffisamment précise et vérifiée pour cette question.',meta:{worker_revision:WORKER_REVISION,grounding:'not_applicable',source:'beh'}});
       const bdpm=globalThis.MACA_BDPM;
       const bdpmExplicit=bdpm?.explicit(question);
       const bdpmIntent=bdpm?.intent(question);
@@ -536,7 +543,7 @@ export default {
         matched_alias:r.matchedAlias||null
       }));
       let arsAttempted=false;
-      const fallback=async()=>{if(arsAttempted)return null;arsAttempted=true;if(!explicitSource(question)&&bdpmIntent){const local=await bdpmReply({selectedCards,corpusCount:corpus.cardCount});if(local)return local;}const extra=await institutionalFallback(runtime,question,explicitSource(question));return extra?response(origin,allowed,200,{...extra,selected_cards:selectedCards,meta:{worker_revision:WORKER_REVISION,grounding:'supported',source:extra.cards_used[0]?.source_type||'institution',corpus_cards:corpus.cardCount,artifact_version:activeVersion}}):null;};
+      const fallback=async()=>{if(arsAttempted)return null;arsAttempted=true;if(!explicitSource(question)){const localBeh=behReply({selectedCards,corpusCount:corpus.cardCount});if(localBeh)return localBeh;}if(!explicitSource(question)&&bdpmIntent){const local=await bdpmReply({selectedCards,corpusCount:corpus.cardCount});if(local)return local;}const extra=await institutionalFallback(runtime,question,explicitSource(question));return extra?response(origin,allowed,200,{...extra,selected_cards:selectedCards,meta:{worker_revision:WORKER_REVISION,grounding:'supported',source:extra.cards_used[0]?.source_type||'institution',corpus_cards:corpus.cardCount,artifact_version:activeVersion}}):null;};
       if(explicitSource(question)){const extra=await fallback();if(extra)return extra;return response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:selectedCards,scope_note:'Aucune réponse suffisamment documentée dans la source institutionnelle demandée.',meta:{worker_revision:WORKER_REVISION,grounding:'not_applicable',corpus_cards:corpus.cardCount,artifact_version:activeVersion}});}
       if(!ranked.length||ranked[0].similarity<MIN_GATE)return (await fallback())||response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:selectedCards,scope_note:'',meta:{worker_revision:WORKER_REVISION,grounding:'not_applicable',corpus_cards:corpus.cardCount,artifact_version:activeVersion}});
       let result,proof,repair=null,rejection='contract_rejected';
@@ -553,8 +560,9 @@ export default {
         if(proof.ok)break;
         rejection='rejected';repair={previous_blocks:result.blocks,verdicts:proof.verdicts};
       }
-      if(!result||!proof?.ok){if(bdpmIntent&&!explicitSource(question)){const local=await bdpmReply({selectedCards,corpusCount:corpus.cardCount});if(local)return local;}return response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:selectedCards,scope_note:'',meta:{worker_revision:WORKER_REVISION,grounding:rejection,corpus_cards:corpus.cardCount,artifact_version:activeVersion}});}
+      if(!result||!proof?.ok){if(!explicitSource(question)){const localBeh=behReply({selectedCards,corpusCount:corpus.cardCount});if(localBeh)return localBeh;}if(bdpmIntent&&!explicitSource(question)){const local=await bdpmReply({selectedCards,corpusCount:corpus.cardCount});if(local)return local;}return response(origin,allowed,200,{status:'abstain',answer:'',category:null,cards_used:[],selected_cards:selectedCards,scope_note:'',meta:{worker_revision:WORKER_REVISION,grounding:rejection,corpus_cards:corpus.cardCount,artifact_version:activeVersion}});}
       if(result.status!=='answer'){const extra=await fallback();if(extra)return extra;}
+      if(result.status==='answer'&&result.coverage==='partial'&&!explicitSource(question)){const localBeh=behReply({selectedCards,corpusCount:corpus.cardCount});if(localBeh)return localBeh;}
       // A grounded but partial/generic MACA answer is not proof of the exact specialty. Prefer the verified raw field if it resolves the documentary question.
       if(result.status==='answer'&&bdpmIntent&&!explicitSource(question)&&!bdpm.corpusCovers(bdpmIntent,result)){
         const local=await bdpmReply({allowClarification:false,selectedCards,corpusCount:corpus.cardCount});if(local)return local;

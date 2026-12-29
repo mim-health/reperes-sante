@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-bdpm-auto1';
+const revision='2026-12-29-beh-library1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -38,5 +38,10 @@ async function ask(question){
  await sleep(4000);
  const automatic=await ask('Que contient le Doliprane 500 mg, comprimé ?');
  assert.equal(automatic.status,'answer',JSON.stringify(automatic));assert.equal(automatic.meta.source,'bdpm',JSON.stringify(automatic));assert.equal(automatic.meta.grounding,'supported');assert(automatic.cards_used.every(c=>c.source_type==='bdpm'&&c.date&&c.library_version));assert.equal(automatic.answer,bdpm.answer);
- console.log(JSON.stringify({ok:true,revision,liveChecks:12,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
+ await sleep(4000);
+ const beh=await ask('Selon le BEH, quelle est l’évolution de la consommation d’antibiotiques en France entre 2015 et 2025 ?');
+ assert.equal(beh.status,'answer',JSON.stringify(beh));assert.equal(beh.meta.source,'beh');assert.equal(beh.meta.grounding,'supported');assert(beh.answer.includes('23,2 %'));assert(beh.cards_used.every(c=>c.source_type==='beh'&&c.data_period&&c.review_due&&c.license.includes('CC BY 4.0')));
+ await sleep(4000);
+ const denyBeh=await ask('Selon le BEH, quel antibiotique dois-je prendre ?');assert.equal(denyBeh.status,'abstain');assert(!denyBeh.answer);
+ console.log(JSON.stringify({ok:true,revision,liveChecks:14,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
 })().catch(e=>{console.error(e);process.exitCode=1;});

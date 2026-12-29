@@ -6,6 +6,8 @@ on:
       - 'assistant-v2/cloudflare-worker-public.js'
       - 'assistant-v2/grounding-contract.js'
       - 'assistant-v2/has-library.js'
+      - 'assistant-v2/beh-library.js'
+      - 'scripts/test-assistant-v2-beh.js'
       - 'assistant-v2/bdpm-library.js'
       - 'scripts/test-assistant-v2-bdpm.js'
       - 'assistant-v2/patient-language-retrieval.js'
@@ -40,6 +42,7 @@ jobs:
           node scripts/test-assistant-v2-ars.js --live
           node scripts/test-assistant-v2-institutions.js --live --ci
           node scripts/test-assistant-v2-has.js
+          node scripts/test-assistant-v2-beh.js
           node scripts/test-assistant-v2-bdpm.js --remote
           node scripts/test-assistant-v2-canonical.js
           node scripts/test-assistant-v2-patient-language.js
