@@ -43,8 +43,9 @@ vm.createContext(ctx);vm.runInContext(workerCode,ctx);
  requests=[];assert.equal((await ask('HAS : syndrome fictif Zeflorium ?')).status,'abstain');assert(!requests.some(url=>url.includes('has-sante.fr')));
  console.log(JSON.stringify({ok:true,strictDomains:true,privacy:true,groundingRejection:true,unsupportedAbstention:true,blockedAbstention:true,publicationType:true}));
  if(process.argv.includes('--live')){
-  ctx.fetch=fetch;
+  const attempts=[];ctx.fetch=async (url,options)=>{try{const r=await fetch(url,options);attempts.push({url,status:r.status,mime:r.headers.get('content-type')});return r;}catch(e){attempts.push({url,error:e.name});throw e;}};
   const cards=await ctx.getHasCards(hasUrl,Date.now()+25000);
+  console.log(JSON.stringify({hasDirectAccess:attempts,extractedCards:cards.length}));
   assert(cards.length===1,'HAS recommendation unavailable or unrecognized; no deployment permitted');
   assert(cards[0].metadata.publishedAt&&/lombalgie/i.test(cards[0].title));
   console.log(JSON.stringify({live:'has',source:cards[0].url,date:cards[0].metadata.publishedAt}));
