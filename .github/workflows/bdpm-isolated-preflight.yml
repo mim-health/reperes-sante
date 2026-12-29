@@ -1,0 +1,52 @@
+name: BDPM isolated access preflight
+on:
+  push:
+    branches: [tech/bdpm-preflight-20261229]
+    paths: ['.github/workflows/bdpm-isolated-preflight.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify official downloads and dataset joins (read only)
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, hashlib, csv, io, re, json
+          HOST = 'base-donnees-publique.medicaments.gouv.fr'
+          class SameHost(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  u = urllib.parse.urlsplit(newurl)
+                  if u.scheme != 'https' or u.netloc != HOST:
+                      raise ValueError('Refused redirect outside official host')
+                  return super().redirect_request(req, fp, code, msg, headers, newurl)
+          opener = urllib.request.build_opener(SameHost())
+          def fetch(path, maxsize):
+              u = 'https://' + HOST + path
+              req = urllib.request.Request(u, headers={'User-Agent':'MACASANTE documentary access preflight/1.0'})
+              with opener.open(req, timeout=35) as res:
+                  data = res.read(maxsize+1)
+                  assert res.status == 200 and 0 < len(data) <= maxsize
+                  print(json.dumps({'path':path,'status':res.status,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}),flush=True)
+                  return data
+          page = fetch('/telechargement', 2000000).decode('utf-8',errors='replace')
+          data = {}
+          for name, minimum_columns in [('CIS_bdpm.txt', 10), ('CIS_COMPO_bdpm.txt', 7), ('CIS_CPD_bdpm.txt', 2)]:
+              assert name in page, 'Official download not listed: '+name
+              body=fetch('/download/file/'+name, 12000000)
+              try: decoded=body.decode('utf-8-sig')
+              except UnicodeDecodeError: decoded=body.decode('cp1252')
+              rows=list(csv.reader(io.StringIO(decoded),delimiter='\t'))
+              rows=[r for r in rows if r and any(r)]
+              assert len(rows)>100 and all(len(r)>=minimum_columns and re.fullmatch(r'\d{8}',r[0]) for r in rows), 'Invalid BDPM format '+name
+              data[name]=rows
+              print(json.dumps({'file':name,'rows':len(rows),'uniqueCIS':len({r[0] for r in rows})}),flush=True)
+          cis={r[0] for r in data['CIS_bdpm.txt']}
+          compo={r[0] for r in data['CIS_COMPO_bdpm.txt']}
+          cpd={r[0] for r in data['CIS_CPD_bdpm.txt']}
+          assert len(cis & compo)>100 and len(cis & cpd)>100, 'Invalid join'
+          print(json.dumps({'ok':True,'joinedComposition':len(cis&compo),'joinedPrescription':len(cis&cpd),'productionModified':False}),flush=True)
+          PY
