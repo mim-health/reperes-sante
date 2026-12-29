@@ -1,6 +1,6 @@
 # MACASANTÉ — Tableau de bord scientifique V2
 
-Date : 2026-12-28
+Date : 2026-12-29
 
 | Indicateur | Nombre |
 |---|---:|
@@ -12,7 +12,7 @@ Date : 2026-12-28
 | Réévaluations V2 clôturées | 0 |
 | TO_REVIEW | 482 |
 | REVIEW_SOURCE_DIVERSITY | 234 |
-| AMELI_ONLY | 35 |
+| AMELI_ONLY | 62 |
 | NO_DETAIL | 12 |
 
 ## File prioritaire

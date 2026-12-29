@@ -1,5 +1,5 @@
 'use strict';
-const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),vm=require('vm');
 const root=path.resolve(__dirname,'..');
 const dir=path.join(root,'editorial/scientific-quality');
 const file=path.join(dir,'registry.json');
@@ -45,10 +45,28 @@ function dashboard(r){
 }
 function report(d){return '# MACASANTÉ — Tableau de bord scientifique V2\n\nDate : '+d.asOf+'\n\n| Indicateur | Nombre |\n|---|---:|\n'+Object.entries({'Fiches canoniques':d.total,'Échéances dépassées':d.overdue,'Échéances inconnues':d.missingDeadline,'Fiches sensibles non clôturées':d.sensitiveOpen,'Audits V2 documentés et recevables':d.audited,'Réévaluations V2 clôturées':d.scientificallyRevalidated,...d.counts,...d.flags}).map(([k,v])=>'| '+k+' | '+v+' |').join('\n')+'\n\n## File prioritaire\n\n'+d.queue.map(x=>'- '+x).join('\n')+'\n\nLes signaux automatiques ne prouvent pas une erreur médicale. Les contrôles de structure ne prouvent pas la validité scientifique ni l’indépendance humaine de la contre-expertise. Aucun audit n’est comptabilisé sans dossier V2 recevable.\n';}
 
-function build(cards,previous={},today=new Date().toISOString().slice(0,10)){
+// Match the reference precedence of build-static-seo-fiches.js. A visible
+// URL is a bibliography entry, not proof that its content has been verified.
+function resolveSources(c,registry={}){
+ const valid=s=>s&&/^https?:\/\//.test(String(s.url||''));
+ const direct=(Array.isArray(c.sources)?c.sources:[]).filter(valid);
+ let refs=direct.length?direct:(Array.isArray(c.sourceIds)?c.sourceIds:[]).map(id=>registry[id]).filter(Boolean);
+ if(!refs.length&&c.url&&/^https?:\/\//.test(c.url))refs.push({url:c.url,title:c.source||'Source'});
+ const seen=new Set();return refs.filter(valid).filter(s=>!seen.has(s.url)&&seen.add(s.url));
+}
+function loadSourceRegistry(base=root){
+ const ctx={};ctx.window=ctx;ctx.globalThis=ctx;vm.createContext(ctx);
+ for(const name of ['source-registry.js','source-registry-magnesium.js'])vm.runInContext(fs.readFileSync(path.join(base,name),'utf8'),ctx,{filename:name});
+ return ctx.SANTEJUSTE_SOURCE_REGISTRY||{};
+}
+function build(cards,previous={},today=new Date().toISOString().slice(0,10),registry={}){
  const ids=new Set();const entries=cards.map(c=>{
  if(!c.id||ids.has(c.id))throw Error('Missing or duplicate canonical ID '+c.id);ids.add(c.id);
- const revision=crypto.createHash('sha256').update(JSON.stringify([c.title,c.answer,c.detail,c.watch,c.sources])).digest('hex');
+ const sources=resolveSources(c,registry);
+ // Preserve direct-source and truly unsourced revisions; bind fallback references
+ // to the revision so a legacy URL or resolved source ID cannot change silently.
+ const direct=(Array.isArray(c.sources)?c.sources:[]).some(s=>s&&/^https?:\/\//.test(String(s.url||'')));
+ const revision=crypto.createHash('sha256').update(JSON.stringify([c.title,c.answer,c.detail,c.watch,direct||!sources.length?c.sources:sources])).digest('hex');
  const prior=previous[c.id];const historicalDate=date(c.verifiedAt);const reviewed=prior?.revision===revision?prior.review:null;
  // Historical metadata is a scheduling hint, not proof of completed scientific review.
  const scientificErrors=auditErrors(reviewed,revision),errors=closureErrors(reviewed,revision);
@@ -57,12 +75,11 @@ function build(cards,previous={},today=new Date().toISOString().slice(0,10)){
  const status=closed?'REVALIDATED':ready?(errors.includes('MEDICAL_APPROVAL')?'PENDING_MEDICAL_APPROVAL':'PENDING_VERIFICATION'):'TO_REVIEW';
  const verified=closed?date(reviewed.medicalApproval.date):null;
  const deadline=verified?due(verified):date(c.nextAuditAt)||due(historicalDate);
- const sources=(c.sources||[]).filter(s=>/^https?:\/\//.test(s.url||''));
  const sensitive=c.id==='embolie-pulmonaire'||/enfant|nourrisson|grossesse|urgence|cancer|medicament|médicament|suicid|vaccin/i.test(c.title+' '+c.category);
  return {id:c.id,title:c.title,category:c.publicCategory||c.category,revision,historicalDate,deadline,sensitive,sourceCount:sources.length,flags:[...(!c.detail?['NO_DETAIL']:[]),...(sources.length<3?['REVIEW_SOURCE_DIVERSITY']:[]),...(sources.length&&sources.every(s=>/ameli\.fr/i.test(s.url))?['AMELI_ONLY']:[])],status,reviewErrors:errors,review:reviewed||null};
  });
  const queue=entries.filter(e=>e.status==='TO_REVIEW'||(e.status==='REVALIDATED'&&(!e.deadline||e.deadline<=today))).sort((a,b)=>Number(b.sensitive)-Number(a.sensitive)||(a.deadline||'0000').localeCompare(b.deadline||'0000')||a.id.localeCompare(b.id)).slice(0,10).map(e=>e.id);
  return {schemaVersion:2,asOf:today,criteriaVersion:'A01-A12-V2-2026-11-25',count:entries.length,overdue:entries.filter(e=>!e.deadline||e.deadline<=today).length,scientificallyRevalidated:entries.filter(e=>e.status==='REVALIDATED').length,queue,entries};
 }
-if(require.main===module){fs.mkdirSync(dir,{recursive:true});const old=fs.existsSync(file)?JSON.parse(fs.readFileSync(file)): {entries:[]};const cards=require('./audit-content-duplicates').load(root).canonical;const previous=Object.fromEntries(old.entries.map(e=>[e.id,e]));const reviews=path.join(dir,'reviews');if(fs.existsSync(reviews))for(const name of fs.readdirSync(reviews).filter(n=>n.endsWith('.json'))){const r=JSON.parse(fs.readFileSync(path.join(reviews,name),'utf8'));if(name!==r.id+'.json'||!cards.some(c=>c.id===r.id))throw Error('Invalid review file '+name);previous[r.id]={revision:r.revision,review:r};}const result=build(cards,previous);fs.writeFileSync(file,JSON.stringify(result,null,2)+'\n');const d=dashboard(result);fs.writeFileSync(path.join(dir,'dashboard.json'),JSON.stringify(d,null,2)+'\n');fs.writeFileSync(path.join(dir,'DASHBOARD.md'),report(d));console.log(JSON.stringify({count:result.count,overdue:result.overdue,queue:result.queue,scientificallyRevalidated:result.scientificallyRevalidated}));}
-module.exports={date,due,build,auditErrors,closureErrors,dashboard,report};
+if(require.main===module){fs.mkdirSync(dir,{recursive:true});const old=fs.existsSync(file)?JSON.parse(fs.readFileSync(file)): {entries:[]};const cards=require('./audit-content-duplicates').load(root).canonical;const previous=Object.fromEntries(old.entries.map(e=>[e.id,e]));const reviews=path.join(dir,'reviews');if(fs.existsSync(reviews))for(const name of fs.readdirSync(reviews).filter(n=>n.endsWith('.json'))){const r=JSON.parse(fs.readFileSync(path.join(reviews,name),'utf8'));if(name!==r.id+'.json'||!cards.some(c=>c.id===r.id))throw Error('Invalid review file '+name);previous[r.id]={revision:r.revision,review:r};}const result=build(cards,previous,undefined,loadSourceRegistry());fs.writeFileSync(file,JSON.stringify(result,null,2)+'\n');const d=dashboard(result);fs.writeFileSync(path.join(dir,'dashboard.json'),JSON.stringify(d,null,2)+'\n');fs.writeFileSync(path.join(dir,'DASHBOARD.md'),report(d));console.log(JSON.stringify({count:result.count,overdue:result.overdue,queue:result.queue,scientificallyRevalidated:result.scientificallyRevalidated}));}
+module.exports={date,due,build,auditErrors,closureErrors,dashboard,report,resolveSources,loadSourceRegistry};

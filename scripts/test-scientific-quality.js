@@ -17,3 +17,22 @@ assert.equal(q.build(cards,{a0:{revision,review:mutate(x=>delete x.medicalApprov
 assert.equal(q.build(cards,{a0:{revision,review:mutate(x=>delete x.production)}},'2026-11-25').entries[0].status,'PENDING_VERIFICATION');
 assert.equal(q.dashboard(a).audited,0);
 console.log('PASS V2: independent review fields, unresolved findings, source and claim traceability, safety, human approval, version-bound publication and assistant evidence.');
+
+// Legacy direct URLs and sourceIds must count, without granting medical approval.
+const base={id:'legacy',title:'Legacy source',answer:'a',detail:'b'};
+const ameli={url:'https://www.ameli.fr/assure/sante',title:'Ameli'};
+const has={url:'https://www.has-sante.fr/test',title:'HAS'};
+const legacy=q.build([{...base,url:ameli.url,source:ameli.title}],{},'2026-11-25');
+assert.equal(legacy.entries[0].sourceCount,1);
+assert(legacy.entries[0].flags.includes('AMELI_ONLY'));
+assert.equal(legacy.entries[0].status,'TO_REVIEW');
+assert.equal(legacy.entries[0].deadline,null);
+assert.notEqual(q.build([{...base,url:has.url,source:has.title}],{},'2026-11-25').entries[0].revision,legacy.entries[0].revision);
+const mapped=q.build([{...base,sourceIds:['a','b','b'],url:'https://example.org/fallback'}],{},'2026-11-25',{a:ameli,b:has});
+assert.equal(mapped.entries[0].sourceCount,2);
+assert(!mapped.entries[0].flags.includes('AMELI_ONLY'));
+assert.notEqual(q.build([{...base,sourceIds:['a','b','b']}],{},'2026-11-25',{a:ameli,b:{...has,url:'https://www.has-sante.fr/new'}}).entries[0].revision,mapped.entries[0].revision);
+assert.equal(q.build([{...base,sources:[ameli],sourceIds:['b'],url:has.url}],{},'2026-11-25',{b:has}).entries[0].sourceCount,1);
+assert.equal(q.build([{...base,sources:[ameli,ameli]}],{},'2026-11-25').entries[0].sourceCount,1);
+assert.equal(q.build([{...base,source:'reference without URL'}],{},'2026-11-25').entries[0].sourceCount,0);
+console.log('PASS source count: direct, registry, fallback, distinct URL, revision binding and no medical approval.');

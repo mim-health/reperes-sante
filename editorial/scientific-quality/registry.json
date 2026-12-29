@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
   "count": 482,
   "overdue": 212,
@@ -22,13 +22,14 @@
       "id": "fievre-enfant",
       "title": "Mon enfant a de la fièvre : que faut-il surveiller ?",
       "category": "Enfants & parents",
-      "revision": "cf24f08fc53217fa01c3db96aa293519b89eec80bccbcd08fa2d0085e935b5fb",
+      "revision": "b019db248f1ff3c3d73e2e048aca5132975a521c8d50f94299060fbdf3041dff",
       "historicalDate": null,
       "deadline": null,
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -40,13 +41,14 @@
       "id": "diarrhee-enfant",
       "title": "Mon enfant a des selles liquides : que faire ?",
       "category": "Enfants & parents",
-      "revision": "aabea3c0eafa4c8ef40403c9fc18f7c24cf726d7713851427a8914a8b7e8c28d",
+      "revision": "36b038508b832de3b5063fb59fb951b0c8984fe3cd0023d00163f46628b61d6b",
       "historicalDate": null,
       "deadline": null,
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -77,13 +79,14 @@
       "id": "toux-enfant",
       "title": "Mon enfant tousse : quand faut-il s’inquiéter ?",
       "category": "Enfants & parents",
-      "revision": "27dd105fcd5eee91727d5374084c3daef7d2bf6aa62bab150033f803510891fd",
+      "revision": "4e97c8b38d5a37b10f15ab1e366ab2409e36e28ae07283d5a6edfecc2812634b",
       "historicalDate": null,
       "deadline": null,
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -95,13 +98,14 @@
       "id": "vomissements-enfant",
       "title": "Vomissements chez l’enfant : que surveiller ?",
       "category": "Enfants & parents",
-      "revision": "9cc149b14e4307ab1616a4aac774be3ea3add73d6cddfb734f3408b88ea3b921",
+      "revision": "c80ed0e48700e971fa918125c89192e64704d6ad8f67b343ed7fd2d29fe33b75",
       "historicalDate": null,
       "deadline": null,
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -221,11 +225,11 @@
       "id": "pas-jour",
       "title": "Faut-il absolument faire 10 000 pas par jour ?",
       "category": "Prévention & dépistage",
-      "revision": "d1e561be8e5a2654ee929ab126e78ef4cb1649644b99557a706d7c5891e2d7b5",
+      "revision": "05149f993a96e82136c91d5eba128e986ac8daa816339fb1e1e852686134ebdf",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -239,11 +243,11 @@
       "id": "fibres",
       "title": "Fibres : en mangeons-nous assez ?",
       "category": "Digestion & urinaire",
-      "revision": "42020286900226eda20df2bc8dd4e810e80fc208db808e891abaf00d04f08ffd",
+      "revision": "13161b47a3fd3784560796c8eecdddd60e5f4546d93ee0e10834f077ecf5a238",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "NO_DETAIL",
         "REVIEW_SOURCE_DIVERSITY"
@@ -274,13 +278,14 @@
       "id": "memoire",
       "title": "Mémoire : quels changements doivent faire parler à son médecin ?",
       "category": "Seniors",
-      "revision": "8c6cf61b64bea29fa685ffc3b0fa5b377048b6d4e296faba665b9748b41a8b2c",
+      "revision": "72f0615cd36ba87820520f7cf9f38da6fdffbbe5dea2f58be0af78b9a0be9a5d",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -292,11 +297,11 @@
       "id": "chutes",
       "title": "Chutes après 65 ans : comment réduire le risque ?",
       "category": "Seniors",
-      "revision": "69b2d6576695232ab795097e42dbb5425f27e1730587f41edee43bc7f86bef74",
+      "revision": "09208dde27638e6213f6fece1cf7110dedf5b3b3b099051a894b12c821f66b3e",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -329,13 +334,14 @@
       "id": "brulure",
       "title": "Brûlure domestique : quel premier geste ?",
       "category": "Santé au quotidien",
-      "revision": "bc88ff0a14769b34ba83c88ac65297faa666e00fdf79cb914f263d4787ae1750",
+      "revision": "1b8bfbbebfb6f2c091d11d05be672d08e71c94914be0b67a817e1688221adf88",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -347,13 +353,14 @@
       "id": "douleur-abdominale",
       "title": "Mal au ventre : quels signes doivent alerter ?",
       "category": "Santé au quotidien",
-      "revision": "24461d921aa7178d2f0e487731253ff55ebc28532eab13b923a734065b0118ac",
+      "revision": "df0ee912bdb46269ff69a51eabd6e85616f8083c81eff0d4b01a258d75a9c265",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -365,13 +372,14 @@
       "id": "maux-tete",
       "title": "Mal de tête : quand faut-il consulter rapidement ?",
       "category": "Santé au quotidien",
-      "revision": "77ff5319811b5ea8032a557818792f0ec08e81454285744da2f4828cc47c7ce4",
+      "revision": "3210104fcdd3c5834ceb4f60bc6d880fd5f0908adbf15c29bca3435f7a932ca1",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -383,11 +391,11 @@
       "id": "menopause-sommeil-reveils",
       "title": "Ménopause et sommeil : pourquoi se réveille-t-on davantage la nuit ?",
       "category": "Santé des femmes & grossesse",
-      "revision": "681433d56797146de861536b4b5af32971799dcd92b6a8812b8a0aca90e019e3",
+      "revision": "bc9bc9a294ab786adf77b138569c1c70b00d2991b53be8f8ba0cd8419f24449e",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -401,11 +409,11 @@
       "id": "ia-preparer-consultation",
       "title": "Peut-on faire confiance à une IA pour préparer une consultation médicale ?",
       "category": "Cœur & circulation",
-      "revision": "a448c8f8f069545c912ef651c0a590a7228af50bc15befe7e79f16c055013e1f",
+      "revision": "92666f3aa0a3668282c6c14b78a637a857558277307ff36247afe52a6b3da444",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "NO_DETAIL",
         "REVIEW_SOURCE_DIVERSITY"
@@ -1471,13 +1479,14 @@
       "id": "etat-general-nourrisson",
       "title": "Mon bébé n’est pas comme d’habitude : quels changements doivent attirer l’attention ?",
       "category": "Enfants & parents",
-      "revision": "70b0e4ecce9a691f237a3805357dedc90be37d7aaac4420d8bbbe4633d8d1c8e",
+      "revision": "ee1219fcd5a15b8f8af11b8df9907a5610e26e9fefd9d20008c41f7d4a5e6230",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1489,13 +1498,14 @@
       "id": "difficulte-respiratoire-enfant",
       "title": "Comment reconnaître qu’un enfant a vraiment du mal à respirer ?",
       "category": "Enfants & parents",
-      "revision": "3bbc1575108525214400d10917d640b027788a1331acb118b763484e3c65531b",
+      "revision": "2ac968b877a9aeb46e5d8c73f68fdf1d245a8ce73dbf9d43831e9a4745238bc5",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1507,13 +1517,14 @@
       "id": "deshydratation-enfant",
       "title": "Comment repérer une déshydratation chez un enfant ?",
       "category": "Enfants & parents",
-      "revision": "e1ee102a4c5bfc66756e7f08aaebdcfd3ea61af38a0b1f7fe1bf76e51c1ceb42",
+      "revision": "ac19cc1f60a3eca5cc1b3c216a9349a447bdeebe37f617d4d5cccd1838a0ff2a",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1525,11 +1536,11 @@
       "id": "rhume-nez-bouche-enfant",
       "title": "Que faire quand un enfant a le nez bouché ou un rhume ?",
       "category": "Enfants & parents",
-      "revision": "04b1024068d016a78f7065ef07d4cfa7c9180d68d4f5f1f27ed92535118500dc",
+      "revision": "651e05fa04080acdfed524c6cff00a8c6f0eac8d5e73e7e2eb88bdce9d95269f",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -1543,11 +1554,11 @@
       "id": "douleur-oreille-enfant",
       "title": "Mon enfant a mal à l’oreille : est-ce forcément une otite ?",
       "category": "Enfants & parents",
-      "revision": "6d31153ef8f13ae061b15a46816c1e970d758b04795e78326e908586d7ffc469",
+      "revision": "c78a25282e47701155c696230f1b5effadc35d4565fb21ea5c635b253961b567",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -1561,13 +1572,14 @@
       "id": "constipation-enfant",
       "title": "Mon enfant est constipé : quels repères sont utiles ?",
       "category": "Enfants & parents",
-      "revision": "7ed7e5d0c2e5bb41ef878c7ba7a849e068234dcc3ef235bb164194e17ad8026a",
+      "revision": "a43f58ed8f0c7187fc0da5ad32b8ff190e6f291ffc122529e947b6050df1de0b",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1579,11 +1591,11 @@
       "id": "mal-gorge-enfant",
       "title": "Mon enfant a mal à la gorge : faut-il un antibiotique ?",
       "category": "Enfants & parents",
-      "revision": "e203694aece286a6aa63b10b64d4631b5dfa7d273ec43a6ca4131d4f2821904c",
+      "revision": "eeda64e27936bd7178611bdb632358d9ef0d36a323a214cb9e488f72d50852a2",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -1597,13 +1609,14 @@
       "id": "oeil-rouge-enfant",
       "title": "Mon enfant a l’œil rouge ou qui coule : que regarder ?",
       "category": "Enfants & parents",
-      "revision": "4cf3910a59e2782afd8573da7c5ac014f8c52ec9ceaed48032046c1a52e42577",
+      "revision": "d530c9c16e0bef61f11d1b856ef1890b08b7ee101c86b27d868fffe72a335820",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1615,13 +1628,14 @@
       "id": "saignement-nez-enfant",
       "title": "Mon enfant saigne du nez : que faire ?",
       "category": "Enfants & parents",
-      "revision": "21774a97d2e0faa6d555ff2c8f28a9811df80d506322add1932db8df39d5f587",
+      "revision": "26e3cd900d2f73937c3b1d630ca18f705f2c7403b3a1d74582a8f8c469821ded",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1633,11 +1647,11 @@
       "id": "oubli-medicament",
       "title": "J’ai oublié de prendre un médicament : que faire en général ?",
       "category": "Santé au quotidien",
-      "revision": "7de1cb126be65ce12a5b6c727a0de3253e395d9ed65374a03458468201c49944",
+      "revision": "f221bfe28c9639b1a174cdb34baa2196d0a40f94bde6c34cdcc4de436c525726",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -1667,13 +1681,14 @@
       "id": "essoufflement-adulte",
       "title": "Je suis essoufflé : quand faut-il consulter ?",
       "category": "Santé au quotidien",
-      "revision": "059762369aee929f36e05ccaabc964bd114820c36e1c240a3489d45415b6dad9",
+      "revision": "a67694491b6c5af3e014d1f361fee1834e942a7631c8f6f8d17cbe6917a91f4b",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1685,13 +1700,14 @@
       "id": "palpitations",
       "title": "J’ai des palpitations : que faut-il savoir ?",
       "category": "Santé au quotidien",
-      "revision": "c5b1de540fa367364597f151cfcb2ac881c1d605e7c3b54e18d227ea1955a5cd",
+      "revision": "678b185d1b0c4bcbe72b1d9c1d995824c088f9986d8b4ca6063949bdde8d4c95",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1703,13 +1719,14 @@
       "id": "jambe-gonflee-adulte",
       "title": "Une jambe gonflée : quand faut-il s’inquiéter ?",
       "category": "Santé au quotidien",
-      "revision": "a741fae7a5e8b05604dd9f7cdfc9c32a985c86ca3e6f388a63742076dd19d7ac",
+      "revision": "6c638c9d2b64e34f22bc51750d178eafdd0b9aeedfbbccef18600106e0c288ca",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1721,11 +1738,11 @@
       "id": "jambes-lourdes-varices",
       "title": "Jambes lourdes et varices : que peut-on faire ?",
       "category": "Santé au quotidien",
-      "revision": "9d02fe69ae8220bdaf609a98350e122653a692cc356689b1ff1c7067ae110c96",
+      "revision": "24f1af29daf5bcc6ab608dab4b040208d550378cdf66ba57742933726d64d41a",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -1739,11 +1756,11 @@
       "id": "voyage-thrombose",
       "title": "Voyage long : comment réduire le risque de thrombose ?",
       "category": "Cœur & circulation",
-      "revision": "f9c29a2f83882a427f44281042c7cbc08fcc29c84f6ed02b05a102feef821e53",
+      "revision": "52fea078dacbfd41fa20afce21469f6cbf3a2a9b07ddd4aa47fa9d87aeb47a71",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -1773,13 +1790,14 @@
       "id": "depistages-organises-adulte",
       "title": "Quels dépistages de cancer sont organisés selon l’âge ?",
       "category": "Prévention & dépistage",
-      "revision": "24c3f35ae46225485fefac3de06bdd55a873c04c407c0fe226ad8b8fc9ffa04e",
+      "revision": "44d35bbd9c7c69f8e65ce3b4e5844e2f4ba67f5c5ceed405c57968a7e14ea7a5",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1791,11 +1809,11 @@
       "id": "menopause",
       "title": "Ménopause : quels symptômes sont fréquents et quand parler d’un traitement ?",
       "category": "Santé des femmes & grossesse",
-      "revision": "0112d328bc95d56e651ef2645599309450327e0c429e885629fd58674d2313dc",
+      "revision": "719c9a27cae8a226f26676ece8e104460adc157be90f6bd9520fb221ab7f15cd",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -1809,13 +1827,14 @@
       "id": "constipation-adulte",
       "title": "Je suis constipé : que peut-on faire ?",
       "category": "Digestion & urinaire",
-      "revision": "d1b60bae76c07b87887e44c3febef1a91c1b6cbb5fdd5e8c3ebaeba1a22b1b2d",
+      "revision": "44092ea4ff8c76e87d3876aa94424f5b60832613f21cbbe90e4170065fb95f06",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1827,13 +1846,14 @@
       "id": "vertiges-adulte",
       "title": "J’ai des vertiges : quels signes doivent faire consulter ?",
       "category": "Santé au quotidien",
-      "revision": "adc341e56b9c356dcb8b64eb9ddc0ff147d763c2149518d98f62b083166d84eb",
+      "revision": "6d9118c254533922f08e04c1930c4fe96b8b4287bd4c6621c66a1fccd1482b94",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1845,11 +1865,11 @@
       "id": "acouphenes-adulte",
       "title": "J’ai des acouphènes : que faut-il savoir ?",
       "category": "Santé au quotidien",
-      "revision": "00751fe6d43b7067d7709d29b49ad73b4d69adbac10866ccd49b6ea6e7e1465f",
+      "revision": "8688c27394f2caef5a626d9067ab19cfbfdd3a0176dfaa64ce966478c1b71ef1",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -1863,13 +1883,14 @@
       "id": "jambes-sans-repos",
       "title": "J’ai besoin de bouger les jambes le soir : est-ce le syndrome des jambes sans repos ?",
       "category": "Santé au quotidien",
-      "revision": "221e63fa856c0ee218b583ff4daa17dc24dcfd60571624d090cab3ac6abce134",
+      "revision": "f36f935e906bd2cde712568457b42a4d1deb98b836271c45f9a068b7b966fbfa",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1881,11 +1902,11 @@
       "id": "alcool-vin-vieillissement",
       "title": "Un verre de vin par jour aide-t-il à mieux vieillir ?",
       "category": "Santé au quotidien",
-      "revision": "3ec36de7004eacc0e1c9b8a6f8ad05f52b0973f17cfc85b234067b08676461e7",
+      "revision": "4c8765edd1ca1bc4392b82f64b420ade93d43c04f7a266d7eb63148e3707219e",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "NO_DETAIL",
         "REVIEW_SOURCE_DIVERSITY"
@@ -1900,13 +1921,14 @@
       "id": "oubli-pilule",
       "title": "J’ai oublié ma pilule : que dois-je faire ?",
       "category": "Santé des femmes & grossesse",
-      "revision": "9191a564e5ed5885b34bc86d2bc7df580eceac110262bcae527c7eb32fee072b",
+      "revision": "5d0a122b4441959d94badde2df984311cee63ee41b77b826bf40204d40f31aa8",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1918,13 +1940,14 @@
       "id": "diarrhee-adulte",
       "title": "J’ai la diarrhée : que faire et quand consulter ?",
       "category": "Digestion & urinaire",
-      "revision": "009dca10383fd96052ac8146fb01d458e1f1b27a1d1e233647c1bbd9b4002642",
+      "revision": "ed43f076a2b4dd4be61277d230a5aedb76af267ab3b5adf4623f0d59825c56b5",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1936,13 +1959,14 @@
       "id": "perte-poids-involontaire",
       "title": "Je perds du poids sans le vouloir : faut-il s’en inquiéter ?",
       "category": "Santé au quotidien",
-      "revision": "4dc46c90d7242ad643b7b20074bc3ad4018c6cc5112b9835bb98aa5462634fe3",
+      "revision": "1e0394ff8da942861ad2873da62475fb4de44e7523ea905781bec0ebf1f8141f",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1954,13 +1978,14 @@
       "id": "regles-abondantes-saignements",
       "title": "Mes règles sont très abondantes ou je saigne entre les règles : quand consulter ?",
       "category": "Santé des femmes & grossesse",
-      "revision": "f7dc3a44541d295d1021286e66850337951b993d6b2de5a9275e06765ace116b",
+      "revision": "3352827fadc1cd80a416922f7edd6d0a7bae6f1c3a01e45a2c646322e189d82c",
       "historicalDate": "2026-08-20",
       "deadline": "2026-11-20",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -1972,13 +1997,14 @@
       "id": "rgo-adulte",
       "title": "J’ai des brûlures d’estomac ou des remontées acides : que faire ?",
       "category": "Digestion & urinaire",
-      "revision": "73180682531e67f81198707110ff780e6a8bdcad3669fdbb9b4e467cb8348b21",
+      "revision": "1e92dd33be84dfdb498564c6605852fc4726e2529b66879cdd263cad39fb47d2",
       "historicalDate": "2026-08-21",
       "deadline": "2026-11-21",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -2044,11 +2070,11 @@
       "id": "running-prolapsus-femme",
       "title": "Le running favorise-t-il la descente d’organes chez la femme ?",
       "category": "Santé des femmes & grossesse",
-      "revision": "530ddd14b8d4a7d5e29fd6bc72c8ae6fc1d13a8e1f0bf227ae7791df0302b67e",
+      "revision": "8fa5f70d0a3e4681243f96303035aabbf61cab2d4ca8c301d993581c147eeb6f",
       "historicalDate": "2026-08-21",
       "deadline": "2026-11-21",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -2148,14 +2174,15 @@
       "id": "maca-running-reprise",
       "title": "Reprendre la course à pied : comment éviter d’en faire trop ?",
       "category": "Santé au quotidien",
-      "revision": "a39380be6ebb8b8b835142974ca3343340c6ae2b6280caf4fe7c637fd8a12bd0",
+      "revision": "ffa7245895f6affb0212dc432cfb4504173ef0c090d2deb7c85759bd6013df2e",
       "historicalDate": "2026-08-21",
       "deadline": "2026-11-21",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "NO_DETAIL",
-        "REVIEW_SOURCE_DIVERSITY"
+        "REVIEW_SOURCE_DIVERSITY",
+        "AMELI_ONLY"
       ],
       "status": "TO_REVIEW",
       "reviewErrors": [
@@ -2167,11 +2194,11 @@
       "id": "maca-hydratation-sport",
       "title": "Faut-il boire avant d’avoir soif quand on fait du sport ?",
       "category": "Santé au quotidien",
-      "revision": "364fd29b2ba29f4dc4e4a1196fc46cbbeda675dc98e2f42549666aa1053ad369",
+      "revision": "3cea51025f1451ed1c9e8ce704c80f5214b1e6870b26c3eb6d4bb8cc39f3af74",
       "historicalDate": "2026-08-21",
       "deadline": "2026-11-21",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "NO_DETAIL",
         "REVIEW_SOURCE_DIVERSITY"
@@ -2205,11 +2232,11 @@
       "id": "maca-menopause-bouffees",
       "title": "Bouffées de chaleur à la ménopause : que peut-on faire ?",
       "category": "Santé des femmes & grossesse",
-      "revision": "e8e8b9c8387f73afd43674056a287fa601aed8a2be45f60109215250b0a4bfd0",
+      "revision": "172328f3423c96e678962464d42b60421e4be997441799abb7a6eb3a134312f3",
       "historicalDate": "2026-08-21",
       "deadline": "2026-11-21",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -2502,11 +2529,11 @@
       "id": "q-sel-tension-arterielle",
       "title": "Le sel fait-il monter la tension artérielle ?",
       "category": "Cœur & circulation",
-      "revision": "7673af46615194ed6bc653fc9d86330e2989949006ced94fa1b14b6c5c53b7c7",
+      "revision": "84d0fba68b98306d6235151261bba8fb1e592cdd453f15557c4d8daba6140cf1",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -2604,11 +2631,11 @@
       "id": "cholesterol-reduire-sans-medicament",
       "title": "Comment réduire mon cholestérol sans médicament ?",
       "category": "Cœur & circulation",
-      "revision": "22bfc8bf133def7cab7ea5fb1614aba8f74f9b08da7c86ede0dd1447ee204592",
+      "revision": "434f1e157022b75cdba3bf9c2cbcb7bca392225a9c092d293331a8b3b895dd89",
       "historicalDate": "2026-08-23",
       "deadline": "2026-11-23",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -2622,11 +2649,11 @@
       "id": "statines-dangereuses",
       "title": "Les statines sont-elles dangereuses ?",
       "category": "Santé au quotidien",
-      "revision": "e11a0c0a674d27fd432e478f14bbb81fc4bd33850f170a471164cf54a673a5e8",
+      "revision": "eb8f52df9457c1c2199217a154e8d179c7a0792536fdae149a96a2ff12900212",
       "historicalDate": "2026-08-23",
       "deadline": "2026-11-23",
       "sensitive": true,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -2640,11 +2667,11 @@
       "id": "qigong-yoga-benefices",
       "title": "Qi Gong et yoga : quels bénéfices sont réellement démontrés ?",
       "category": "Santé au quotidien",
-      "revision": "2426e729ae43f7d122f89b88cafe37faba0a9d16ceebb48f180000af08af2acf",
+      "revision": "c8ccc66b74c4733bdddb540eae9881f16822e5f2d9a2b532649f23a1d50b8239",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
@@ -2658,11 +2685,11 @@
       "id": "marche-30-minutes",
       "title": "Marcher 30 minutes par jour : qu’est-ce que cela change vraiment ?",
       "category": "Prévention & dépistage",
-      "revision": "0a45e2b5d8758bf18b1a631490440231308c993c316e0a3e8451e082ac93a865",
+      "revision": "d1ecad7fb7ab016fd62f138116793f8f615dc105b4a882802e757014fd425631",
       "historicalDate": null,
       "deadline": null,
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "NO_DETAIL",
         "REVIEW_SOURCE_DIVERSITY"
@@ -2677,11 +2704,11 @@
       "id": "montres-connectees-fiabilite-sante",
       "title": "Montres connectées : peut-on vraiment se fier aux données de santé ?",
       "category": "Santé au quotidien",
-      "revision": "287f92706fb3d83bdd5ed1dfd4bd0204fcbee3b0fe255f185cb7be8a9119e24d",
+      "revision": "9d2ca7af6004de9ad3914a297a8148f6da78779bed44ee3dc64b83197fcdebad",
       "historicalDate": "2026-09-26",
       "deadline": "2026-12-26",
       "sensitive": false,
-      "sourceCount": 0,
+      "sourceCount": 1,
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
