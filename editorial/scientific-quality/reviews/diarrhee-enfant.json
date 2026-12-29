@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 2,
+  "id": "diarrhee-enfant",
+  "revision": "36b038508b832de3b5063fb59fb951b0c8984fe3cd0023d00163f46628b61d6b",
+  "status": "TO_REVIEW",
+  "primaryAudit": {
+    "reviewer": "Assistant ChatGPT — revue primaire du 29 décembre",
+    "runId": "manual-2026-12-29-1e32abbc4eec",
+    "at": "2026-12-29T10:52:44+01:00",
+    "summary": "Lecture de la fiche publique, du JSON canonique, du registre corrigé et de l'index immuable. Revue des points d'orientation, traitement, populations à risque ; anomalies ouvertes. Ce document est une revue primaire partielle, pas une contre-expertise ni une validation médicale."
+  },
+  "counterReview": null,
+  "counterReviewStatus": "NOT_PERFORMED_DISTINCT_CONTEXT_UNAVAILABLE",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "GFHGNP — Diarrhée aiguë du nourrisson et de l'enfant : recommandations d'experts (2024)",
+      "url": "https://www.gfhgnp.org/recommandations-et-documents/diarrhee-aigue-du-nourrisson-et-de-lenfant/",
+      "level": "EXPERT_CONSENSUS",
+      "checkedAt": "2026-12-29T10:52:44+01:00",
+      "access": "VERIFIED",
+      "relevance": "Risque chez les nourrissons et enfants avec maladie chronique, SRO précoce, réalimentation et limites des médicaments."
+    },
+    {
+      "id": "s2",
+      "title": "Assurance Maladie — Diarrhée et gastro-entérite de l'enfant : que faire et quand consulter ? (03/01/2025)",
+      "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/que-faire-quand-consulter",
+      "level": "PATIENT_INFORMATION",
+      "checkedAt": "2026-12-29T10:52:44+01:00",
+      "access": "VERIFIED",
+      "relevance": "Conduite familiale, délais de consultation, signes de déshydratation et automédication."
+    },
+    {
+      "id": "s3",
+      "title": "Assurance Maladie — Consultation et traitement en cas de gastro-entérite chez l'enfant (23/04/2025)",
+      "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/consultation-traitement",
+      "level": "PATIENT_INFORMATION",
+      "checkedAt": "2026-12-29T10:52:44+01:00",
+      "access": "VERIFIED",
+      "relevance": "Prise en charge clinique et restrictions thérapeutiques."
+    }
+  ],
+  "sourceSelectionRationale": "Références françaises officielles et spécialisées, directement pertinentes pour la conduite grand public et la sécurité. La sélection est ciblée, pas exhaustive.",
+  "claims": [
+    {
+      "text": "Diarrhée aiguë souvent virale ; déshydratation, nourrisson à risque.",
+      "location": "answer; detail paragraphe 1; watch",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "Consensus GFHGNP 2024 et Ameli identifient le risque de déshydratation, les moins de six mois et la prédominance virale.",
+      "limitations": "Risque accru également en cas de maladie chronique, non mentionné dans la fiche."
+    },
+    {
+      "text": "SRO, préparation selon la notice, petites quantités répétées, alimentation et allaitement.",
+      "location": "answer; detail paragraphes 2–3; watch",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "Les trois documents recommandent SRO précoce et réalimentation ; eau seule ou sodas inadaptés comme réhydratation.",
+      "limitations": "La formulation 'lorsqu’il existe des pertes digestives importantes' pourrait retarder l'utilisation préventive."
+    },
+    {
+      "text": "Surveiller hydratation, urines, larmes, conscience et état général.",
+      "location": "detail paragraphe 4; watch",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "verdict": "SUPPORTED",
+      "evidence": "Les signes correspondent aux repères GFHGNP et Ameli.",
+      "limitations": "Le poids antérieur est rarement disponible ; absence de signe isolé ne suffit pas à exclure une déshydratation."
+    },
+    {
+      "text": "Éviter l'automédication et les AINS en cas de déshydratation.",
+      "location": "detail paragraphe 5; watch dernier paragraphe",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "GFHGNP exclut lopéramide et antiémétiques ambulatoires ; Ameli déconseille l'automédication chez l'enfant.",
+      "limitations": "Le texte actuel limite le conseil au jeune enfant, trop étroit pour une fiche grand public."
+    },
+    {
+      "text": "Consultation urgente en cas de signes de gravité ; consultation rapide avant deux ans.",
+      "location": "detail dernier paragraphe; watch",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "verdict": "PARTIALLY_SUPPORTED",
+      "evidence": "Ameli confirme ces repères et précise fièvre >38,5 °C, glaires ou sang, aggravation ou persistance >2 jours ; prise en charge spécialisée en cas de déshydratation sévère.",
+      "limitations": "Repères français pour consultation, aucun seuil unique n'exclut un risque chez les plus jeunes."
+    }
+  ],
+  "claimCoverage": {
+    "complete": false,
+    "method": "Comparaison des passages déterminants et de la vigilance avec les recommandations ouvertes ; couverture non déclarée complète en l'absence de contre-expertise et de recherche exhaustive."
+  },
+  "safety": {
+    "redFlags": {
+      "status": "OPEN",
+      "evidence": "Signes principaux présents, compléments d'orientation encore à arbitrer."
+    },
+    "urgentOrientation": {
+      "status": "OPEN",
+      "evidence": "Orientations imprécises ou incomplètes ; voir findings."
+    },
+    "contraindications": {
+      "status": "OPEN",
+      "evidence": "Précautions médicamenteuses à compléter."
+    },
+    "vulnerableGroups": {
+      "status": "OPEN",
+      "evidence": "Âge mentionné, autres terrains à préciser."
+    },
+    "treatmentBoundaries": {
+      "status": "OPEN",
+      "evidence": "Limites d'automédication et de traitement à renforcer."
+    },
+    "diagnosticUncertainty": {
+      "status": "PASS",
+      "evidence": "Le texte est une information générale, ne fonde pas de diagnostic personnalisé et rappelle l'importance de l'évolution clinique."
+    }
+  },
+  "criteria": {
+    "A01": {
+      "status": "OPEN",
+      "evidence": "Sources ouvertes, écarts d'orientation et de traitement à résoudre."
+    },
+    "A02": {
+      "status": "OPEN",
+      "evidence": "Une URL publique existante ; trois références effectivement consultées pour proposition."
+    },
+    "A03": {
+      "status": "OPEN",
+      "evidence": "Lien historique accessible comme entrée de dossier, liens détaillés proposés."
+    },
+    "A04": {
+      "status": "PARTIAL",
+      "evidence": "Typologie des références renseignée ; pas de revue systématique exhaustive."
+    },
+    "A05": {
+      "status": "OPEN",
+      "evidence": "Concordance partielle des affirmations avec recommandations, anomalies ouvertes."
+    },
+    "A06": {
+      "status": "OPEN",
+      "evidence": "Voir six critères de sécurité et findings."
+    },
+    "A07": {
+      "status": "PASS",
+      "evidence": "Références nationales françaises et recommandations spécialisées françaises, orientation 15/112."
+    },
+    "A08": {
+      "status": "PARTIAL",
+      "evidence": "Vérification éditoriale limitée aux passages et sources examinés."
+    },
+    "A09": {
+      "status": "PARTIAL",
+      "evidence": "Page publique ouverte, lisible ; contrôle exhaustif d'accessibilité non effectué."
+    },
+    "A10": {
+      "status": "PENDING",
+      "evidence": "Aucune approbation médicale de la proposition."
+    },
+    "A11": {
+      "status": "PARTIAL",
+      "evidence": "Page publique ouverte ; proposition privée non publiée."
+    },
+    "A12": {
+      "status": "OPEN",
+      "evidence": "Titre, réponse, détail et vigilance concordaient dans l'index 6317063e... ; URL de source manquante. Correctif technique engagé séparément, test d'abstention et de fidélité spécifique encore requis."
+    }
+  },
+  "findings": [
+    {
+      "issue": "Certaines indications d'avis médical sans délai manquent : aggravation/persistance >2 jours, fièvre >38,5 °C, glaires, maladie chronique à risque.",
+      "location": "watch",
+      "passageExact": "Surveiller les urines, la bouche sèche, l’absence de larmes, une grande fatigue, des vomissements répétés ou du sang dans les selles.\n\nChez un enfant de moins de deux ans, une diarrhée aiguë justifie de consulter rapidement. Les nourrissons de moins de six mois sont particulièrement exposés à la déshydratation.\n\nProposez une solution de réhydratation orale préparée conformément à la notice. Poursuivez l'allaitement maternel.\n\nSi votre enfant devient difficile à réveiller, présente des signes de déshydratation sévère ou une altération importante de son état général, appelez le 15 ou le 112.\n\nN'utilisez pas de médicaments antidiarrhéiques ou antivomitifs en automédication chez le jeune enfant. Évitez les anti-inflammatoires en cas de déshydratation.",
+      "severity": "IMPORTANT",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "status": "OPEN"
+    },
+    {
+      "issue": "La SRO est présentée comme référence lors de pertes importantes, alors que la prévention de la déshydratation repose sur l'usage précoce.",
+      "location": "detail paragraphe 2",
+      "passageExact": "La priorité est donc de maintenir l’hydratation. Chez le nourrisson ou le jeune enfant, une solution de réhydratation orale (SRO) est la boisson de référence lorsqu’il existe des pertes digestives importantes. Sa composition est précisément adaptée pour permettre l’absorption de l’eau et des électrolytes. Elle doit être préparée conformément aux instructions. L’eau seule, les sodas, jus ou préparations maison ne remplacent pas une SRO lorsqu’une réhydratation est nécessaire.",
+      "severity": "IMPORTANT",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "status": "OPEN"
+    },
+    {
+      "issue": "Automédication à déconseiller chez l'ensemble des enfants ; préciser la limite sans extrapoler une indication de médicament.",
+      "location": "detail paragraphe 5; watch",
+      "passageExact": "Les médicaments antidiarrhéiques ne doivent pas être utilisés chez l’enfant comme chez l’adulte sans vérifier qu’ils sont adaptés à l’âge et à la situation. La majorité des gastro-entérites guérissent spontanément avec une hydratation correcte.",
+      "severity": "IMPORTANT",
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "status": "OPEN"
+    }
+  ],
+  "proposedCorrection": {
+    "requestId": "sci-2912-diarrhee-enfant-v1",
+    "snapshotHash": "099b214d65db3c44a7224e1328f088e1d320e809c5be805cd94790e601d602c5",
+    "privateCommit": "1e32abbc4eec591d2d0ab9c01b96e204e22db707",
+    "privateBlob": "966d6f8ef1bea5c0c81a6971dbd56334f0e09f76",
+    "medicalDecision": "PENDING; aucune correction clinique publiée.",
+    "note": "Le texte complet et les références sont conservés dans le circuit privé, séparément des pièces d'audit."
+  },
+  "evidence": {
+    "registryBlob": "79f9f94908754ea15576ca1cda3e01930d60d6ce",
+    "registryAsOf": "2026-12-29",
+    "publicUrl": "https://macasante.fr/fiches-seo/diarrhee-enfant.html",
+    "publicPageOpened": true,
+    "canonicalDataBlob": "7fbf98f882f452a70fe1e8ca6bcd2df31602f86d",
+    "priorAssistantIndex": "6317063e8caa138383bcf633111f17fcd15920c9e84af37103ea076a5c791d0b",
+    "priorAssistantTextParity": true,
+    "priorAssistantSourceUrlMissing": true
+  },
+  "medicalApproval": null,
+  "production": null,
+  "assistant": null
+}
