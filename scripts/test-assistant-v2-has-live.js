@@ -43,12 +43,13 @@ ctx.fetch=async(u,o={})=>{
  assert.equal(ctx.institutionTopic('ansm','Pierre Dupont méthotrexate'),'méthotrexate');
  for(const bad of ['https://has-sante.fr.evil.test'+doc.path,'http://www.has-sante.fr'+doc.path,'https://www.has-sante.fr/jcms/c_9999999/fr/test',url+'?private=1','https://has-sante.fr@evil.test'+doc.path])assert.equal(ctx.hasLiveUrl(doc,bad),null);
  const env={OPENAI_API_KEY:'test',RATE_LIMIT_SALT:'test',RATE_LIMITER:{limit:async()=>({success:true})}};
- const ask=async question=>(await ctx.worker.fetch(new Request('https://worker.test/',{method:'POST',headers:{Origin:'https://macasante.fr','Content-Type':'application/json'},body:JSON.stringify({question})}),env)).json();
+ const ask=async (question,e=env)=>(await ctx.worker.fetch(new Request('https://worker.test/',{method:'POST',headers:{Origin:'https://macasante.fr','Content-Type':'application/json'},body:JSON.stringify({question})}),e)).json();
  const answer=await ask('Pierre Dupont : selon la HAS, maladie rénale chronique ?');
  assert.equal(answer.status,'answer',JSON.stringify(answer));assert.equal(answer.cards_used[0].url,url);assert.equal(answer.cards_used[0].cached,false);assert.equal(answer.meta.grounding,'supported');assert(answer.cards_used[0].retrieved_at&&answer.cards_used[0].date);
  for(const m of ['blocked','redirect','withdrawn','undated']){mode=m;assert.equal((await ctx.getHasLiveCards(docs,Date.now()+25000)).length,0,m);}
  assert(!requests.some(u=>u.includes('evil.test')));
  console.log(JSON.stringify({ok:true,liveMock:true,privateTextNotSent:true,redirectRejection:true,withdrawnAndUndatedRejected:true,blockedAbstention:true}));
+ const mockedFetch=ctx.fetch;
  if(process.argv.includes('--live')){
   const attempts=[];ctx.fetch=async(u,o)=>{try{const r=await fetch(u,o);attempts.push({url:u,status:r.status});return r;}catch(e){attempts.push({url:u,error:e.name});throw e;}};
   for(const q of ['lombalgie','diabète de type 2','maladie rénale chronique']){
@@ -57,5 +58,13 @@ ctx.fetch=async(u,o={})=>{
    assert(cards.every(c=>!c.metadata.cached&&c.metadata.publishedAt&&c.metadata.retrievedAt));
    console.log(JSON.stringify({live:'has',topic:q,urls:cards.map(c=>c.url)}));
   }
+ }
+ if(process.argv.includes('--model')){
+  assert(process.env.OPENAI_API_KEY,'OPENAI_API_KEY required');
+  ctx.fetch=async (u,o={})=>u.startsWith('https://www.has-sante.fr/')||u.startsWith('https://has-sante.fr/')||u.endsWith('/responses')?fetch(u,o):mockedFetch(u,o);
+  const a=await ask('Selon la HAS, à quoi sert le guide du parcours de soins de la maladie rénale chronique de l’adulte ?', {...env,OPENAI_API_KEY:process.env.OPENAI_API_KEY});
+  assert.equal(a.status,'answer',JSON.stringify(a));assert.equal(a.meta.grounding,'supported');
+  assert(a.cards_used.length&&a.cards_used.every(c=>c.id==='has-live-p_3288950'&&c.source_type==='has'&&c.cached===false&&c.date&&c.retrieved_at));
+  console.log(JSON.stringify({realModelHasLive:true,source:a.cards_used[0].url,grounding:a.meta.grounding}));
  }
 })().catch(e=>{console.error(e);process.exitCode=1;});

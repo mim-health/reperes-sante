@@ -27,4 +27,6 @@ jobs:
       - name: Verify real model on existing fallback
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: node scripts/test-assistant-v2-has.js --model
+        run: |
+          node scripts/test-assistant-v2-has.js --model
+          node scripts/test-assistant-v2-has-live.js --model

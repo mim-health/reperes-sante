@@ -31,6 +31,11 @@ async function ask(question){
  assert(has.cards_used.length&&has.cards_used.every(c=>c.source_type==='has'&&['has-sante.fr','www.has-sante.fr'].includes(new URL(c.url).hostname)&&c.date&&c.retrieved_at&&(!c.cached||c.review_due)));
  console.log(JSON.stringify({test:'has-only',sources:has.cards_used.map(c=>c.url)}));
  await sleep(4000);
+ const hasLive=await ask('Selon la HAS, à quoi sert le guide du parcours de soins de la maladie rénale chronique de l’adulte ?');
+ assert.equal(hasLive.status,'answer',JSON.stringify(hasLive));assert.equal(hasLive.meta.grounding,'supported');
+ assert(hasLive.cards_used.length&&hasLive.cards_used.every(c=>c.source_type==='has'&&c.id==='has-live-p_3288950'&&c.cached===false&&c.date&&c.retrieved_at));
+ console.log(JSON.stringify({test:'has-direct-new-theme',source:hasLive.cards_used[0].url}));
+ await sleep(4000);
  const bdpm=await ask('Selon la BDPM, quelle est la composition du Doliprane 500 mg, comprimé ?');
  assert.equal(bdpm.status,'answer',JSON.stringify(bdpm));assert.equal(bdpm.meta.source,'bdpm');assert.equal(bdpm.meta.grounding,'supported');
  assert(bdpm.cards_used.every(c=>c.source_type==='bdpm'&&c.url==='https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt'&&c.date&&c.retrieved_at&&c.library_version));assert(/parac[eé]tamol/i.test(bdpm.answer));
@@ -48,5 +53,5 @@ async function ask(question){
  assert.equal(ministry.status,'answer',JSON.stringify(ministry));assert.equal(ministry.meta.source,'ministry');assert.equal(ministry.meta.grounding,'supported');assert(ministry.cards_used.every(c=>c.source_type==='ministry'&&['sante.gouv.fr','www.sante.gouv.fr'].includes(new URL(c.url).hostname)&&c.date&&c.retrieved_at));for(const [a,b] of [[18,25],[45,50],[60,65],[70,75]])assert(new RegExp('\\b'+a+'\\s*[-–—à]\\s*'+b+'\\b').test(ministry.answer),'Missing age range '+a+'-'+b);
  await sleep(4000);
  const denyMinistry=await ask('Selon sante.gouv.fr, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denyMinistry.status,'abstain');assert(!denyMinistry.answer);
- console.log(JSON.stringify({ok:true,revision,liveChecks:16,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
+ console.log(JSON.stringify({ok:true,revision,liveChecks:17,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
