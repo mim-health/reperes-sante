@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-30-has-ansm-live1';
+const revision='2026-12-30-inca-live1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -53,5 +53,11 @@ async function ask(question){
  assert.equal(ministry.status,'answer',JSON.stringify(ministry));assert.equal(ministry.meta.source,'ministry');assert.equal(ministry.meta.grounding,'supported');assert(ministry.cards_used.every(c=>c.source_type==='ministry'&&['sante.gouv.fr','www.sante.gouv.fr'].includes(new URL(c.url).hostname)&&c.date&&c.retrieved_at));for(const [a,b] of [[18,25],[45,50],[60,65],[70,75]])assert(new RegExp('\\b'+a+'\\s*[-–—à]\\s*'+b+'\\b').test(ministry.answer),'Missing age range '+a+'-'+b);
  await sleep(4000);
  const denyMinistry=await ask('Selon sante.gouv.fr, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denyMinistry.status,'abstain');assert(!denyMinistry.answer);
- console.log(JSON.stringify({ok:true,revision,liveChecks:17,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
+ await sleep(4000);
+ const inca=await ask('Selon l’INCa, que sont les soins oncologiques de support ?');
+ assert.equal(inca.status,'answer',JSON.stringify(inca));assert.equal(inca.meta.grounding,'supported');
+ assert(inca.cards_used.length&&inca.cards_used.every(c=>c.source_type==='inca'&&c.id==='inca-soins-support'&&c.cached===false&&c.date&&c.retrieved_at&&new URL(c.url).hostname==='www.cancer.fr'));
+ console.log(JSON.stringify({test:'inca-direct',source:inca.cards_used[0].url}));
+ await sleep(4000);const denyInca=await ask('Selon l’INCa, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denyInca.status,'abstain');assert(!denyInca.answer);
+ console.log(JSON.stringify({ok:true,revision,liveChecks:19,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,0 +1,26 @@
+name: Assistant V2 INCa preflight
+on:
+  push:
+    branches: [tech/assistant-v2-inca-20261230]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check assistant-v2/cloudflare-worker-public.js
+          node --check maca-assistant-v2-unified.js
+          node scripts/test-assistant-v2-grounding.js
+          node scripts/test-assistant-v2-has-live.js
+          node scripts/test-assistant-v2-institutions.js
+          node scripts/test-assistant-v2-inca.js --live
+      - name: Verify real model on live INCa
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/test-assistant-v2-inca.js --model
