@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 482,
+  "count": 485,
   "overdue": 212,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -5586,22 +5586,6 @@
       "review": null
     },
     {
-      "id": "diabete-alcool",
-      "title": "Peut-on boire de l’alcool lorsqu’on a un diabète ?",
-      "category": "Santé au quotidien",
-      "revision": "db0430927c4ad4b6274b55ba2725515bb214086a70bce7dea0cd7ee51c76f720",
-      "historicalDate": "2026-10-02",
-      "deadline": "2027-01-02",
-      "sensitive": false,
-      "sourceCount": 3,
-      "flags": [],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "MISSING_REVIEW"
-      ],
-      "review": null
-    },
-    {
       "id": "diabete-restaurant-repas-amis",
       "title": "Diabète : comment gérer un restaurant ou un repas chez des amis sans tout calculer ?",
       "category": "Santé au quotidien",
@@ -8744,6 +8728,70 @@
       "deadline": "2027-03-27",
       "sensitive": false,
       "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "alcool-cafe-elimination",
+      "title": "Le café accélère-t-il l’élimination de l’alcool ?",
+      "category": "Santé au quotidien",
+      "revision": "91606a8033e730eb4515038a4f595ddfe7936419fc06edd8434821e7a2b095a5",
+      "historicalDate": "2026-12-30",
+      "deadline": "2027-03-29",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "jeune-intermittent-efficacite",
+      "title": "Le jeûne intermittent est-il réellement efficace ?",
+      "category": "Santé au quotidien",
+      "revision": "ceb984a324c658cf35d6de331f2787f4e652b36e0ad155023cca726bee64b023",
+      "historicalDate": "2026-12-30",
+      "deadline": "2027-03-29",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "diabete-alcool",
+      "title": "Diabète et alcool : pourquoi une hypoglycémie peut-elle survenir ?",
+      "category": "Santé au quotidien",
+      "revision": "1cfd791f6cd6e401f5d8d7f0e7c44a8d4e13dc6032eb44bf404987ccefebd2cc",
+      "historicalDate": "2026-12-30",
+      "deadline": "2027-03-29",
+      "sensitive": false,
+      "sourceCount": 4,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "un-mois-sans-alcool",
+      "title": "Un mois sans alcool : quels bénéfices peut-on attendre ?",
+      "category": "Prévention & dépistage",
+      "revision": "995d311b54668e9eae5432e3485ebb2a067a97b43005ad5b78acefa50631f1ba",
+      "historicalDate": "2026-12-30",
+      "deadline": "2027-03-29",
+      "sensitive": false,
+      "sourceCount": 4,
       "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
