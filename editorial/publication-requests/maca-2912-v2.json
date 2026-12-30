@@ -1,0 +1,384 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "maca-2912-v2",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "alcool-cafe-elimination",
+          "category": "Santé au quotidien",
+          "title": "Le café accélère-t-il l’élimination de l’alcool ?",
+          "keywords": "alcool café caféine élimination alcoolémie dégriser conduite foie",
+          "answer": "Non. Le café peut diminuer la sensation de somnolence, mais ne fait pas baisser plus rapidement l’alcoolémie. Il ne rend pas les réflexes normaux et ne permet pas de reprendre le volant en sécurité.",
+          "detail": "Comment l’organisme élimine-t-il l’alcool ?\n\nL’alcool passe dans le sang à travers le tube digestif. Il est ensuite principalement transformé par le foie. Sa vitesse d’élimination varie d’une personne à l’autre ; elle ne peut pas être accélérée de façon fiable par une boisson ou une activité.\n\nPourquoi le café donne-t-il l’impression de dégriser ?\n\nLa caféine est un stimulant. On peut se sentir plus éveillé sans que les capacités de jugement, la coordination ou les réflexes altérés par l’alcool soient rétablis. Cette impression peut conduire à sous-estimer son intoxication.\n\nEt l’eau, une douche froide ou le sommeil ?\n\nL’eau peut contribuer à l’hydratation, mais n’accélère pas la disparition de l’alcool dans le sang. Ni une douche froide ni le sommeil ne permettent de dégriser plus vite. Une alcoolémie résiduelle reste possible le lendemain d’une soirée.\n\nSi vous avez bu, prévoyez un moyen de transport sans conduite. Ne vous fiez pas à vos sensations pour décider si vous pouvez conduire.",
+          "watch": "Une personne qui ne répond plus, présente une respiration anormale ou est impossible à réveiller peut être gravement intoxiquée. Appelez immédiatement le 15 ou le 112. Si elle est inconsciente et respire normalement, placez-la sur le côté, surveillez sa respiration et suivez les consignes des secours. Ne lui faites rien boire.",
+          "sources": [
+            {
+              "label": "Assurance Maladie — Alcool : définition et repères de consommation",
+              "url": "https://www.ameli.fr/node/1300"
+            },
+            {
+              "label": "CDC — Effects of Mixing Alcohol and Caffeine",
+              "url": "https://www.cdc.gov/alcohol/about-alcohol-use/alcohol-caffeine.html"
+            },
+            {
+              "label": "Assurance Maladie — Binge drinking : reconnaître et agir",
+              "url": "https://www.ameli.fr/assure/sante/themes/alcool-sante/binge-drinking"
+            },
+            {
+              "label": "Service Public — Alcool au volant",
+              "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2881"
+            }
+          ],
+          "nextAuditAt": "2027-03-29",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "jeune-intermittent-efficacite",
+          "category": "Santé au quotidien",
+          "title": "Le jeûne intermittent est-il réellement efficace ?",
+          "keywords": "jeûne intermittent alimentation horaires efficacité études Cochrane BMJ hypoglycémie",
+          "answer": "Le jeûne intermittent a été étudié chez des adultes, notamment en situation de surpoids ou d’obésité. Les résultats disponibles ne démontrent pas un avantage important et durable par rapport à une prise en charge nutritionnelle classique. Il n’est ni indispensable pour être en bonne santé, ni adapté à tout le monde.",
+          "detail": "De quoi parle-t-on ?\n\nLe terme désigne différentes pratiques alternant des périodes où l’on mange et d’autres où les apports alimentaires sont interrompus ou réduits. Ces pratiques ne sont pas toutes équivalentes et les études ne portent pas sur les mêmes populations.\n\nQue montrent les études ?\n\nUne méta-analyse publiée dans le BMJ en 2025 a regroupé 99 essais randomisés. Les effets sur le poids et plusieurs paramètres cardiométaboliques étaient globalement comparables à ceux des stratégies nutritionnelles avec restriction énergétique continue.\n\nUne revue Cochrane publiée en 2026, portant sur 22 essais, conclut que la différence de poids et de qualité de vie par rapport aux conseils nutritionnels classiques est faible ou inexistante. Les données concernant les effets indésirables et les résultats à long terme restent limitées.\n\nExiste-t-il des risques ?\n\nDes sensations de faim, de fatigue, des vertiges ou des hypoglycémies peuvent survenir dans certaines situations. Une restriction des horaires alimentaires n’est pas à entreprendre chez les enfants et adolescents, pendant la grossesse ou l’allaitement, en cas de trouble du comportement alimentaire, de dénutrition ou de fragilité. Les personnes diabétiques, notamment sous insuline ou traitements exposant aux hypoglycémies, doivent demander un avis médical avant toute modification de leurs habitudes alimentaires.",
+          "watch": "Le jeûne intermittent n’est pas une cure détox et ne remplace aucun traitement. Des repas réguliers, suffisants et variés restent une approche adaptée à la santé. En cas de malaise ou de symptômes d’hypoglycémie, ne poursuivez pas un jeûne.",
+          "sources": [
+            {
+              "label": "BMJ — Intermittent fasting strategies and cardiometabolic risk factors, 2025;389:e082007",
+              "url": "https://www.bmj.com/content/389/bmj-2024-082007"
+            },
+            {
+              "label": "Cochrane — Intermittent fasting for adults with overweight or obesity, 2026",
+              "url": "https://www.cochrane.org/evidence/CD015610_intermittent-fasting-traditional-dietary-advice-or-no-treatment-which-works-better-help-adults"
+            },
+            {
+              "label": "NIH — To Fast or Not to Fast",
+              "url": "https://newsinhealth.nih.gov/2019/12/fast-or-not-fast"
+            },
+            {
+              "label": "Johns Hopkins Medicine — Intermittent Fasting: Is It for You?",
+              "url": "https://www.hopkinsmedicine.org/news/articles/2020/01/intermittent-fasting-is-it-for-you"
+            }
+          ],
+          "nextAuditAt": "2027-03-29",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "diabete-alcool",
+          "category": "Santé au quotidien",
+          "title": "Diabète et alcool : pourquoi une hypoglycémie peut-elle survenir ?",
+          "keywords": "diabète alcool vin bière hypoglycémie insuline sulfamides glinides foie glycémie resucrage hypoglycémie nocturne",
+          "answer": "L’alcool peut provoquer une baisse du glucose sanguin, parfois plusieurs heures après sa consommation. Le risque est particulièrement important chez les personnes traitées par insuline, sulfamides hypoglycémiants ou glinides, et lorsque l’alcool est consommé sans manger.",
+          "detail": "Pourquoi l’alcool peut-il faire baisser la glycémie ?\n\nEntre les repas et pendant la nuit, le foie participe au maintien de la glycémie en fournissant du glucose au sang. Le métabolisme de l’alcool freine notamment la fabrication hépatique de glucose (néoglucogenèse). Si un traitement continue de faire baisser la glycémie, le foie peut moins bien compenser cette baisse.\n\nQuels sont les facteurs aggravants ?\n\nLe risque peut se prolonger après la fin de la consommation, notamment pendant la nuit. L’absence de repas, un effort inhabituel ou certaines maladies peuvent augmenter ce risque. Une boisson alcoolisée contenant du sucre peut faire monter initialement la glycémie, sans empêcher une hypoglycémie ultérieure.\n\nComment reconnaître une hypoglycémie ?\n\nSueurs, tremblements, faim, palpitations, difficultés à parler, confusion ou somnolence sont des signes possibles. Certains ressemblent à ceux de l’ivresse. Il ne faut donc pas conclure automatiquement à une simple alcoolisation.\n\nQue faire en cas d’hypoglycémie ?\n\nSi vous avez un diabète et pouvez avaler normalement, contrôlez votre glycémie si possible sans retarder le traitement. Pour une glycémie inférieure à 0,70 g/L, prenez l’équivalent de 15 g de sucre rapidement assimilable, reposez-vous, puis contrôlez de nouveau après 15 minutes. Si elle reste basse, renouvelez le resucrage suivant les consignes de votre équipe soignante. En cas de doute, de symptômes persistants ou de récidive, demandez un avis médical sans attendre.\n\nComment réduire les risques ?\n\nNe buvez pas à jeun et ne supprimez pas un repas pour compenser une consommation d’alcool. Si vous êtes exposé aux hypoglycémies, gardez de quoi vous resucrer, informez votre entourage et respectez les consignes de surveillance de votre équipe soignante. Ne modifiez pas seul votre traitement.\n\nL’alcool comporte également des risques de cancers, de maladies hépatiques et cardiovasculaires, d’accidents et de dépendance. Certaines situations justifient une abstention, notamment la grossesse, certaines maladies ou interactions médicamenteuses et les antécédents de dépendance. Aucun alcool n’est recommandé comme traitement du diabète.",
+          "watch": "En cas de perte de connaissance, de convulsions, de confusion importante ou d’impossibilité d’avaler, appelez le 15 ou le 112. Ne donnez rien par la bouche. Suivez le plan d’urgence établi avec l’équipe soignante, notamment concernant l’utilisation du glucagon s’il a été prescrit.",
+          "sources": [
+            {
+              "label": "Fédération Française des Diabétiques — Alcool et diabète",
+              "url": "https://www.federationdesdiabetiques.org/federation/actualites/alcool-et-diabete"
+            },
+            {
+              "label": "Assurance Maladie — Diabète : hypoglycémie, hyperglycémie et acidocétose",
+              "url": "https://www.ameli.fr/assure/sante/themes/diabete-adulte/diabete-symptomes-evolution/acido-cetose-hypoglycemie-hyperglycemie"
+            },
+            {
+              "label": "Assurance Maladie — Alcool : définition et repères de consommation",
+              "url": "https://www.ameli.fr/node/1300"
+            },
+            {
+              "label": "Assurance Maladie — Maladies liées à l’alcool et alcoolodépendance",
+              "url": "https://www.ameli.fr/assure/sante/themes/alcool-sante/maladies-liees-alcool"
+            }
+          ],
+          "nextAuditAt": "2027-03-29",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "un-mois-sans-alcool",
+          "category": "Prévention & dépistage",
+          "title": "Un mois sans alcool : quels bénéfices peut-on attendre ?",
+          "keywords": "alcool mois sans alcool janvier dry january abstinence sommeil pression artérielle foie sevrage",
+          "answer": "Faire une pause dans sa consommation d’alcool peut être une occasion de mieux observer ses habitudes et de réduire son exposition aux risques de l’alcool. Certains effets favorables sur la santé peuvent apparaître en quelques semaines, mais ils varient selon les personnes.",
+          "detail": "Qu’est-ce qui peut changer en un mois ?\n\nCertaines personnes rapportent un meilleur sommeil ou davantage de bien-être. Une étude observationnelle publiée en 2018 a relevé, chez des adultes consommant régulièrement de l’alcool et ayant choisi une pause d’un mois, une amélioration de plusieurs paramètres, dont la pression artérielle et l’insulinorésistance. L’étude excluait les personnes dépendantes ou présentant une maladie hépatique connue.\n\nCes résultats ne permettent pas de promettre les mêmes effets à chacun, ni de conclure qu’un mois suffit à guérir une maladie du foie ou à annuler les risques accumulés.\n\nÀ quoi sert le défi d’un mois sans alcool ?\n\nIl permet de faire le point sur les circonstances dans lesquelles on boit, les habitudes sociales et la facilité ou la difficulté à refuser un verre. Il peut aussi aider à envisager une réduction durable de la consommation, sans culpabilisation.\n\nPeut-on arrêter brutalement ?\n\nPas toujours. En cas de consommation importante et régulière, de besoin de boire pour éviter des tremblements ou un malaise, ou d’antécédent de sevrage difficile, parlez à un médecin avant d’arrêter. Une dépendance à l’alcool peut nécessiter un sevrage médicalement accompagné.",
+          "watch": "Après une réduction ou un arrêt de l’alcool, des hallucinations, des convulsions ou une confusion marquée peuvent signaler un sevrage grave : appelez le 15 ou le 112. En cas de tremblements, de sueurs ou d’anxiété inhabituelle, sollicitez rapidement un avis médical.",
+          "sources": [
+            {
+              "label": "Alcool Info Service — Mois sans alcool : offrez une pause santé à votre corps !",
+              "url": "https://www.alcool-info-service.fr/mois-sans-alcool-offrez-une-pause-sante-votre-corps"
+            },
+            {
+              "label": "Mehta et al. — Short-term abstinence from alcohol, BMJ Open 2018;8:e020673 (texte intégral)",
+              "url": "https://discovery.ucl.ac.uk/id/eprint/10048446/1/e020673.full.pdf"
+            },
+            {
+              "label": "Assurance Maladie — Arrêter sa consommation d’alcool en cas de dépendance",
+              "url": "https://www.ameli.fr/assure/sante/themes/alcool-sante/arreter-consommation-cas-dependance"
+            },
+            {
+              "label": "Assurance Maladie — Alcool : définition et repères de consommation",
+              "url": "https://www.ameli.fr/node/1300"
+            }
+          ],
+          "nextAuditAt": "2027-03-29",
+          "auditIntervalMonths": 3
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "jeune-intermittent-etat-connaissances",
+          "title": "Jeûne intermittent : que dit réellement la science en 2026 ?",
+          "answer": "Le jeûne intermittent fait régulièrement la une des médias. On lui attribue des effets sur le poids, la glycémie, le vieillissement ou encore la prévention des maladies. Que permettent réellement d’affirmer les études chez l’être humain ?",
+          "date": "2026-12-29",
+          "category": "Décryptage",
+          "theme": "Nutrition",
+          "keywords": [
+            "jeûne intermittent",
+            "nutrition",
+            "Cochrane",
+            "BMJ",
+            "glycémie",
+            "prévention"
+          ],
+          "url": "article-jeune-intermittent-etat-connaissances.html",
+          "format": "article",
+          "standalone": true,
+          "ficheId": "jeune-intermittent-efficacite",
+          "html": "<p>Le jeûne intermittent fait régulièrement la une des médias. On lui attribue des effets sur le poids, la glycémie, le vieillissement ou encore la prévention des maladies. Que permettent réellement d’affirmer les études chez l’être humain ?</p><h2>Une même appellation pour des pratiques différentes</h2><p>Les recherches regroupent plusieurs formes de jeûne intermittent, qui modifient les horaires des repas ou alternent des périodes d’apports réduits et d’alimentation habituelle. Les résultats d’une méthode ne sont donc pas automatiquement transposables à une autre.</p><h2>Ce que montre la grande synthèse du BMJ en 2025</h2><p>Cette revue avec méta-analyse en réseau a réuni 99 essais randomisés et 6 582 adultes. Dans l’ensemble, les effets constatés sur le poids et plusieurs facteurs de risque cardiométabolique étaient proches de ceux des stratégies de restriction énergétique continue.</p><p>Certaines différences modestes ont été observées entre les méthodes, surtout dans les essais de courte durée. La durée médiane des études n’était que de douze semaines. Cela limite les conclusions sur le maintien des effets et sur la sécurité à long terme.</p><h2>Une revue Cochrane publiée en 2026 tempère les promesses</h2><p>Cette revue a analysé 22 essais incluant 1 995 adultes en situation de surpoids ou d’obésité. Par rapport aux conseils nutritionnels traditionnels, le jeûne intermittent pourrait ne produire que peu ou pas de différence sur le poids ou la qualité de vie. Les données relatives aux effets indésirables restent incertaines.</p><p>Ces deux synthèses ne démontrent pas de supériorité clinique durable du jeûne intermittent.</p><h2>Autophagie, longévité et prévention : des hypothèses à ne pas confondre avec des résultats cliniques</h2><p>Les travaux expérimentaux sur les mécanismes biologiques liés au jeûne sont intéressants. Ils ne permettent toutefois pas d’affirmer qu’un jeûne intermittent chez l’être humain prolonge la vie, prévient les cancers ou protège des infarctus. Des changements de marqueurs biologiques ne constituent pas une preuve de réduction de ces événements.</p><h2>Qui doit être particulièrement prudent ?</h2><p>Le jeûne intermittent n’est pas adapté aux enfants et adolescents, aux femmes enceintes ou allaitantes, aux personnes dénutries ou fragiles, ni aux personnes présentant des troubles du comportement alimentaire. Un diabète traité par insuline ou par un médicament exposant aux hypoglycémies impose un avis médical préalable.</p><h2>L’avis MACASANTÉ</h2><p>Il n’est pas nécessaire de jeûner pour prendre soin de sa santé. Une alimentation suffisante, variée et adaptée, un sommeil régulier et une activité physique compatible avec son état de santé restent des repères importants. La recherche d’un bénéfice médical doit s’inscrire dans une démarche personnalisée, sans restriction imposée ni promesse de guérison.</p><h2>À lire aussi</h2><p><a href=\"fiches-seo/jeune-intermittent-efficacite.html\">Le jeûne intermittent est-il réellement efficace ?</a></p><h2>Sources</h2><ul><li><a href=\"https://www.bmj.com/content/389/bmj-2024-082007\">BMJ — Intermittent fasting strategies and cardiometabolic risk factors, 2025;389:e082007</a></li><li><a href=\"https://www.cochrane.org/evidence/CD015610_intermittent-fasting-traditional-dietary-advice-or-no-treatment-which-works-better-help-adults\">Cochrane — Intermittent fasting for adults with overweight or obesity, 2026</a></li><li><a href=\"https://newsinhealth.nih.gov/2019/12/fast-or-not-fast\">NIH — To Fast or Not to Fast</a></li><li><a href=\"https://www.hopkinsmedicine.org/news/articles/2020/01/intermittent-fasting-is-it-for-you\">Johns Hopkins Medicine — Intermittent Fasting: Is It for You?</a></li></ul>",
+          "sources": [
+            {
+              "label": "BMJ — Intermittent fasting strategies and cardiometabolic risk factors, 2025;389:e082007",
+              "url": "https://www.bmj.com/content/389/bmj-2024-082007"
+            },
+            {
+              "label": "Cochrane — Intermittent fasting for adults with overweight or obesity, 2026",
+              "url": "https://www.cochrane.org/evidence/CD015610_intermittent-fasting-traditional-dietary-advice-or-no-treatment-which-works-better-help-adults"
+            },
+            {
+              "label": "NIH — To Fast or Not to Fast",
+              "url": "https://newsinhealth.nih.gov/2019/12/fast-or-not-fast"
+            },
+            {
+              "label": "Johns Hopkins Medicine — Intermittent Fasting: Is It for You?",
+              "url": "https://www.hopkinsmedicine.org/news/articles/2020/01/intermittent-fasting-is-it-for-you"
+            }
+          ],
+          "nextAuditAt": "2027-03-29"
+        }
+      },
+      {
+        "kind": "magazine",
+        "body": {
+          "id": "alcool-coeur-digestion-sommeil",
+          "title": "Cinq idées reçues sur l’alcool : ce que dit la médecine",
+          "date": "2026-12-22",
+          "category": "Décryptage",
+          "theme": "Prévention & dépistage",
+          "keywords": [
+            "alcool",
+            "vin",
+            "reflux",
+            "palpitations",
+            "sommeil",
+            "café",
+            "hypoglycémie"
+          ],
+          "answer": "Un verre de vin pour protéger le cœur, un digestif pour l’estomac, un café pour dégriser : ces idées sont très répandues. Pourtant, la sensation de bien-être ou d’éveil ne correspond pas nécessairement à un bénéfice médical.",
+          "url": "mag-alcool-coeur-digestion-sommeil.html",
+          "format": "article",
+          "standalone": true,
+          "html": "<p>Un verre de vin pour protéger le cœur, un digestif pour l’estomac, un café pour dégriser : ces idées sont très répandues. Pourtant, la sensation de bien-être ou d’éveil ne correspond pas nécessairement à un bénéfice médical.</p><h2>1. « Le vin rouge protège les artères »</h2><p>Les polyphénols du vin sont étudiés depuis longtemps, mais les associations observées chez certains consommateurs modérés ne prouvent pas que l’alcool protège le cœur. Le vin ne doit pas être recommandé en prévention cardiovasculaire. L’alcool peut favoriser l’hypertension, certains cancers et des troubles du rythme, notamment la fibrillation atriale.</p><p>Des palpitations persistantes ou un pouls irrégulier méritent une évaluation médicale. Si elles s’accompagnent d’un malaise important, d’une douleur thoracique ou d’un essoufflement, appelez le 15 ou le 112.</p><h2>2. « Un digestif aide à digérer »</h2><p>Une sensation de chaleur ou de détente ne prouve pas une meilleure digestion. L’alcool peut aggraver le reflux gastro-œsophagien et perturber le fonctionnement digestif. Rester en position verticale après le repas peut être préférable lorsque l’on souffre de reflux.</p><h2>3. « Un verre d’alcool aide à mieux dormir »</h2><p>Une revue systématique de 27 études publiée en 2025 montre que l’alcool perturbe le sommeil paradoxal, même à faible dose. Une consommation importante peut raccourcir le délai d’endormissement, tout en accentuant ces perturbations. S’endormir plus vite ne signifie donc pas mieux dormir.</p><h2>4. « Un café fait dégriser »</h2><p>La caféine peut donner une impression d’éveil, mais elle ne fait pas éliminer plus rapidement l’alcool du sang. La coordination et le jugement peuvent rester altérés, même si la personne se sent moins fatiguée. Le café ne rend jamais la conduite plus sûre après avoir bu.</p><h2>5. « Une boisson alcoolisée sucrée protège de l’hypoglycémie »</h2><p>Les sucres contenus dans certains cocktails peuvent augmenter temporairement la glycémie. Mais l’alcool freine la production hépatique de glucose et peut favoriser une hypoglycémie retardée, notamment chez les personnes sous insuline ou médicaments hypoglycémiants. Le sucre de la boisson n’empêche pas ce risque.</p><h2>L’avis MACASANTÉ</h2><p>Les repères français de réduction des risques chez l’adulte sont de ne pas dépasser dix verres standard par semaine ni deux par jour, avec des jours sans alcool. Ce sont des plafonds, et non des objectifs ou une garantie d’absence de risque. Moins on consomme d’alcool, moins on est exposé à ses risques.</p><p>Il n’y a aucune raison médicale d’inciter une personne abstinente à boire. En cas de dépendance possible, demandez un accompagnement médical avant un arrêt brutal.</p><h2>À lire aussi</h2><p><a href=\"fiches-seo/alcool-vin-arteres.html\">Le vin rouge protège-t-il vraiment les artères ?</a></p><p><a href=\"fiches-seo/alcool-cafe-elimination.html\">Le café accélère-t-il l’élimination de l’alcool ?</a></p><p><a href=\"fiches-seo/diabete-alcool.html\">Diabète et alcool : pourquoi une hypoglycémie peut-elle survenir ?</a></p><p><a href=\"fiches-seo/un-mois-sans-alcool.html\">Un mois sans alcool : quels bénéfices peut-on attendre ?</a></p><h2>Sources</h2><ul><li><a href=\"https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health\">OMS Europe — Aucun niveau de consommation d’alcool n’est sans danger pour notre santé</a></li><li><a href=\"https://www.ameli.fr/node/1300\">Assurance Maladie — Alcool : définition et repères de consommation</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements\">Assurance Maladie — Reflux gastro-œsophagien : diagnostic et traitements</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/fibrillation-auriculaire-atriale/definition-facteurs-favorisants\">Assurance Maladie — Fibrillation auriculaire : définition et facteurs favorisants</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/palpitations-cardiaques/bons-reflexes\">Assurance Maladie — Que faire en cas de palpitations cardiaques ?</a></li><li><a href=\"https://researchmgt.monash.edu/ws/portalfiles/portal/709777959/709777657-oa.pdf\">Gardiner et al. — The effect of alcohol on subsequent sleep in healthy adults, Sleep Medicine Reviews, 2025 (texte intégral)</a></li><li><a href=\"https://www.cdc.gov/alcohol/about-alcohol-use/alcohol-caffeine.html\">CDC — Effects of Mixing Alcohol and Caffeine</a></li><li><a href=\"https://www.federationdesdiabetiques.org/federation/actualites/alcool-et-diabete\">Fédération Française des Diabétiques — Alcool et diabète</a></li><li><a href=\"https://www.ameli.fr/assure/sante/themes/alcool-sante/arreter-consommation-cas-dependance\">Assurance Maladie — Arrêter sa consommation d’alcool en cas de dépendance</a></li></ul>",
+          "sources": [
+            {
+              "label": "OMS Europe — Aucun niveau de consommation d’alcool n’est sans danger pour notre santé",
+              "url": "https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health"
+            },
+            {
+              "label": "Assurance Maladie — Alcool : définition et repères de consommation",
+              "url": "https://www.ameli.fr/node/1300"
+            },
+            {
+              "label": "Assurance Maladie — Reflux gastro-œsophagien : diagnostic et traitements",
+              "url": "https://www.ameli.fr/assure/sante/themes/rgo-adulte/diagnostic-traitements"
+            },
+            {
+              "label": "Assurance Maladie — Fibrillation auriculaire : définition et facteurs favorisants",
+              "url": "https://www.ameli.fr/assure/sante/themes/fibrillation-auriculaire-atriale/definition-facteurs-favorisants"
+            },
+            {
+              "label": "Assurance Maladie — Que faire en cas de palpitations cardiaques ?",
+              "url": "https://www.ameli.fr/assure/sante/themes/palpitations-cardiaques/bons-reflexes"
+            },
+            {
+              "label": "Gardiner et al. — The effect of alcohol on subsequent sleep in healthy adults, Sleep Medicine Reviews, 2025 (texte intégral)",
+              "url": "https://researchmgt.monash.edu/ws/portalfiles/portal/709777959/709777657-oa.pdf"
+            },
+            {
+              "label": "CDC — Effects of Mixing Alcohol and Caffeine",
+              "url": "https://www.cdc.gov/alcohol/about-alcohol-use/alcohol-caffeine.html"
+            },
+            {
+              "label": "Fédération Française des Diabétiques — Alcool et diabète",
+              "url": "https://www.federationdesdiabetiques.org/federation/actualites/alcool-et-diabete"
+            },
+            {
+              "label": "Assurance Maladie — Arrêter sa consommation d’alcool en cas de dépendance",
+              "url": "https://www.ameli.fr/assure/sante/themes/alcool-sante/arreter-consommation-cas-dependance"
+            }
+          ],
+          "seoTitle": "Cinq idées reçues sur l’alcool : ce que dit la médecine",
+          "updatedAt": "2026-12-29",
+          "nextAuditAt": "2027-03-29"
+        },
+        "baseVersion": "b7625d507c03afd650710ae6199b40c0490f864a0109840fd7048b7e67efdac7"
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "a1155b722ead2c413e012ad7471522d34ef3578d711f4c3706dc7d71aef9e378",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2026-12-30T07:21:26.910Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2026-12-30T07:21:27.039Z",
+      "approval": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-30T08:21:13+01:00",
+        "action": "je valide et publie",
+        "snapshotHash": "a1155b722ead2c413e012ad7471522d34ef3578d711f4c3706dc7d71aef9e378",
+        "evidence": "Je valide et publie les six textes complets et sourcés du dossier MACA-2912 V2, Dr Romain BEDDOK. Publier le snapshot archivé a1155b722ead2c413e012ad7471522d34ef3578d711f4c3706dc7d71aef9e378 dans mim-health/reperes-sante, branche feat/v0-magazine, sans réécriture, effectuer le commit et vérifier la publication et la synchronisation de l’assistant. Aucun contenu social."
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "alcool-cafe-elimination",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "a0aeef227827b05b63d6076968bac97d9d6845d52d1551cb52085f66fcdef2b4",
+          "url": "fiches-seo/alcool-cafe-elimination.html",
+          "version": "edeeab7d48fe9045516a65537286f673a4ccf6e9202f06958ccd192d1e7354db"
+        },
+        {
+          "kind": "fiche",
+          "id": "jeune-intermittent-efficacite",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "6c04538f43900da135e94e03fec87fd7fcdd4b8d1768694b5d060abaf1604867",
+          "url": "fiches-seo/jeune-intermittent-efficacite.html",
+          "version": "0de2bc93e10d44a230ec86eac35ba375e08513063c2d6c74c5f225b99597b154"
+        },
+        {
+          "kind": "fiche",
+          "id": "diabete-alcool",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "3904e86b533ae8b124c91b126862388a2a8191c1591aca57b64eabb3d1fc3a4d",
+          "url": "fiches-seo/diabete-alcool.html",
+          "version": "aac17a0ee2a574d7b5c96996dcabd4e95bda5a3febd9c1f6da6acae2049bdd9a"
+        },
+        {
+          "kind": "fiche",
+          "id": "un-mois-sans-alcool",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "90684405506aaf6f116cc70def89ed1aa033dac3af22b12f95acc767c11bd51b",
+          "url": "fiches-seo/un-mois-sans-alcool.html",
+          "version": "0c8ee97a8ac9cc0107599545e360384daaf3649fd89a724c72cc943842d5e9d6"
+        },
+        {
+          "kind": "magazine",
+          "id": "jeune-intermittent-etat-connaissances",
+          "assistantPolicy": null,
+          "ficheId": "jeune-intermittent-efficacite",
+          "textHash": null,
+          "url": "article-jeune-intermittent-etat-connaissances.html",
+          "version": "8802a29c53a35d9c951159190d0e46d51c8b3c13d77076dff8c7622f937a8337"
+        },
+        {
+          "kind": "magazine",
+          "id": "alcool-coeur-digestion-sommeil",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": null,
+          "url": "mag-alcool-coeur-digestion-sommeil.html",
+          "version": "276251c403087b39cb17ebe1f0e02a80adb292e99605e2b3463472851eb23be8"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2026-12-30T08:21:13+01:00",
+    "action": "je valide et publie",
+    "snapshotHash": "a1155b722ead2c413e012ad7471522d34ef3578d711f4c3706dc7d71aef9e378",
+    "evidence": "Je valide et publie les six textes complets et sourcés du dossier MACA-2912 V2, Dr Romain BEDDOK. Publier le snapshot archivé a1155b722ead2c413e012ad7471522d34ef3578d711f4c3706dc7d71aef9e378 dans mim-health/reperes-sante, branche feat/v0-magazine, sans réécriture, effectuer le commit et vérifier la publication et la synchronisation de l’assistant. Aucun contenu social."
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "alcool-cafe-elimination",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "a0aeef227827b05b63d6076968bac97d9d6845d52d1551cb52085f66fcdef2b4",
+      "url": "fiches-seo/alcool-cafe-elimination.html",
+      "version": "edeeab7d48fe9045516a65537286f673a4ccf6e9202f06958ccd192d1e7354db"
+    },
+    {
+      "kind": "fiche",
+      "id": "jeune-intermittent-efficacite",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "6c04538f43900da135e94e03fec87fd7fcdd4b8d1768694b5d060abaf1604867",
+      "url": "fiches-seo/jeune-intermittent-efficacite.html",
+      "version": "0de2bc93e10d44a230ec86eac35ba375e08513063c2d6c74c5f225b99597b154"
+    },
+    {
+      "kind": "fiche",
+      "id": "diabete-alcool",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "3904e86b533ae8b124c91b126862388a2a8191c1591aca57b64eabb3d1fc3a4d",
+      "url": "fiches-seo/diabete-alcool.html",
+      "version": "aac17a0ee2a574d7b5c96996dcabd4e95bda5a3febd9c1f6da6acae2049bdd9a"
+    },
+    {
+      "kind": "fiche",
+      "id": "un-mois-sans-alcool",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "90684405506aaf6f116cc70def89ed1aa033dac3af22b12f95acc767c11bd51b",
+      "url": "fiches-seo/un-mois-sans-alcool.html",
+      "version": "0c8ee97a8ac9cc0107599545e360384daaf3649fd89a724c72cc943842d5e9d6"
+    },
+    {
+      "kind": "magazine",
+      "id": "jeune-intermittent-etat-connaissances",
+      "assistantPolicy": null,
+      "ficheId": "jeune-intermittent-efficacite",
+      "textHash": null,
+      "url": "article-jeune-intermittent-etat-connaissances.html",
+      "version": "8802a29c53a35d9c951159190d0e46d51c8b3c13d77076dff8c7622f937a8337"
+    },
+    {
+      "kind": "magazine",
+      "id": "alcool-coeur-digestion-sommeil",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": null,
+      "url": "mag-alcool-coeur-digestion-sommeil.html",
+      "version": "276251c403087b39cb17ebe1f0e02a80adb292e99605e2b3463472851eb23be8"
+    }
+  ]
+}
