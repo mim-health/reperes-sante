@@ -7478,13 +7478,13 @@ window.MACA_MAGAZINE_ARTICLES=[
   {
     "id": "alcool-coeur-digestion-sommeil",
     "url": "mag-alcool-coeur-digestion-sommeil.html",
-    "title": "Un verre de vin pour le cœur, un digestif pour l’estomac : faut-il encore y croire ?",
+    "title": "Cinq idées reçues sur l’alcool : ce que dit la médecine",
     "format": "article",
     "category": "Décryptage",
     "theme": "Prévention & dépistage",
     "date": "2026-12-22",
     "status": "PUBLISHED",
-    "excerpt": "Le vin censé protéger les artères, le digestif censé aider l’estomac et le dernier verre pour mieux dormir ont en commun une réputation que les données scientifiques ne confirment pas.",
+    "excerpt": "Un verre de vin pour protéger le cœur, un digestif pour l’estomac, un café pour dégriser : ces idées sont très répandues. Pourtant, la sensation de bien-être ou d’éveil ne correspond pas nécessairement à un bénéfice médical.",
     "image": "",
     "imageAlt": "",
     "keywords": [
@@ -7492,11 +7492,13 @@ window.MACA_MAGAZINE_ARTICLES=[
       "vin",
       "reflux",
       "palpitations",
-      "sommeil"
+      "sommeil",
+      "café",
+      "hypoglycémie"
     ],
     "medicalStatus": "VALIDATED",
     "referenceFicheId": null,
-    "version": "b7625d507c03afd650710ae6199b40c0490f864a0109840fd7048b7e67efdac7"
+    "version": "276251c403087b39cb17ebe1f0e02a80adb292e99605e2b3463472851eb23be8"
   },
   {
     "id": "enlicitide-cholesterol-traitement-oral",
@@ -7641,5 +7643,29 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "objectif-ldl-cholesterol-individuel",
     "version": "361c0dc5f66a7c7fd30934cfb0a8aa896b4c9560a7697b7075f1d05f9aef7e31"
+  },
+  {
+    "id": "jeune-intermittent-etat-connaissances",
+    "url": "article-jeune-intermittent-etat-connaissances.html",
+    "title": "Jeûne intermittent : que dit réellement la science en 2026 ?",
+    "format": "article",
+    "category": "Décryptage",
+    "theme": "Nutrition",
+    "date": "2026-12-29",
+    "status": "PUBLISHED",
+    "excerpt": "Le jeûne intermittent fait régulièrement la une des médias. On lui attribue des effets sur le poids, la glycémie, le vieillissement ou encore la prévention des maladies. Que permettent réellement d’affirmer les études chez l’être humain ?",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "jeûne intermittent",
+      "nutrition",
+      "Cochrane",
+      "BMJ",
+      "glycémie",
+      "prévention"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "jeune-intermittent-efficacite",
+    "version": "8802a29c53a35d9c951159190d0e46d51c8b3c13d77076dff8c7622f937a8337"
   }
 ];
