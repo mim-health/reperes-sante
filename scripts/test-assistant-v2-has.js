@@ -13,7 +13,7 @@ let requests=[],bad=false,real=false;
 ctx.fetch=async (url,o={})=>{
  requests.push(url);
  assert(!url.includes('Pierre')&&!url.includes('Dupont'));
- assert(!url.includes('has-sante.fr'),'The worker must never contact HAS');
+ if(url.includes('has-sante.fr'))return new Response('',{status:403}); // simulate inaccessible public source; use dated fallback
  if(url.includes('latest.json'))return Response.json({version:'a'.repeat(64)});
  if(url.endsWith('corpus.json'))return Response.json({fingerprint:'a'.repeat(64),cardCount:1,cards:[{id:'maca',title:'Maca',content:{answer:'Information MACA.'}}]});
  if(url.endsWith('embeddings.index.json'))return Response.json({corpusFingerprint:'a'.repeat(64),cardCount:1,model:'test',dimensions:2,vectors:[{id:'maca',vector:[0,1]}]});
@@ -51,7 +51,7 @@ ctx.fetch=async (url,o={})=>{
  const answer=await ask(question);assert.equal(answer.status,'answer',JSON.stringify(answer));assert.equal(answer.meta.grounding,'supported');assert.equal(answer.cards_used[0].source_type,'has');assert.equal(answer.cards_used[0].url,first.url);assert.equal(answer.cards_used[0].date,first.publicationDate);assert.equal(answer.cards_used[0].retrieved_at,first.verifiedAt);assert.equal(answer.cards_used[0].review_due,first.reviewDue);assert(answer.scope_note.includes('extraits documentaires locaux'));assert(!answer.scope_note.includes('Extrait Ameli'));
  bad=true;assert.equal((await ask(question)).status,'abstain');bad=false;
  requests=[];assert.equal((await ask('HAS : syndrome fictif Zeflorium ?')).status,'abstain');assert(!requests.some(url=>url.includes('has-sante.fr')));
- console.log(JSON.stringify({ok:true,library:ctx.MACA_HAS_LIBRARY.version,documents:docs.length,strictDomains:true,noHasNetwork:true,expiry:true,groundingRejection:true,unsupportedAbstention:true}));
+ console.log(JSON.stringify({ok:true,library:ctx.MACA_HAS_LIBRARY.version,documents:docs.length,strictDomains:true,blockedHasFallback:true,expiry:true,groundingRejection:true,unsupportedAbstention:true}));
  if(process.argv.includes('--model')){
   assert(process.env.OPENAI_API_KEY,'OPENAI_API_KEY required for real model preflight');
   real=true;

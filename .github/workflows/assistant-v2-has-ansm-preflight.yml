@@ -1,0 +1,30 @@
+name: Assistant V2 P0 HAS ANSM preflight
+on:
+  push:
+    branches: [tech/assistant-v2-has-ansm-20261230]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify contracts and access
+        run: |
+          node --check assistant-v2/cloudflare-worker-public.js
+          node --check maca-assistant-v2-unified.js
+          node scripts/test-assistant-v2-grounding.js
+          node scripts/test-assistant-v2-ars.js
+          node scripts/test-assistant-v2-institutions.js --live --ci
+          node scripts/test-assistant-v2-has.js
+          node scripts/test-assistant-v2-has-live.js --live
+          node scripts/test-assistant-v2-beh.js
+          node scripts/test-assistant-v2-ministry.js
+      - name: Verify real model on existing fallback
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/test-assistant-v2-has.js --model
