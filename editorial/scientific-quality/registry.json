@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "asOf": "2026-12-30",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
-  "count": 485,
+  "count": 489,
   "overdue": 212,
   "scientificallyRevalidated": 0,
   "queue": [
@@ -8793,6 +8793,78 @@
       "sensitive": false,
       "sourceCount": 4,
       "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "berberine-medicaments",
+      "title": "La berbérine est-elle une alternative naturelle aux médicaments ?",
+      "category": "Santé au quotidien",
+      "revision": "be3e5dbed98fadd53c16429ec6eaf8cb305ab987841173da5f1cc5af4d17b0c4",
+      "historicalDate": "2026-12-30",
+      "deadline": "2027-03-30",
+      "sensitive": true,
+      "sourceCount": 1,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "curcuma-toxicite-hepatique",
+      "title": "Les compléments alimentaires au curcuma peuvent-ils abîmer le foie ?",
+      "category": "Digestion & urinaire",
+      "revision": "a07dcfce2029d59392bfd3d4d81a4dc0a7887311eca47f592bd4f35a3ad8fd83",
+      "historicalDate": "2026-12-30",
+      "deadline": "2027-03-30",
+      "sensitive": false,
+      "sourceCount": 1,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "millepertuis-interactions-medicaments",
+      "title": "Le millepertuis peut-il diminuer l'efficacité de vos médicaments ?",
+      "category": "Santé au quotidien",
+      "revision": "e1f6d078b9110681c18c22f5cd5452959bfbd0f0acb99a12494d9ccdd6e761fa",
+      "historicalDate": "2026-12-30",
+      "deadline": "2027-03-30",
+      "sensitive": true,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "tisanes-detox",
+      "title": "Les tisanes détox permettent-elles d'éliminer les toxines ?",
+      "category": "Digestion & urinaire",
+      "revision": "f013987f1cab39d5a733c36fc62d9acda3613e1ebd31401a59c39894be971a98",
+      "historicalDate": "2026-12-30",
+      "deadline": "2027-03-30",
+      "sensitive": false,
+      "sourceCount": 2,
+      "flags": [
+        "REVIEW_SOURCE_DIVERSITY"
+      ],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
