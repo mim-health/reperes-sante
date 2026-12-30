@@ -36,3 +36,15 @@ assert.equal(q.build([{...base,sources:[ameli],sourceIds:['b'],url:has.url}],{},
 assert.equal(q.build([{...base,sources:[ameli,ameli]}],{},'2026-11-25').entries[0].sourceCount,1);
 assert.equal(q.build([{...base,source:'reference without URL'}],{},'2026-11-25').entries[0].sourceCount,0);
 console.log('PASS source count: direct, registry, fallback, distinct URL, revision binding and no medical approval.');
+
+// Distinguish overdue dates from unknown dates and reject impossible dates.
+assert.equal(q.date('2026-02-30'),null);
+assert.equal(q.date('31/04/2026'),null);
+assert.equal(q.due('2026-02-30'),null);
+const deadlineCases=q.build([{...base,id:'late',nextAuditAt:'2026-12-29'},{...base,id:'invalid',nextAuditAt:'2026-02-30'},{...base,id:'future',nextAuditAt:'2027-01-01'}],{},'2026-12-30');
+assert.deepEqual(deadlineCases.deadlineStats,{overdue:1,missingDeadline:1,dueOrMissing:2,deadlineCoveragePct:33.3});
+assert.equal(deadlineCases.overdue,2); // legacy combined field retained for existing consumers
+assert.equal(q.dashboard(deadlineCases).dueOrMissing,2);
+assert(q.report(q.dashboard(deadlineCases)).includes('Échéances à jour (%)'));
+assert.equal(q.deadlineStats([],'2026-12-30').deadlineCoveragePct,null);
+console.log('PASS deadline accounting: explicit combined count, valid dates, coverage and legacy compatibility.');

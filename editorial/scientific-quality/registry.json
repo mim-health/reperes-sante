@@ -4,6 +4,12 @@
   "criteriaVersion": "A01-A12-V2-2026-11-25",
   "count": 489,
   "overdue": 212,
+  "deadlineStats": {
+    "overdue": 178,
+    "missingDeadline": 34,
+    "dueOrMissing": 212,
+    "deadlineCoveragePct": 56.6
+  },
   "scientificallyRevalidated": 0,
   "queue": [
     "antibiotiques",

@@ -4,6 +4,8 @@
   "total": 489,
   "overdue": 178,
   "missingDeadline": 34,
+  "dueOrMissing": 212,
+  "deadlineCoveragePct": 56.6,
   "sensitive": 130,
   "sensitiveOpen": 130,
   "counts": {
