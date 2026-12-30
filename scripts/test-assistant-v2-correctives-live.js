@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-29-ministry-live2';
+const revision='2026-12-30-has-ansm-live1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -28,8 +28,13 @@ async function ask(question){
  await sleep(4000);
  const has=await ask('Selon la HAS, quelle place occupe l’activité physique dans la prise en charge de la lombalgie commune ?');
  assert.equal(has.status,'answer',JSON.stringify(has));assert.equal(has.meta.grounding,'supported');
- assert(has.cards_used.length&&has.cards_used.every(c=>c.source_type==='has'&&['has-sante.fr','www.has-sante.fr'].includes(new URL(c.url).hostname)&&c.date&&c.cached===true&&c.retrieved_at&&c.review_due));
+ assert(has.cards_used.length&&has.cards_used.every(c=>c.source_type==='has'&&['has-sante.fr','www.has-sante.fr'].includes(new URL(c.url).hostname)&&c.date&&c.retrieved_at&&(!c.cached||c.review_due)));
  console.log(JSON.stringify({test:'has-only',sources:has.cards_used.map(c=>c.url)}));
+ await sleep(4000);
+ const hasLive=await ask('Selon la HAS, à quoi sert le guide du parcours de soins de la maladie rénale chronique de l’adulte ?');
+ assert.equal(hasLive.status,'answer',JSON.stringify(hasLive));assert.equal(hasLive.meta.grounding,'supported');
+ assert(hasLive.cards_used.length&&hasLive.cards_used.every(c=>c.source_type==='has'&&c.id==='has-live-p_3288950'&&c.cached===false&&c.date&&c.retrieved_at));
+ console.log(JSON.stringify({test:'has-direct-new-theme',source:hasLive.cards_used[0].url}));
  await sleep(4000);
  const bdpm=await ask('Selon la BDPM, quelle est la composition du Doliprane 500 mg, comprimé ?');
  assert.equal(bdpm.status,'answer',JSON.stringify(bdpm));assert.equal(bdpm.meta.source,'bdpm');assert.equal(bdpm.meta.grounding,'supported');
@@ -48,5 +53,5 @@ async function ask(question){
  assert.equal(ministry.status,'answer',JSON.stringify(ministry));assert.equal(ministry.meta.source,'ministry');assert.equal(ministry.meta.grounding,'supported');assert(ministry.cards_used.every(c=>c.source_type==='ministry'&&['sante.gouv.fr','www.sante.gouv.fr'].includes(new URL(c.url).hostname)&&c.date&&c.retrieved_at));for(const [a,b] of [[18,25],[45,50],[60,65],[70,75]])assert(new RegExp('\\b'+a+'\\s*[-–—à]\\s*'+b+'\\b').test(ministry.answer),'Missing age range '+a+'-'+b);
  await sleep(4000);
  const denyMinistry=await ask('Selon sante.gouv.fr, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denyMinistry.status,'abstain');assert(!denyMinistry.answer);
- console.log(JSON.stringify({ok:true,revision,liveChecks:16,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
+ console.log(JSON.stringify({ok:true,revision,liveChecks:17,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
