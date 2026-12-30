@@ -4039,6 +4039,114 @@
         "contentHash": "0c8ee97a8ac9cc0107599545e360384daaf3649fd89a724c72cc943842d5e9d6",
         "snapshotHash": "a1155b722ead2c413e012ad7471522d34ef3578d711f4c3706dc7d71aef9e378"
       }
+    },
+    {
+      "id": "berberine-medicaments",
+      "title": "La berbérine est-elle une alternative naturelle aux médicaments ?",
+      "category": "Santé au quotidien",
+      "keywords": "berbérine compléments alimentaires médicaments cholestérol glycémie interactions diabète",
+      "answer": "La berbérine est une substance végétale qui peut agir sur la glycémie et le cholestérol. Cependant, son origine naturelle ne garantit ni son efficacité thérapeutique ni sa sécurité. Elle ne doit pas remplacer un traitement prescrit.",
+      "detail": "Pourquoi parle-t-on de la berbérine ?\n\nLa berbérine est présente dans plusieurs plantes. Elle est commercialisée sous forme de compléments alimentaires, notamment pour agir sur le métabolisme des sucres et des graisses.\n\nCertaines études suggèrent des effets sur des paramètres biologiques, mais cela ne suffit pas à démontrer une protection durable contre les complications du diabète ou les maladies cardiovasculaires.\n\nQuels sont les risques ?\n\nLa berbérine peut provoquer des troubles digestifs, une hypoglycémie ou une baisse de la pression artérielle. Elle peut également interagir avec des médicaments.\n\nL'Anses considère que les données disponibles ne permettent pas de garantir la sécurité d'emploi de ces compléments alimentaires.\n\nQui doit particulièrement l'éviter ?\n\nL'Anses déconseille ces compléments notamment aux enfants, aux adolescents, aux femmes enceintes ou allaitantes, ainsi qu'aux personnes diabétiques ou souffrant de certaines maladies hépatiques ou cardiaques.\n\nL'essentiel : ne remplacez pas une statine ou un traitement du diabète par de la berbérine sans avis médical.\n\nNiveau de preuve : expertise sanitaire et données pharmacologiques ; bénéfices cliniques à long terme insuffisamment établis.",
+      "sources": [
+        {
+          "label": "Anses — Utilisation de plantes à base de berbérine dans les compléments alimentaires, 25 novembre 2019",
+          "url": "https://www.anses.fr/fr/actualite/utilisation-plantes-base-berberine-complements-alimentaires"
+        }
+      ],
+      "nextAuditAt": "2027-03-30",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-30T08:35:19+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-3012 V1 — 30/12/2026 :\nF01 — Berbérine et médicaments : Validé\nF02 — Curcuma et toxicité hépatique : Validé\nF03 — Millepertuis et interactions : Validé\nF04 — Tisanes détox : Validé\nMAG01 — Quand les produits détox deviennent dangereux : Validé\nMAG02 — Cinq questions avant un complément alimentaire : Validé\nRS01 — Curcuma et foie : En attente\nRS02 — Berbérine : En attente\nRS03 — Millepertuis : En attente\nObservations : \nJe valide les textes exacts sélectionnés. Vérifier les doublons, archiver le snapshot et intégrer les textes médicaux validés sans réécriture dans mim-health/reperes-sante, branche feat/v0-magazine. Effectuer le commit et vérifier la publication et la synchronisation de l’assistant. Les scripts sociaux validés sont autorisés pour préparation, pas pour diffusion automatique.",
+        "contentHash": "a8589534b58930933e6cdfaf1bb8d11f5629e7d22788636effae9bd77e398e10",
+        "snapshotHash": "f4f1c39a8f9990343f4bb953f63921d3f2b1c457d5036de2ec6d4cd14acb1eee"
+      }
+    },
+    {
+      "id": "curcuma-toxicite-hepatique",
+      "title": "Les compléments alimentaires au curcuma peuvent-ils abîmer le foie ?",
+      "category": "Digestion & urinaire",
+      "keywords": "curcuma curcumine compléments alimentaires foie hépatite pipérine toxicité",
+      "answer": "Oui. Des atteintes hépatiques ont été signalées chez des consommateurs de compléments alimentaires contenant du curcuma ou de la curcumine. Il faut distinguer ces préparations concentrées du curcuma utilisé comme épice dans l'alimentation.",
+      "detail": "Pourquoi existe-t-il un risque ?\n\nLa curcumine est naturellement peu absorbée par l'organisme. Certains fabricants utilisent des formulations destinées à augmenter son absorption, notamment en l'associant à la pipérine.\n\nCes préparations peuvent modifier l'exposition de l'organisme à la curcumine et augmenter le risque d'effets indésirables.\n\nExiste-t-il des interactions médicamenteuses ?\n\nL'Anses appelle notamment à la prudence chez les personnes prenant des anticoagulants, des anticancéreux ou des immunosuppresseurs.\n\nLes personnes souffrant de maladies des voies biliaires doivent également éviter ces compléments.\n\nQuels signes doivent alerter ?\n\nUne coloration jaune de la peau ou des yeux, des urines foncées, des nausées persistantes ou une fatigue inhabituelle peuvent évoquer une atteinte hépatique.\n\nEn cas de symptômes survenant pendant la prise d'un complément alimentaire, arrêtez ce complément et consultez rapidement un médecin.\n\nL'essentiel : un produit présenté comme protecteur du foie peut parfois lui être nocif.\n\nNiveau de preuve : données de nutrivigilance et expertise toxicologique. La fréquence exacte des atteintes hépatiques n'est pas établie.",
+      "sources": [
+        {
+          "label": "Anses — Effets indésirables liés aux compléments alimentaires contenant du curcuma, 27 juin 2022",
+          "url": "https://www.anses.fr/fr/actualite/effets-indesirables-lies-consommation-complements-alimentaires-contenant-du-curcuma"
+        }
+      ],
+      "nextAuditAt": "2027-03-30",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-30T08:35:19+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-3012 V1 — 30/12/2026 :\nF01 — Berbérine et médicaments : Validé\nF02 — Curcuma et toxicité hépatique : Validé\nF03 — Millepertuis et interactions : Validé\nF04 — Tisanes détox : Validé\nMAG01 — Quand les produits détox deviennent dangereux : Validé\nMAG02 — Cinq questions avant un complément alimentaire : Validé\nRS01 — Curcuma et foie : En attente\nRS02 — Berbérine : En attente\nRS03 — Millepertuis : En attente\nObservations : \nJe valide les textes exacts sélectionnés. Vérifier les doublons, archiver le snapshot et intégrer les textes médicaux validés sans réécriture dans mim-health/reperes-sante, branche feat/v0-magazine. Effectuer le commit et vérifier la publication et la synchronisation de l’assistant. Les scripts sociaux validés sont autorisés pour préparation, pas pour diffusion automatique.",
+        "contentHash": "37881ed5e45869e190e02b93ac22fc49999f0df8b3060baeb926af7b0036c597",
+        "snapshotHash": "f4f1c39a8f9990343f4bb953f63921d3f2b1c457d5036de2ec6d4cd14acb1eee"
+      }
+    },
+    {
+      "id": "millepertuis-interactions-medicaments",
+      "title": "Le millepertuis peut-il diminuer l'efficacité de vos médicaments ?",
+      "category": "Santé au quotidien",
+      "keywords": "millepertuis médicaments interactions pharmacologiques contraception anticoagulants immunosuppresseurs",
+      "answer": "Oui. Le millepertuis peut modifier le métabolisme de nombreux médicaments et diminuer leur efficacité. Certaines associations peuvent avoir des conséquences graves.",
+      "detail": "Comment agit-il ?\n\nLe millepertuis stimule notamment certains systèmes enzymatiques participant à la transformation des médicaments dans l'organisme.\n\nCela peut diminuer la concentration de certains traitements dans le sang et réduire leur efficacité.\n\nQuels médicaments sont concernés ?\n\nParmi les traitements susceptibles d'interagir avec le millepertuis figurent certains contraceptifs hormonaux, anticoagulants, traitements contre le VIH et immunosuppresseurs.\n\nIl existe également des interactions avec certains antidépresseurs, qui peuvent exposer à d'autres effets indésirables.\n\nQuelles précautions prendre ?\n\nSi vous prenez un traitement régulier, demandez conseil à votre pharmacien ou à votre médecin avant d'utiliser du millepertuis.\n\nSi vous en consommez déjà, signalez-le à votre professionnel de santé avant toute modification, car son arrêt peut également modifier les concentrations de certains médicaments.\n\nL'essentiel : les plantes peuvent avoir de véritables effets pharmacologiques.\n\nNiveau de preuve : interactions pharmacologiques documentées, avec conséquences cliniques établies pour certaines associations.",
+      "sources": [
+        {
+          "label": "Assurance Maladie — Interactions entre aliments, plantes et médicaments",
+          "url": "https://www.ameli.fr/assure/sante/medicaments/effets-indesirables-et-interactions-lies-aux-medicaments/interactions-aliments-boissons-tabac-avec-medicaments"
+        },
+        {
+          "label": "Inserm — Dossier détox, 29 décembre 2026",
+          "url": "https://presse.inserm.fr/canal-detox/cures-detox-apres-les-fetes/?theme=nutrition"
+        }
+      ],
+      "nextAuditAt": "2027-03-30",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-30T08:35:19+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-3012 V1 — 30/12/2026 :\nF01 — Berbérine et médicaments : Validé\nF02 — Curcuma et toxicité hépatique : Validé\nF03 — Millepertuis et interactions : Validé\nF04 — Tisanes détox : Validé\nMAG01 — Quand les produits détox deviennent dangereux : Validé\nMAG02 — Cinq questions avant un complément alimentaire : Validé\nRS01 — Curcuma et foie : En attente\nRS02 — Berbérine : En attente\nRS03 — Millepertuis : En attente\nObservations : \nJe valide les textes exacts sélectionnés. Vérifier les doublons, archiver le snapshot et intégrer les textes médicaux validés sans réécriture dans mim-health/reperes-sante, branche feat/v0-magazine. Effectuer le commit et vérifier la publication et la synchronisation de l’assistant. Les scripts sociaux validés sont autorisés pour préparation, pas pour diffusion automatique.",
+        "contentHash": "08c9f16eaa14170548ed8e2b7040a72fa80bd23d926a325c8bcdcda5804299c5",
+        "snapshotHash": "f4f1c39a8f9990343f4bb953f63921d3f2b1c457d5036de2ec6d4cd14acb1eee"
+      }
+    },
+    {
+      "id": "tisanes-detox",
+      "title": "Les tisanes détox permettent-elles d'éliminer les toxines ?",
+      "category": "Digestion & urinaire",
+      "keywords": "tisanes détox toxines diurétiques laxatifs déshydratation",
+      "answer": "Aucune preuve clinique solide ne démontre que les tisanes détox permettent d'éliminer les substances indésirables de l'organisme plus efficacement que ses mécanismes physiologiques habituels.",
+      "detail": "Pourquoi a-t-on parfois l'impression de dégonfler ?\n\nCertaines préparations contiennent des plantes ayant des effets diurétiques ou laxatifs.\n\nUne variation rapide du poids peut alors correspondre à une perte d'eau ou à une modification du contenu intestinal, sans traduire une diminution de la masse graisseuse.\n\nEst-ce sans danger ?\n\nSelon leur composition, ces produits peuvent provoquer des troubles digestifs, une déshydratation ou des interactions médicamenteuses.\n\nLe risque est particulièrement important lorsque plusieurs préparations sont associées ou consommées de manière excessive.\n\nQue faire après les fêtes ?\n\nIl n'est pas nécessaire de compenser les repas festifs par une cure restrictive. Reprendre une alimentation habituelle et variée, boire suffisamment d'eau et retrouver une activité physique régulière constituent des mesures raisonnables.\n\nL'essentiel : une tisane peut être consommée pour le plaisir, mais elle ne constitue pas un traitement de détoxification.\n\nNiveau de preuve : données cliniques d'efficacité insuffisantes ; revue critique et expertise scientifique.",
+      "sources": [
+        {
+          "label": "Inserm — Cures détox après les fêtes, actualisation du 29 décembre 2026",
+          "url": "https://presse.inserm.fr/canal-detox/cures-detox-apres-les-fetes/?theme=nutrition"
+        },
+        {
+          "label": "Klein et Kiat — Detox diets for toxin elimination and weight management, J Hum Nutr Diet, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25522674/"
+        }
+      ],
+      "nextAuditAt": "2027-03-30",
+      "auditIntervalMonths": 3,
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2026-12-30T08:35:19+01:00",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-3012 V1 — 30/12/2026 :\nF01 — Berbérine et médicaments : Validé\nF02 — Curcuma et toxicité hépatique : Validé\nF03 — Millepertuis et interactions : Validé\nF04 — Tisanes détox : Validé\nMAG01 — Quand les produits détox deviennent dangereux : Validé\nMAG02 — Cinq questions avant un complément alimentaire : Validé\nRS01 — Curcuma et foie : En attente\nRS02 — Berbérine : En attente\nRS03 — Millepertuis : En attente\nObservations : \nJe valide les textes exacts sélectionnés. Vérifier les doublons, archiver le snapshot et intégrer les textes médicaux validés sans réécriture dans mim-health/reperes-sante, branche feat/v0-magazine. Effectuer le commit et vérifier la publication et la synchronisation de l’assistant. Les scripts sociaux validés sont autorisés pour préparation, pas pour diffusion automatique.",
+        "contentHash": "e21b9ad6a20872efa85d400069c71fe7b7e2d90973f77046158ffffb75116ef9",
+        "snapshotHash": "f4f1c39a8f9990343f4bb953f63921d3f2b1c457d5036de2ec6d4cd14acb1eee"
+      }
     }
   ]
 }
