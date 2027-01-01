@@ -2,11 +2,23 @@
   "schemaVersion": 1,
   "editionId": "edition-2026-12-09",
   "editionDate": "2026-12-09",
-  "sourceFingerprint": "7f1144eb61759c51bc72c2a71bf197b543a9e4cf6d522307030185acbe497dfc",
+  "sourceFingerprint": "6d3abe0672479a44f01e90718fdda73f64de7214cb18f43c302713e092b1a7ab",
   "missingEdition": true,
   "site": "prepared",
   "assistant": "pending",
   "eligible": [
+    {
+      "id": "mag-mois-sans-alcool-effets-organisme-20270101",
+      "version": "926faa35268dafb7ac77f9950ef71b8fee2b50e25f8119027d6880fa6100b892",
+      "url": "article-mois-sans-alcool-effets-organisme-20270101.html",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "mag-quatre-bonnes-resolutions-sante-20270101",
+      "version": "703f75ace5c831f20dea514558bb7c5a9a8f551cdbfb4b7d1631f5cbd462c952",
+      "url": "article-quatre-bonnes-resolutions-sante-20270101.html",
+      "date": "2027-01-01"
+    },
     {
       "id": "mag-jeune-intermittent-etat-connaissances",
       "version": "8802a29c53a35d9c951159190d0e46d51c8b3c13d77076dff8c7622f937a8337",

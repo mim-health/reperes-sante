@@ -7667,5 +7667,52 @@ window.MACA_MAGAZINE_ARTICLES=[
     "medicalStatus": "VALIDATED",
     "referenceFicheId": "jeune-intermittent-efficacite",
     "version": "8802a29c53a35d9c951159190d0e46d51c8b3c13d77076dff8c7622f937a8337"
+  },
+  {
+    "id": "mois-sans-alcool-effets-organisme-20270101",
+    "url": "article-mois-sans-alcool-effets-organisme-20270101.html",
+    "title": "Un mois sans alcool : ce qui peut réellement changer dans votre organisme",
+    "format": "article",
+    "category": "Prévention",
+    "theme": "Alcool et santé",
+    "date": "2027-01-01",
+    "status": "PUBLISHED",
+    "excerpt": "Et si, cette année, vous remplaciez les cures détox par une démarche dont les bénéfices sont mieux documentés ?",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "alcool",
+      "dry january",
+      "foie",
+      "sommeil",
+      "pression artérielle",
+      "sevrage"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": "un-mois-sans-alcool",
+    "version": "926faa35268dafb7ac77f9950ef71b8fee2b50e25f8119027d6880fa6100b892"
+  },
+  {
+    "id": "quatre-bonnes-resolutions-sante-20270101",
+    "url": "article-quatre-bonnes-resolutions-sante-20270101.html",
+    "title": "Quatre bonnes résolutions santé qui valent mieux qu'une cure détox",
+    "format": "article",
+    "category": "Prévention",
+    "theme": "Prévention et dépistage",
+    "date": "2027-01-01",
+    "status": "PUBLISHED",
+    "excerpt": "Pas besoin de programme coûteux ni de régime restrictif pour commencer l'année en prenant soin de sa santé.",
+    "image": "",
+    "imageAlt": "",
+    "keywords": [
+      "prévention",
+      "tension artérielle",
+      "activité physique",
+      "alcool",
+      "dépistages"
+    ],
+    "medicalStatus": "VALIDATED",
+    "referenceFicheId": null,
+    "version": "703f75ace5c831f20dea514558bb7c5a9a8f551cdbfb4b7d1631f5cbd462c952"
   }
 ];
