@@ -4147,6 +4147,74 @@
         "contentHash": "e21b9ad6a20872efa85d400069c71fe7b7e2d90973f77046158ffffb75116ef9",
         "snapshotHash": "f4f1c39a8f9990343f4bb953f63921d3f2b1c457d5036de2ec6d4cd14acb1eee"
       }
+    },
+    {
+      "id": "diarrhee-enfant",
+      "category": "Enfants & parents",
+      "title": "Mon enfant a des selles liquides : que faire ?",
+      "keywords": "diarrhée selles liquides gastro enfant bébé hydratation",
+      "answer": "Le principal risque d’une diarrhée aiguë chez l’enfant est la déshydratation. La priorité est de maintenir les apports hydriques, idéalement avec une solution de réhydratation orale adaptée chez le nourrisson et le jeune enfant. L’alimentation habituelle peut généralement être poursuivie selon la tolérance.",
+      "watch": "Surveillez les urines, la bouche sèche, l'absence de larmes, les yeux creux, une fatigue inhabituelle, les vomissements répétés et l'état général.\n\nChez un enfant de moins de deux ans, une diarrhée aiguë justifie une consultation rapide. Les nourrissons de moins de six mois et les enfants ayant une maladie chronique importante sont particulièrement exposés aux formes graves.\n\nConsultez sans délai si l'enfant ne boit plus, vomit de façon répétée malgré la solution de réhydratation orale (SRO), présente des signes de déshydratation, des selles avec du sang ou des glaires, une fièvre supérieure à 38,5 °C, ou si la diarrhée s'aggrave ou dure plus de deux jours. Si l'enfant est difficile à réveiller, présente une déshydratation sévère ou une altération importante de son état général, appelez le 15 ou le 112.\n\nProposez une SRO préparée conformément à la notice dès le début de la diarrhée chez le nourrisson ou le jeune enfant, et poursuivez l'allaitement maternel. Ne donnez pas à votre enfant d'antidiarrhéiques ou d'antivomitifs en automédication ; les anti-inflammatoires sont à éviter en cas de déshydratation.",
+      "source": "Assurance Maladie · recommandations pédiatriques",
+      "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant",
+      "detail": "La diarrhée aiguë de l’enfant est le plus souvent liée à une infection digestive virale. Le principal risque, surtout chez le nourrisson et le jeune enfant, n’est pas le nombre de selles en lui-même mais la perte d’eau et de sels minéraux pouvant conduire à une déshydratation.\n\nLa priorité est donc de maintenir l’hydratation. Chez le nourrisson ou le jeune enfant, une solution de réhydratation orale (SRO) est la boisson de référence dès le début de la diarrhée pour compenser les pertes digestives. Sa composition est précisément adaptée pour permettre l’absorption de l’eau et des électrolytes. Elle doit être préparée conformément aux instructions. L’eau seule, les sodas, jus ou préparations maison ne remplacent pas une SRO lorsqu’une réhydratation est nécessaire.\n\nIl est généralement possible de poursuivre l’alimentation habituelle selon la tolérance de l’enfant. Chez un bébé allaité, l’allaitement peut être poursuivi. Il n’est pas nécessaire d’imposer un jeûne prolongé. Lorsque l’enfant vomit également, proposer de petites quantités très régulièrement peut être mieux toléré qu’un grand volume d’un seul coup.\n\nLa surveillance porte surtout sur l’état général et les signes d’hydratation : fréquence des urines ou nombre de couches mouillées, bouche sèche, absence de larmes, yeux creux, fatigue inhabituelle, somnolence, comportement moins réactif. Le poids, lorsqu’il est connu récemment, peut aussi aider à apprécier l’importance des pertes chez le nourrisson.\n\nN’utilisez pas de médicament antidiarrhéique ou antivomitif en automédication chez l’enfant. La majorité des gastro-entérites guérissent spontanément avec une hydratation correcte.\n\nUne évaluation médicale rapide est nécessaire si l’enfant ne parvient plus à boire, vomit tout ce qu’il prend, urine très peu, devient inhabituellement somnolent ou peu réactif, ou présente des signes de déshydratation. Du sang dans les selles, une douleur abdominale importante, une forte altération de l’état général ou une diarrhée chez un très jeune nourrisson doivent également conduire à demander un avis. Chez l’enfant, l’évolution clinique compte davantage que le simple nombre de selles.",
+      "sources": [
+        {
+          "label": "GFHGNP — Diarrhée aiguë du nourrisson et de l'enfant : recommandations d'experts (2024)",
+          "url": "https://www.gfhgnp.org/recommandations-et-documents/diarrhee-aigue-du-nourrisson-et-de-lenfant/"
+        },
+        {
+          "label": "Assurance Maladie — Diarrhée et gastro-entérite de l'enfant : que faire et quand consulter ? (03/01/2025)",
+          "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/que-faire-quand-consulter"
+        },
+        {
+          "label": "Assurance Maladie — Consultation et traitement en cas de gastro-entérite chez l'enfant (23/04/2025)",
+          "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/consultation-traitement"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2027-01-01T08:59:03Z",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — SCI-2912 V1 :\nSCI-01 — Fièvre de l'enfant : Validé\nSCI-02 — Diarrhée de l'enfant : Validé\nObservations : \nArchiver les décisions, finaliser les contrôles scientifiques requis et intégrer les textes validés sans réécriture, avec vérification de la publication et de la synchronisation assistant.",
+        "contentHash": "b5db2b878ebe9d0b536a402612d2fd7d8e11c7447aba9b9dcffd1bead8ccdd3e",
+        "snapshotHash": "099b214d65db3c44a7224e1328f088e1d320e809c5be805cd94790e601d602c5"
+      }
+    },
+    {
+      "id": "fievre-enfant",
+      "category": "Enfants & parents",
+      "title": "Mon enfant a de la fièvre : que faut-il surveiller ?",
+      "keywords": "fièvre température enfant bébé nourrisson urgence",
+      "answer": "La fièvre est fréquente chez l’enfant et sa signification dépend surtout de l’âge, de l’état général et des signes associés. Chez un nourrisson de moins de 3 mois, une température élevée justifie une évaluation médicale rapide. Chez l’enfant plus grand, l’état général, la respiration, l’hydratation et le comportement comptent davantage que le chiffre isolé.",
+      "watch": "Chez un nourrisson de moins de trois mois, une température de 38 °C ou plus nécessite une évaluation médicale urgente, même si le bébé semble aller bien.\n\nQuel que soit l'âge, une température supérieure à 40 °C, une dégradation de l'état général, un refus de boire, des signes de déshydratation ou une raideur de la nuque nécessitent une consultation en urgence. Si l'enfant respire très difficilement, est difficile à réveiller, présente des taches violacées qui ne disparaissent pas à la pression ou semble gravement malade, appelez immédiatement le 15 ou le 112.\n\nConsultez dans la journée si l'enfant est suivi pour une maladie chronique, si la fièvre revient après plus de 24 heures sans fièvre, ou si elle persiste plus de deux jours chez l'enfant de moins de deux ans, ou plus de trois jours chez l'enfant plus grand. Demandez aussi un avis médical si d'autres symptômes vous inquiètent.\n\nLe paracétamol doit être utilisé selon le poids de l'enfant et la notice. Ne combinez pas et n'alternez pas les médicaments contre la fièvre sans avis médical. Évitez les anti-inflammatoires en cas de varicelle suspectée ou de déshydratation ; ne donnez pas d'aspirine sans avis médical.",
+      "source": "Assurance Maladie · Santé publique France",
+      "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant",
+      "detail": "La fièvre est une réaction fréquente de l’organisme, le plus souvent au cours d’une infection. Chez l’enfant, le chiffre du thermomètre ne suffit pas à dire si la situation est grave. L’âge, le comportement, la respiration, la capacité à boire et l’évolution sont souvent plus importants que le niveau exact de température.\n\nChez un nourrisson de moins de 3 mois, une fièvre nécessite une évaluation médicale rapide, car les infections potentiellement sérieuses peuvent se manifester de façon peu spectaculaire. Chez l’enfant plus grand, on observe surtout son état général : reste-t-il éveillé et réactif ? Boit-il ? Urine-t-il normalement ? Respire-t-il sans difficulté ? Retrouve-t-il des moments où il joue ou interagit lorsque la température baisse ?\n\nLe but du traitement n’est pas de normaliser à tout prix la température, mais d’améliorer le confort de l’enfant. Il faut proposer régulièrement à boire, éviter de trop le couvrir et maintenir une température ambiante confortable. Le paracétamol peut être utilisé lorsque la fièvre est mal tolérée, à une dose adaptée au poids et en respectant les intervalles de prise. Il faut vérifier qu’un autre médicament donné en parallèle ne contient pas déjà du paracétamol. Les bains froids ou les méthodes visant à refroidir brutalement l’enfant ne sont pas utiles.\n\nLa durée compte également. Une fièvre qui persiste plusieurs jours, réapparaît après une amélioration ou s’accompagne de nouveaux symptômes mérite une réévaluation. Certaines situations demandent une attention particulière : maladie chronique importante, déficit immunitaire, traitement immunosuppresseur ou enfant très jeune.\n\nLes signes associés priment toujours sur le thermomètre. Une difficulté respiratoire, un enfant difficile à réveiller, qui ne boit presque plus, urine très peu, présente une raideur inhabituelle, des taches violacées qui ne s’effacent pas à la pression, une convulsion ou une altération nette de son état général nécessitent une évaluation rapide. À l’inverse, une température élevée chez un enfant plus grand qui reste bien réactif et boit correctement n’a pas la même signification. L’essentiel est donc de surveiller l’enfant, pas seulement sa température.",
+      "sources": [
+        {
+          "label": "HAS — Prise en charge de la fièvre chez l'enfant (2016)",
+          "url": "https://www.has-sante.fr/jcms/c_2674284/fr/prise-en-charge-de-la-fievre-chez-l-enfant"
+        },
+        {
+          "label": "Assurance Maladie — Votre enfant a de la fièvre : que faire et quand consulter ? (03/09/2024)",
+          "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+        },
+        {
+          "label": "Assurance Maladie — Les médicaments en cas de fièvre chez l'enfant (03/09/2024)",
+          "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/medicaments"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2027-01-01T08:59:03Z",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — SCI-2912 V1 :\nSCI-01 — Fièvre de l'enfant : Validé\nSCI-02 — Diarrhée de l'enfant : Validé\nObservations : \nArchiver les décisions, finaliser les contrôles scientifiques requis et intégrer les textes validés sans réécriture, avec vérification de la publication et de la synchronisation assistant.",
+        "contentHash": "2023a7922731efb16982553975b10bbac06551d7293c3aa17b69d4d765af8fb7",
+        "snapshotHash": "3ea8705177ed917b85fdfb970608a653ca9c6a5d9f995fe337c7392d9541719b"
+      }
     }
   ]
 }

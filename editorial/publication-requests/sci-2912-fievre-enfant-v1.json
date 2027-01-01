@@ -1,0 +1,97 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "sci-2912-fievre-enfant-v1",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "fievre-enfant",
+          "category": "Enfants & parents",
+          "title": "Mon enfant a de la fièvre : que faut-il surveiller ?",
+          "keywords": "fièvre température enfant bébé nourrisson urgence",
+          "answer": "La fièvre est fréquente chez l’enfant et sa signification dépend surtout de l’âge, de l’état général et des signes associés. Chez un nourrisson de moins de 3 mois, une température élevée justifie une évaluation médicale rapide. Chez l’enfant plus grand, l’état général, la respiration, l’hydratation et le comportement comptent davantage que le chiffre isolé.",
+          "watch": "Chez un nourrisson de moins de trois mois, une température de 38 °C ou plus nécessite une évaluation médicale urgente, même si le bébé semble aller bien.\n\nQuel que soit l'âge, une température supérieure à 40 °C, une dégradation de l'état général, un refus de boire, des signes de déshydratation ou une raideur de la nuque nécessitent une consultation en urgence. Si l'enfant respire très difficilement, est difficile à réveiller, présente des taches violacées qui ne disparaissent pas à la pression ou semble gravement malade, appelez immédiatement le 15 ou le 112.\n\nConsultez dans la journée si l'enfant est suivi pour une maladie chronique, si la fièvre revient après plus de 24 heures sans fièvre, ou si elle persiste plus de deux jours chez l'enfant de moins de deux ans, ou plus de trois jours chez l'enfant plus grand. Demandez aussi un avis médical si d'autres symptômes vous inquiètent.\n\nLe paracétamol doit être utilisé selon le poids de l'enfant et la notice. Ne combinez pas et n'alternez pas les médicaments contre la fièvre sans avis médical. Évitez les anti-inflammatoires en cas de varicelle suspectée ou de déshydratation ; ne donnez pas d'aspirine sans avis médical.",
+          "source": "Assurance Maladie · Santé publique France",
+          "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant",
+          "detail": "La fièvre est une réaction fréquente de l’organisme, le plus souvent au cours d’une infection. Chez l’enfant, le chiffre du thermomètre ne suffit pas à dire si la situation est grave. L’âge, le comportement, la respiration, la capacité à boire et l’évolution sont souvent plus importants que le niveau exact de température.\n\nChez un nourrisson de moins de 3 mois, une fièvre nécessite une évaluation médicale rapide, car les infections potentiellement sérieuses peuvent se manifester de façon peu spectaculaire. Chez l’enfant plus grand, on observe surtout son état général : reste-t-il éveillé et réactif ? Boit-il ? Urine-t-il normalement ? Respire-t-il sans difficulté ? Retrouve-t-il des moments où il joue ou interagit lorsque la température baisse ?\n\nLe but du traitement n’est pas de normaliser à tout prix la température, mais d’améliorer le confort de l’enfant. Il faut proposer régulièrement à boire, éviter de trop le couvrir et maintenir une température ambiante confortable. Le paracétamol peut être utilisé lorsque la fièvre est mal tolérée, à une dose adaptée au poids et en respectant les intervalles de prise. Il faut vérifier qu’un autre médicament donné en parallèle ne contient pas déjà du paracétamol. Les bains froids ou les méthodes visant à refroidir brutalement l’enfant ne sont pas utiles.\n\nLa durée compte également. Une fièvre qui persiste plusieurs jours, réapparaît après une amélioration ou s’accompagne de nouveaux symptômes mérite une réévaluation. Certaines situations demandent une attention particulière : maladie chronique importante, déficit immunitaire, traitement immunosuppresseur ou enfant très jeune.\n\nLes signes associés priment toujours sur le thermomètre. Une difficulté respiratoire, un enfant difficile à réveiller, qui ne boit presque plus, urine très peu, présente une raideur inhabituelle, des taches violacées qui ne s’effacent pas à la pression, une convulsion ou une altération nette de son état général nécessitent une évaluation rapide. À l’inverse, une température élevée chez un enfant plus grand qui reste bien réactif et boit correctement n’a pas la même signification. L’essentiel est donc de surveiller l’enfant, pas seulement sa température.",
+          "sources": [
+            {
+              "label": "HAS — Prise en charge de la fièvre chez l'enfant (2016)",
+              "url": "https://www.has-sante.fr/jcms/c_2674284/fr/prise-en-charge-de-la-fievre-chez-l-enfant"
+            },
+            {
+              "label": "Assurance Maladie — Votre enfant a de la fièvre : que faire et quand consulter ? (03/09/2024)",
+              "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"
+            },
+            {
+              "label": "Assurance Maladie — Les médicaments en cas de fièvre chez l'enfant (03/09/2024)",
+              "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/medicaments"
+            }
+          ]
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "3ea8705177ed917b85fdfb970608a653ca9c6a5d9f995fe337c7392d9541719b",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2027-01-01T09:00:13.986Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2027-01-01T09:00:14.129Z",
+      "approval": {
+        "requestId": "sci-2912-fievre-enfant-v1",
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2027-01-01T08:59:03Z",
+        "action": "je valide",
+        "snapshotHash": "3ea8705177ed917b85fdfb970608a653ca9c6a5d9f995fe337c7392d9541719b",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — SCI-2912 V1 :\nSCI-01 — Fièvre de l'enfant : Validé\nSCI-02 — Diarrhée de l'enfant : Validé\nObservations : \nArchiver les décisions, finaliser les contrôles scientifiques requis et intégrer les textes validés sans réécriture, avec vérification de la publication et de la synchronisation assistant.",
+        "scope": "SCI-01 — Fièvre de l'enfant",
+        "provenance": {
+          "draftCommit": "1e32abbc4eec591d2d0ab9c01b96e204e22db707",
+          "draftBlob": "7a3c491122b6fe74255fc523fe283441dec821fd"
+        }
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "fievre-enfant",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "b905ff2349536af6d2d7462e9209e9f0b05f63ab8ca4d0cb64d4ec872cc18a61",
+          "url": "fiches-seo/fievre-enfant.html",
+          "version": "2023a7922731efb16982553975b10bbac06551d7293c3aa17b69d4d765af8fb7"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "requestId": "sci-2912-fievre-enfant-v1",
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2027-01-01T08:59:03Z",
+    "action": "je valide",
+    "snapshotHash": "3ea8705177ed917b85fdfb970608a653ca9c6a5d9f995fe337c7392d9541719b",
+    "evidence": "Décisions médicales du Dr Romain BEDDOK — SCI-2912 V1 :\nSCI-01 — Fièvre de l'enfant : Validé\nSCI-02 — Diarrhée de l'enfant : Validé\nObservations : \nArchiver les décisions, finaliser les contrôles scientifiques requis et intégrer les textes validés sans réécriture, avec vérification de la publication et de la synchronisation assistant.",
+    "scope": "SCI-01 — Fièvre de l'enfant",
+    "provenance": {
+      "draftCommit": "1e32abbc4eec591d2d0ab9c01b96e204e22db707",
+      "draftBlob": "7a3c491122b6fe74255fc523fe283441dec821fd"
+    }
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "fievre-enfant",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "b905ff2349536af6d2d7462e9209e9f0b05f63ab8ca4d0cb64d4ec872cc18a61",
+      "url": "fiches-seo/fievre-enfant.html",
+      "version": "2023a7922731efb16982553975b10bbac06551d7293c3aa17b69d4d765af8fb7"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "snapshot": {
+    "schemaVersion": 1,
+    "requestId": "sci-2912-diarrhee-enfant-v1",
+    "items": [
+      {
+        "kind": "fiche",
+        "body": {
+          "id": "diarrhee-enfant",
+          "category": "Enfants & parents",
+          "title": "Mon enfant a des selles liquides : que faire ?",
+          "keywords": "diarrhée selles liquides gastro enfant bébé hydratation",
+          "answer": "Le principal risque d’une diarrhée aiguë chez l’enfant est la déshydratation. La priorité est de maintenir les apports hydriques, idéalement avec une solution de réhydratation orale adaptée chez le nourrisson et le jeune enfant. L’alimentation habituelle peut généralement être poursuivie selon la tolérance.",
+          "watch": "Surveillez les urines, la bouche sèche, l'absence de larmes, les yeux creux, une fatigue inhabituelle, les vomissements répétés et l'état général.\n\nChez un enfant de moins de deux ans, une diarrhée aiguë justifie une consultation rapide. Les nourrissons de moins de six mois et les enfants ayant une maladie chronique importante sont particulièrement exposés aux formes graves.\n\nConsultez sans délai si l'enfant ne boit plus, vomit de façon répétée malgré la solution de réhydratation orale (SRO), présente des signes de déshydratation, des selles avec du sang ou des glaires, une fièvre supérieure à 38,5 °C, ou si la diarrhée s'aggrave ou dure plus de deux jours. Si l'enfant est difficile à réveiller, présente une déshydratation sévère ou une altération importante de son état général, appelez le 15 ou le 112.\n\nProposez une SRO préparée conformément à la notice dès le début de la diarrhée chez le nourrisson ou le jeune enfant, et poursuivez l'allaitement maternel. Ne donnez pas à votre enfant d'antidiarrhéiques ou d'antivomitifs en automédication ; les anti-inflammatoires sont à éviter en cas de déshydratation.",
+          "source": "Assurance Maladie · recommandations pédiatriques",
+          "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant",
+          "detail": "La diarrhée aiguë de l’enfant est le plus souvent liée à une infection digestive virale. Le principal risque, surtout chez le nourrisson et le jeune enfant, n’est pas le nombre de selles en lui-même mais la perte d’eau et de sels minéraux pouvant conduire à une déshydratation.\n\nLa priorité est donc de maintenir l’hydratation. Chez le nourrisson ou le jeune enfant, une solution de réhydratation orale (SRO) est la boisson de référence dès le début de la diarrhée pour compenser les pertes digestives. Sa composition est précisément adaptée pour permettre l’absorption de l’eau et des électrolytes. Elle doit être préparée conformément aux instructions. L’eau seule, les sodas, jus ou préparations maison ne remplacent pas une SRO lorsqu’une réhydratation est nécessaire.\n\nIl est généralement possible de poursuivre l’alimentation habituelle selon la tolérance de l’enfant. Chez un bébé allaité, l’allaitement peut être poursuivi. Il n’est pas nécessaire d’imposer un jeûne prolongé. Lorsque l’enfant vomit également, proposer de petites quantités très régulièrement peut être mieux toléré qu’un grand volume d’un seul coup.\n\nLa surveillance porte surtout sur l’état général et les signes d’hydratation : fréquence des urines ou nombre de couches mouillées, bouche sèche, absence de larmes, yeux creux, fatigue inhabituelle, somnolence, comportement moins réactif. Le poids, lorsqu’il est connu récemment, peut aussi aider à apprécier l’importance des pertes chez le nourrisson.\n\nN’utilisez pas de médicament antidiarrhéique ou antivomitif en automédication chez l’enfant. La majorité des gastro-entérites guérissent spontanément avec une hydratation correcte.\n\nUne évaluation médicale rapide est nécessaire si l’enfant ne parvient plus à boire, vomit tout ce qu’il prend, urine très peu, devient inhabituellement somnolent ou peu réactif, ou présente des signes de déshydratation. Du sang dans les selles, une douleur abdominale importante, une forte altération de l’état général ou une diarrhée chez un très jeune nourrisson doivent également conduire à demander un avis. Chez l’enfant, l’évolution clinique compte davantage que le simple nombre de selles.",
+          "sources": [
+            {
+              "label": "GFHGNP — Diarrhée aiguë du nourrisson et de l'enfant : recommandations d'experts (2024)",
+              "url": "https://www.gfhgnp.org/recommandations-et-documents/diarrhee-aigue-du-nourrisson-et-de-lenfant/"
+            },
+            {
+              "label": "Assurance Maladie — Diarrhée et gastro-entérite de l'enfant : que faire et quand consulter ? (03/01/2025)",
+              "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/que-faire-quand-consulter"
+            },
+            {
+              "label": "Assurance Maladie — Consultation et traitement en cas de gastro-entérite chez l'enfant (23/04/2025)",
+              "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/consultation-traitement"
+            }
+          ]
+        }
+      }
+    ],
+    "editions": []
+  },
+  "snapshotHash": "099b214d65db3c44a7224e1328f088e1d320e809c5be805cd94790e601d602c5",
+  "state": "VALIDATED_PENDING_PUBLICATION",
+  "history": [
+    {
+      "state": "READY_FOR_VALIDATION",
+      "at": "2027-01-01T08:59:57.623Z"
+    },
+    {
+      "state": "VALIDATED_PENDING_PUBLICATION",
+      "at": "2027-01-01T09:00:13.405Z",
+      "approval": {
+        "requestId": "sci-2912-diarrhee-enfant-v1",
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2027-01-01T08:59:03Z",
+        "action": "je valide",
+        "snapshotHash": "099b214d65db3c44a7224e1328f088e1d320e809c5be805cd94790e601d602c5",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — SCI-2912 V1 :\nSCI-01 — Fièvre de l'enfant : Validé\nSCI-02 — Diarrhée de l'enfant : Validé\nObservations : \nArchiver les décisions, finaliser les contrôles scientifiques requis et intégrer les textes validés sans réécriture, avec vérification de la publication et de la synchronisation assistant.",
+        "scope": "SCI-02 — Diarrhée de l'enfant",
+        "provenance": {
+          "draftCommit": "1e32abbc4eec591d2d0ab9c01b96e204e22db707",
+          "draftBlob": "966d6f8ef1bea5c0c81a6971dbd56334f0e09f76"
+        }
+      },
+      "targets": [
+        {
+          "kind": "fiche",
+          "id": "diarrhee-enfant",
+          "assistantPolicy": null,
+          "ficheId": null,
+          "textHash": "dcc5a43de389901f36e894c7fd61ac74085d4c8b514c991621fe62d3145598b6",
+          "url": "fiches-seo/diarrhee-enfant.html",
+          "version": "b5db2b878ebe9d0b536a402612d2fd7d8e11c7447aba9b9dcffd1bead8ccdd3e"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "requestId": "sci-2912-diarrhee-enfant-v1",
+    "validator": "Dr Romain BEDDOK",
+    "validatedAt": "2027-01-01T08:59:03Z",
+    "action": "je valide",
+    "snapshotHash": "099b214d65db3c44a7224e1328f088e1d320e809c5be805cd94790e601d602c5",
+    "evidence": "Décisions médicales du Dr Romain BEDDOK — SCI-2912 V1 :\nSCI-01 — Fièvre de l'enfant : Validé\nSCI-02 — Diarrhée de l'enfant : Validé\nObservations : \nArchiver les décisions, finaliser les contrôles scientifiques requis et intégrer les textes validés sans réécriture, avec vérification de la publication et de la synchronisation assistant.",
+    "scope": "SCI-02 — Diarrhée de l'enfant",
+    "provenance": {
+      "draftCommit": "1e32abbc4eec591d2d0ab9c01b96e204e22db707",
+      "draftBlob": "966d6f8ef1bea5c0c81a6971dbd56334f0e09f76"
+    }
+  },
+  "targets": [
+    {
+      "kind": "fiche",
+      "id": "diarrhee-enfant",
+      "assistantPolicy": null,
+      "ficheId": null,
+      "textHash": "dcc5a43de389901f36e894c7fd61ac74085d4c8b514c991621fe62d3145598b6",
+      "url": "fiches-seo/diarrhee-enfant.html",
+      "version": "b5db2b878ebe9d0b536a402612d2fd7d8e11c7447aba9b9dcffd1bead8ccdd3e"
+    }
+  ]
+}
