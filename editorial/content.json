@@ -14245,6 +14245,88 @@
         "contentHash": "8802a29c53a35d9c951159190d0e46d51c8b3c13d77076dff8c7622f937a8337",
         "snapshotHash": "a1155b722ead2c413e012ad7471522d34ef3578d711f4c3706dc7d71aef9e378"
       }
+    },
+    {
+      "id": "mois-sans-alcool-effets-organisme-20270101",
+      "title": "Un mois sans alcool : ce qui peut réellement changer dans votre organisme",
+      "answer": "Et si, cette année, vous remplaciez les cures détox par une démarche dont les bénéfices sont mieux documentés ?",
+      "date": "2027-01-01",
+      "category": "Prévention",
+      "theme": "Alcool et santé",
+      "keywords": [
+        "alcool",
+        "dry january",
+        "foie",
+        "sommeil",
+        "pression artérielle",
+        "sevrage"
+      ],
+      "url": "article-mois-sans-alcool-effets-organisme-20270101.html",
+      "format": "article",
+      "standalone": true,
+      "ficheId": "un-mois-sans-alcool",
+      "html": "<h1>Un mois sans alcool : ce qui peut réellement changer dans votre organisme</h1><p class=\"lead\"><em>Et si, cette année, vous remplaciez les cures détox par une démarche dont les bénéfices sont mieux documentés ?</em></p><h2>Votre foie</h2><p>La diminution de la consommation d'alcool réduit son exposition à une substance susceptible d'endommager les cellules hépatiques. Certaines atteintes précoces peuvent s'améliorer.</p><h2>Votre sommeil</h2><p>L'alcool peut perturber les cycles du sommeil et favoriser les réveils nocturnes. Réduire sa consommation peut contribuer à retrouver un sommeil de meilleure qualité, même si cette amélioration n'est pas immédiate chez tout le monde.</p><h2>Votre pression artérielle</h2><p>Une consommation excessive d'alcool peut favoriser l'hypertension. Sa réduction peut contribuer à améliorer les chiffres tensionnels, notamment chez les personnes qui consomment régulièrement des quantités importantes.</p><h2>Vos habitudes</h2><p>Un mois sans alcool peut également permettre de mieux identifier les circonstances dans lesquelles on boit : repas, soirées, stress ou habitudes quotidiennes.</p><h2>Une précaution indispensable</h2><p>Chez les personnes présentant une dépendance physique, un arrêt brutal peut être dangereux. Un accompagnement médical peut être nécessaire.</p><p><strong>Le message MACASANTÉ :</strong> un mois sans alcool n'efface pas tous les risques accumulés, mais peut constituer le début d'un changement durable.</p><h2>Sources</h2><ul><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/29628280/\">EASL — Clinical Practice Guidelines: Management of alcohol-related liver disease, 2018</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/29730627/\">Mehta et al. — Short-term abstinence from alcohol and changes in cardiovascular risk factors, liver function tests and cancer-related growth factors, BMJ Open, 2018</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/23347102/\">Ebrahim et al. — Alcohol and sleep I: effects on normal sleep, 2013</a></li><li><a href=\"https://www.federationaddiction.fr/actualites/presse/dry-january-2027-une-pause-qui-fait-du-bien-une-campagne-qui-a-fait-ses-preuves-le-dossier-de-presse/\">Fédération Addiction — Dry January 2027, dossier de presse, 8 décembre 2026</a></li></ul>",
+      "sources": [
+        {
+          "label": "EASL — Clinical Practice Guidelines: Management of alcohol-related liver disease, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29628280/"
+        },
+        {
+          "label": "Mehta et al. — Short-term abstinence from alcohol and changes in cardiovascular risk factors, liver function tests and cancer-related growth factors, BMJ Open, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29730627/"
+        },
+        {
+          "label": "Ebrahim et al. — Alcohol and sleep I: effects on normal sleep, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23347102/"
+        },
+        {
+          "label": "Fédération Addiction — Dry January 2027, dossier de presse, 8 décembre 2026",
+          "url": "https://www.federationaddiction.fr/actualites/presse/dry-january-2027-une-pause-qui-fait-du-bien-une-campagne-qui-a-fait-ses-preuves-le-dossier-de-presse/"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2027-01-01T09:08:54Z",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-0101 V1 — 01/01/2027 :\nF01 — Récupération du foie après arrêt de l’alcool : Refusé\nF02 — Alcool et qualité du sommeil : En attente\nF03 — Risques du sevrage alcoolique : Refusé\nF04 — Hypertension asymptomatique : En attente\nMAG01 — Un mois sans alcool : les effets sur l’organisme : Validé\nMAG02 — Quatre bonnes résolutions santé : Validé\nRS01 — Carrousel mois sans alcool : Refusé\nRS02 — Alcool et sommeil : Refusé\nRS03 — Connaissez-vous votre tension ? : Refusé\nObservations : \nIntégrer uniquement les textes exacts validés après vérification bibliographique et des doublons. Privilégier les enrichissements lorsqu’une fiche existe. Archiver le snapshot, effectuer le commit et vérifier la publication et la synchronisation de l’assistant. Scripts sociaux autorisés pour préparation uniquement, sans diffusion automatique.",
+        "contentHash": "926faa35268dafb7ac77f9950ef71b8fee2b50e25f8119027d6880fa6100b892",
+        "snapshotHash": "9e08d92b0f8ba2919cc497ec8a2449602046523e66ef6a572ad4fc9f637cb517"
+      }
+    },
+    {
+      "id": "quatre-bonnes-resolutions-sante-20270101",
+      "title": "Quatre bonnes résolutions santé qui valent mieux qu'une cure détox",
+      "answer": "Pas besoin de programme coûteux ni de régime restrictif pour commencer l'année en prenant soin de sa santé.",
+      "date": "2027-01-01",
+      "category": "Prévention",
+      "theme": "Prévention et dépistage",
+      "keywords": [
+        "prévention",
+        "tension artérielle",
+        "activité physique",
+        "alcool",
+        "dépistages"
+      ],
+      "url": "article-quatre-bonnes-resolutions-sante-20270101.html",
+      "format": "article",
+      "standalone": true,
+      "html": "<h1>Quatre bonnes résolutions santé qui valent mieux qu'une cure détox</h1><p class=\"lead\"><em>Pas besoin de programme coûteux ni de régime restrictif pour commencer l'année en prenant soin de sa santé.</em></p><h2>1. Connaître sa tension artérielle</h2><p>L'hypertension est souvent asymptomatique. Faire mesurer sa tension permet de mieux connaître son risque cardiovasculaire.</p><h2>2. Bouger davantage au quotidien</h2><p>Marcher, prendre les escaliers et limiter les périodes prolongées en position assise sont des moyens accessibles d'intégrer davantage de mouvement dans sa journée.</p><h2>3. Réduire sa consommation d'alcool</h2><p>Diminuer sa consommation permet de réduire son exposition aux risques liés à l'alcool. En cas de dépendance, cette démarche doit être médicalement accompagnée.</p><h2>4. Vérifier ses dépistages</h2><p>Selon son âge, ses antécédents et sa situation personnelle, certains dépistages peuvent être recommandés. Le début de l'année est une bonne occasion de faire le point avec son médecin.</p><p><strong>Le message MACASANTÉ :</strong> les habitudes régulières de prévention sont plus utiles que les cures ponctuelles promettant de nettoyer l'organisme.</p><h2>Sources</h2><ul><li><a href=\"https://www.ameli.fr/val-de-marne/assure/actualites/les-bons-reflexes-pour-passer-une-annee-2027-en-bonne-sante\">Assurance Maladie — Les bons réflexes pour passer une année 2027 en bonne santé, 31/12/2026</a></li></ul>",
+      "sources": [
+        {
+          "label": "Assurance Maladie — Les bons réflexes pour passer une année 2027 en bonne santé, 31/12/2026",
+          "url": "https://www.ameli.fr/val-de-marne/assure/actualites/les-bons-reflexes-pour-passer-une-annee-2027-en-bonne-sante"
+        }
+      ],
+      "medicalStatus": "VALIDATED",
+      "publicationStatus": "PUBLISHED",
+      "validation": {
+        "validator": "Dr Romain BEDDOK",
+        "validatedAt": "2027-01-01T09:08:54Z",
+        "evidence": "Décisions médicales du Dr Romain BEDDOK — MACA-0101 V1 — 01/01/2027 :\nF01 — Récupération du foie après arrêt de l’alcool : Refusé\nF02 — Alcool et qualité du sommeil : En attente\nF03 — Risques du sevrage alcoolique : Refusé\nF04 — Hypertension asymptomatique : En attente\nMAG01 — Un mois sans alcool : les effets sur l’organisme : Validé\nMAG02 — Quatre bonnes résolutions santé : Validé\nRS01 — Carrousel mois sans alcool : Refusé\nRS02 — Alcool et sommeil : Refusé\nRS03 — Connaissez-vous votre tension ? : Refusé\nObservations : \nIntégrer uniquement les textes exacts validés après vérification bibliographique et des doublons. Privilégier les enrichissements lorsqu’une fiche existe. Archiver le snapshot, effectuer le commit et vérifier la publication et la synchronisation de l’assistant. Scripts sociaux autorisés pour préparation uniquement, sans diffusion automatique.",
+        "contentHash": "703f75ace5c831f20dea514558bb7c5a9a8f551cdbfb4b7d1631f5cbd462c952",
+        "snapshotHash": "9e08d92b0f8ba2919cc497ec8a2449602046523e66ef6a572ad4fc9f637cb517"
+      }
     }
   ],
   "editions": [
