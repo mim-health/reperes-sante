@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-30",
+  "asOf": "2027-01-01",
   "total": 489,
-  "overdue": 178,
-  "missingDeadline": 34,
+  "overdue": 180,
+  "missingDeadline": 32,
   "dueOrMissing": 212,
   "deadlineCoveragePct": 56.6,
   "sensitive": 130,
@@ -12,8 +12,8 @@
     "TO_REVIEW": 489
   },
   "flags": {
-    "REVIEW_SOURCE_DIVERSITY": 238,
-    "AMELI_ONLY": 62,
+    "REVIEW_SOURCE_DIVERSITY": 236,
+    "AMELI_ONLY": 60,
     "NO_DETAIL": 12
   },
   "scientificallyRevalidated": 0,
@@ -22,12 +22,12 @@
     "antibiotiques",
     "bebe-tete-moins",
     "boissons-sucrees",
-    "diarrhee-enfant",
     "ecrans-petit",
-    "fievre-enfant",
     "paracetamol",
     "rash-enfant",
     "sommeil-bebe",
-    "telephone-myopie-sommeil-enfant"
+    "telephone-myopie-sommeil-enfant",
+    "toux-enfant",
+    "vomissements-enfant"
   ]
 }

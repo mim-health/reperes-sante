@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-30",
+  "asOf": "2027-01-01",
   "criteriaVersion": "A01-A12-V2-2026-11-25",
   "count": 489,
   "overdue": 212,
   "deadlineStats": {
-    "overdue": 178,
-    "missingDeadline": 34,
+    "overdue": 180,
+    "missingDeadline": 32,
     "dueOrMissing": 212,
     "deadlineCoveragePct": 56.6
   },
@@ -15,537 +15,15 @@
     "antibiotiques",
     "bebe-tete-moins",
     "boissons-sucrees",
-    "diarrhee-enfant",
     "ecrans-petit",
-    "fievre-enfant",
     "paracetamol",
     "rash-enfant",
     "sommeil-bebe",
-    "telephone-myopie-sommeil-enfant"
+    "telephone-myopie-sommeil-enfant",
+    "toux-enfant",
+    "vomissements-enfant"
   ],
   "entries": [
-    {
-      "id": "fievre-enfant",
-      "title": "Mon enfant a de la fièvre : que faut-il surveiller ?",
-      "category": "Enfants & parents",
-      "revision": "b019db248f1ff3c3d73e2e048aca5132975a521c8d50f94299060fbdf3041dff",
-      "historicalDate": null,
-      "deadline": null,
-      "sensitive": true,
-      "sourceCount": 1,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY",
-        "AMELI_ONLY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "COUNTER_REVIEW",
-        "UNRESOLVED_FINDINGS",
-        "CLAIM_TRACEABILITY",
-        "CLAIM_COVERAGE",
-        "SAFETY_GRID",
-        "SCIENTIFIC_CRITERIA",
-        "MEDICAL_APPROVAL",
-        "PRODUCTION_PROOF",
-        "ASSISTANT_PROOF",
-        "FINAL_CRITERIA"
-      ],
-      "review": {
-        "schemaVersion": 2,
-        "id": "fievre-enfant",
-        "revision": "b019db248f1ff3c3d73e2e048aca5132975a521c8d50f94299060fbdf3041dff",
-        "status": "TO_REVIEW",
-        "primaryAudit": {
-          "reviewer": "Assistant ChatGPT — revue primaire du 29 décembre",
-          "runId": "manual-2026-12-29-1e32abbc4eec",
-          "at": "2026-12-29T10:52:44+01:00",
-          "summary": "Lecture de la fiche publique, du JSON canonique, du registre corrigé et de l'index immuable. Revue des points d'orientation, traitement, populations à risque ; anomalies ouvertes. Ce document est une revue primaire partielle, pas une contre-expertise ni une validation médicale."
-        },
-        "counterReview": null,
-        "counterReviewStatus": "NOT_PERFORMED_DISTINCT_CONTEXT_UNAVAILABLE",
-        "sources": [
-          {
-            "id": "s1",
-            "title": "HAS — Prise en charge de la fièvre chez l'enfant (2016)",
-            "url": "https://www.has-sante.fr/jcms/c_2674284/fr/prise-en-charge-de-la-fievre-chez-l-enfant",
-            "level": "GUIDELINE",
-            "checkedAt": "2026-12-29T10:52:44+01:00",
-            "access": "VERIFIED",
-            "relevance": "Conduite symptomatique, recherche des signes de gravité, monothérapie, précautions AINS et aspirine."
-          },
-          {
-            "id": "s2",
-            "title": "Assurance Maladie — Votre enfant a de la fièvre : que faire et quand consulter ? (03/09/2024)",
-            "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter",
-            "level": "PATIENT_INFORMATION",
-            "checkedAt": "2026-12-29T10:52:44+01:00",
-            "access": "VERIFIED",
-            "relevance": "Orientation selon âge, gravité, température supérieure à 40 °C, délais et maladie chronique."
-          },
-          {
-            "id": "s3",
-            "title": "Assurance Maladie — Les médicaments en cas de fièvre chez l'enfant (03/09/2024)",
-            "url": "https://www.ameli.fr/assure/sante/themes/fievre-enfant/medicaments",
-            "level": "PATIENT_INFORMATION",
-            "checkedAt": "2026-12-29T10:52:44+01:00",
-            "access": "VERIFIED",
-            "relevance": "Bon usage des antipyrétiques et prévention des surdosages."
-          }
-        ],
-        "sourceSelectionRationale": "Références françaises officielles et spécialisées, directement pertinentes pour la conduite grand public et la sécurité. La sélection est ciblée, pas exhaustive.",
-        "claims": [
-          {
-            "text": "La fièvre est une réaction fréquente ; sa gravité dépend de l'âge et de l'état général.",
-            "location": "answer; detail paragraphes 1–2",
-            "sourceIds": [
-              "s1",
-              "s2"
-            ],
-            "verdict": "SUPPORTED",
-            "evidence": "HAS et Ameli privilégient examen et état général, et repèrent le nourrisson de moins de trois mois.",
-            "limitations": "La HAS 2016 ne traite pas de l'étiologie ; ne permet pas de déduire une absence d'infection grave."
-          },
-          {
-            "text": "Fièvre ≥38 °C chez le nourrisson de moins de trois mois : évaluation médicale urgente.",
-            "location": "watch paragraphe 1",
-            "sourceIds": [
-              "s1",
-              "s2"
-            ],
-            "verdict": "SUPPORTED",
-            "evidence": "Les deux références citent l'âge de moins de trois mois comme signe imposant une évaluation urgente.",
-            "limitations": "Seuil et modalité de mesure nécessitent contexte clinique ; aucun diagnostic à distance."
-          },
-          {
-            "text": "Hydratation, vêtements adaptés, confort plutôt que normalisation du chiffre, pas de bains froids.",
-            "location": "detail paragraphe 3–4",
-            "sourceIds": [
-              "s1",
-              "s2",
-              "s3"
-            ],
-            "verdict": "SUPPORTED",
-            "evidence": "Mesures concordantes dans les références, monothérapie pour inconfort.",
-            "limitations": "Recommandations générales, non un essai clinique démontrant réduction du risque infectieux."
-          },
-          {
-            "text": "Paracétamol au poids, éviter le cumul.",
-            "location": "detail paragraphe 3",
-            "sourceIds": [
-              "s1",
-              "s3"
-            ],
-            "verdict": "PARTIALLY_SUPPORTED",
-            "evidence": "La HAS et Ameli recommandent le paracétamol sous réserve des contre-indications, avec dose et intervalles adaptés.",
-            "limitations": "Fiche non posologique ; manque de précautions explicites sur les associations, AINS et aspirine."
-          },
-          {
-            "text": "Orientation selon signes de gravité et durée.",
-            "location": "detail derniers paragraphes; watch",
-            "sourceIds": [
-              "s1",
-              "s2"
-            ],
-            "verdict": "PARTIALLY_SUPPORTED",
-            "evidence": "Les signes actuels et seuils 2/3 jours concordent mais la température supérieure à 40 °C, l'orientation dans la journée pour maladie chronique ou récidive après 24 h et certaines urgences ne sont pas explicitement repris.",
-            "limitations": "Ameli 2024 donne les repères grand public ; ils ne permettent pas d'attendre si l'enfant se dégrade."
-          }
-        ],
-        "claimCoverage": {
-          "complete": false,
-          "method": "Comparaison des passages déterminants et de la vigilance avec les recommandations ouvertes ; couverture non déclarée complète en l'absence de contre-expertise et de recherche exhaustive."
-        },
-        "safety": {
-          "redFlags": {
-            "status": "OPEN",
-            "evidence": "Signes principaux présents, compléments d'orientation encore à arbitrer."
-          },
-          "urgentOrientation": {
-            "status": "OPEN",
-            "evidence": "Orientations imprécises ou incomplètes ; voir findings."
-          },
-          "contraindications": {
-            "status": "OPEN",
-            "evidence": "Précautions médicamenteuses à compléter."
-          },
-          "vulnerableGroups": {
-            "status": "OPEN",
-            "evidence": "Âge mentionné, autres terrains à préciser."
-          },
-          "treatmentBoundaries": {
-            "status": "OPEN",
-            "evidence": "Limites d'automédication et de traitement à renforcer."
-          },
-          "diagnosticUncertainty": {
-            "status": "PASS",
-            "evidence": "Le texte est une information générale, ne fonde pas de diagnostic personnalisé et rappelle l'importance de l'évolution clinique."
-          }
-        },
-        "criteria": {
-          "A01": {
-            "status": "OPEN",
-            "evidence": "Sources ouvertes, écarts d'orientation et de traitement à résoudre."
-          },
-          "A02": {
-            "status": "OPEN",
-            "evidence": "Une URL publique existante ; trois références effectivement consultées pour proposition."
-          },
-          "A03": {
-            "status": "OPEN",
-            "evidence": "Lien historique accessible comme entrée de dossier, liens détaillés proposés."
-          },
-          "A04": {
-            "status": "PARTIAL",
-            "evidence": "Typologie des références renseignée ; pas de revue systématique exhaustive."
-          },
-          "A05": {
-            "status": "OPEN",
-            "evidence": "Concordance partielle des affirmations avec recommandations, anomalies ouvertes."
-          },
-          "A06": {
-            "status": "OPEN",
-            "evidence": "Voir six critères de sécurité et findings."
-          },
-          "A07": {
-            "status": "PASS",
-            "evidence": "Références nationales françaises et recommandations spécialisées françaises, orientation 15/112."
-          },
-          "A08": {
-            "status": "PARTIAL",
-            "evidence": "Vérification éditoriale limitée aux passages et sources examinés."
-          },
-          "A09": {
-            "status": "PARTIAL",
-            "evidence": "Page publique ouverte, lisible ; contrôle exhaustif d'accessibilité non effectué."
-          },
-          "A10": {
-            "status": "PENDING",
-            "evidence": "Aucune approbation médicale de la proposition."
-          },
-          "A11": {
-            "status": "PARTIAL",
-            "evidence": "Page publique ouverte ; proposition privée non publiée."
-          },
-          "A12": {
-            "status": "OPEN",
-            "evidence": "Titre, réponse, détail et vigilance concordaient dans l'index 6317063e... ; URL de source manquante. Correctif technique engagé séparément, test d'abstention et de fidélité spécifique encore requis."
-          }
-        },
-        "findings": [
-          {
-            "issue": "Signal d'orientation incomplet : la température supérieure à 40 °C, les délais de consultation dans la journée en cas de maladie chronique ou de récidive de fièvre après 24 heures sont absents du point de vigilance.",
-            "location": "watch",
-            "passageExact": "Chez un nourrisson de moins de trois mois, toute température de 38 °C ou plus nécessite une évaluation médicale urgente, même si le bébé semble aller bien.\n\nQuel que soit l'âge, si votre enfant présente une difficulté respiratoire importante, est difficile à réveiller ou présente des taches violacées qui ne disparaissent pas à la pression en présence de fièvre, appelez immédiatement le 15 ou le 112.\n\nConsultez également si la fièvre persiste plus de deux jours chez l'enfant de moins de deux ans ou plus de trois jours chez l'enfant plus grand.",
-            "severity": "IMPORTANT",
-            "sourceIds": [
-              "s1",
-              "s2"
-            ],
-            "status": "OPEN"
-          },
-          {
-            "issue": "Précautions de traitement non explicites : association/alternance, AINS en cas de varicelle ou déshydratation et aspirine sans avis.",
-            "location": "detail, paragraphe 3",
-            "passageExact": "Le but du traitement n’est pas de normaliser à tout prix la température, mais d’améliorer le confort de l’enfant. Il faut proposer régulièrement à boire, éviter de trop le couvrir et maintenir une température ambiante confortable. Le paracétamol peut être utilisé lorsque la fièvre est mal tolérée, à une dose adaptée au poids et en respectant les intervalles de prise. Il faut vérifier qu’un autre médicament donné en parallèle ne contient pas déjà du paracétamol. Les bains froids ou les méthodes visant à refroidir brutalement l’enfant ne sont pas utiles.",
-            "severity": "IMPORTANT",
-            "sourceIds": [
-              "s1",
-              "s3"
-            ],
-            "status": "OPEN"
-          }
-        ],
-        "proposedCorrection": {
-          "requestId": "sci-2912-fievre-enfant-v1",
-          "snapshotHash": "3ea8705177ed917b85fdfb970608a653ca9c6a5d9f995fe337c7392d9541719b",
-          "privateCommit": "1e32abbc4eec591d2d0ab9c01b96e204e22db707",
-          "privateBlob": "7a3c491122b6fe74255fc523fe283441dec821fd",
-          "medicalDecision": "PENDING; aucune correction clinique publiée.",
-          "note": "Le texte complet et les références sont conservés dans le circuit privé, séparément des pièces d'audit."
-        },
-        "evidence": {
-          "registryBlob": "79f9f94908754ea15576ca1cda3e01930d60d6ce",
-          "registryAsOf": "2026-12-29",
-          "publicUrl": "https://macasante.fr/fiches-seo/fievre-enfant.html",
-          "publicPageOpened": true,
-          "canonicalDataBlob": "f47084cead2e278a141526931f3d326b4924e477",
-          "priorAssistantIndex": "6317063e8caa138383bcf633111f17fcd15920c9e84af37103ea076a5c791d0b",
-          "priorAssistantTextParity": true,
-          "priorAssistantSourceUrlMissing": true
-        },
-        "medicalApproval": null,
-        "production": null,
-        "assistant": null
-      }
-    },
-    {
-      "id": "diarrhee-enfant",
-      "title": "Mon enfant a des selles liquides : que faire ?",
-      "category": "Enfants & parents",
-      "revision": "36b038508b832de3b5063fb59fb951b0c8984fe3cd0023d00163f46628b61d6b",
-      "historicalDate": null,
-      "deadline": null,
-      "sensitive": true,
-      "sourceCount": 1,
-      "flags": [
-        "REVIEW_SOURCE_DIVERSITY",
-        "AMELI_ONLY"
-      ],
-      "status": "TO_REVIEW",
-      "reviewErrors": [
-        "COUNTER_REVIEW",
-        "UNRESOLVED_FINDINGS",
-        "CLAIM_TRACEABILITY",
-        "CLAIM_COVERAGE",
-        "SAFETY_GRID",
-        "SCIENTIFIC_CRITERIA",
-        "MEDICAL_APPROVAL",
-        "PRODUCTION_PROOF",
-        "ASSISTANT_PROOF",
-        "FINAL_CRITERIA"
-      ],
-      "review": {
-        "schemaVersion": 2,
-        "id": "diarrhee-enfant",
-        "revision": "36b038508b832de3b5063fb59fb951b0c8984fe3cd0023d00163f46628b61d6b",
-        "status": "TO_REVIEW",
-        "primaryAudit": {
-          "reviewer": "Assistant ChatGPT — revue primaire du 29 décembre",
-          "runId": "manual-2026-12-29-1e32abbc4eec",
-          "at": "2026-12-29T10:52:44+01:00",
-          "summary": "Lecture de la fiche publique, du JSON canonique, du registre corrigé et de l'index immuable. Revue des points d'orientation, traitement, populations à risque ; anomalies ouvertes. Ce document est une revue primaire partielle, pas une contre-expertise ni une validation médicale."
-        },
-        "counterReview": null,
-        "counterReviewStatus": "NOT_PERFORMED_DISTINCT_CONTEXT_UNAVAILABLE",
-        "sources": [
-          {
-            "id": "s1",
-            "title": "GFHGNP — Diarrhée aiguë du nourrisson et de l'enfant : recommandations d'experts (2024)",
-            "url": "https://www.gfhgnp.org/recommandations-et-documents/diarrhee-aigue-du-nourrisson-et-de-lenfant/",
-            "level": "EXPERT_CONSENSUS",
-            "checkedAt": "2026-12-29T10:52:44+01:00",
-            "access": "VERIFIED",
-            "relevance": "Risque chez les nourrissons et enfants avec maladie chronique, SRO précoce, réalimentation et limites des médicaments."
-          },
-          {
-            "id": "s2",
-            "title": "Assurance Maladie — Diarrhée et gastro-entérite de l'enfant : que faire et quand consulter ? (03/01/2025)",
-            "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/que-faire-quand-consulter",
-            "level": "PATIENT_INFORMATION",
-            "checkedAt": "2026-12-29T10:52:44+01:00",
-            "access": "VERIFIED",
-            "relevance": "Conduite familiale, délais de consultation, signes de déshydratation et automédication."
-          },
-          {
-            "id": "s3",
-            "title": "Assurance Maladie — Consultation et traitement en cas de gastro-entérite chez l'enfant (23/04/2025)",
-            "url": "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/consultation-traitement",
-            "level": "PATIENT_INFORMATION",
-            "checkedAt": "2026-12-29T10:52:44+01:00",
-            "access": "VERIFIED",
-            "relevance": "Prise en charge clinique et restrictions thérapeutiques."
-          }
-        ],
-        "sourceSelectionRationale": "Références françaises officielles et spécialisées, directement pertinentes pour la conduite grand public et la sécurité. La sélection est ciblée, pas exhaustive.",
-        "claims": [
-          {
-            "text": "Diarrhée aiguë souvent virale ; déshydratation, nourrisson à risque.",
-            "location": "answer; detail paragraphe 1; watch",
-            "sourceIds": [
-              "s1",
-              "s2",
-              "s3"
-            ],
-            "verdict": "PARTIALLY_SUPPORTED",
-            "evidence": "Consensus GFHGNP 2024 et Ameli identifient le risque de déshydratation, les moins de six mois et la prédominance virale.",
-            "limitations": "Risque accru également en cas de maladie chronique, non mentionné dans la fiche."
-          },
-          {
-            "text": "SRO, préparation selon la notice, petites quantités répétées, alimentation et allaitement.",
-            "location": "answer; detail paragraphes 2–3; watch",
-            "sourceIds": [
-              "s1",
-              "s2",
-              "s3"
-            ],
-            "verdict": "PARTIALLY_SUPPORTED",
-            "evidence": "Les trois documents recommandent SRO précoce et réalimentation ; eau seule ou sodas inadaptés comme réhydratation.",
-            "limitations": "La formulation 'lorsqu’il existe des pertes digestives importantes' pourrait retarder l'utilisation préventive."
-          },
-          {
-            "text": "Surveiller hydratation, urines, larmes, conscience et état général.",
-            "location": "detail paragraphe 4; watch",
-            "sourceIds": [
-              "s1",
-              "s2"
-            ],
-            "verdict": "SUPPORTED",
-            "evidence": "Les signes correspondent aux repères GFHGNP et Ameli.",
-            "limitations": "Le poids antérieur est rarement disponible ; absence de signe isolé ne suffit pas à exclure une déshydratation."
-          },
-          {
-            "text": "Éviter l'automédication et les AINS en cas de déshydratation.",
-            "location": "detail paragraphe 5; watch dernier paragraphe",
-            "sourceIds": [
-              "s1",
-              "s2",
-              "s3"
-            ],
-            "verdict": "PARTIALLY_SUPPORTED",
-            "evidence": "GFHGNP exclut lopéramide et antiémétiques ambulatoires ; Ameli déconseille l'automédication chez l'enfant.",
-            "limitations": "Le texte actuel limite le conseil au jeune enfant, trop étroit pour une fiche grand public."
-          },
-          {
-            "text": "Consultation urgente en cas de signes de gravité ; consultation rapide avant deux ans.",
-            "location": "detail dernier paragraphe; watch",
-            "sourceIds": [
-              "s1",
-              "s2"
-            ],
-            "verdict": "PARTIALLY_SUPPORTED",
-            "evidence": "Ameli confirme ces repères et précise fièvre >38,5 °C, glaires ou sang, aggravation ou persistance >2 jours ; prise en charge spécialisée en cas de déshydratation sévère.",
-            "limitations": "Repères français pour consultation, aucun seuil unique n'exclut un risque chez les plus jeunes."
-          }
-        ],
-        "claimCoverage": {
-          "complete": false,
-          "method": "Comparaison des passages déterminants et de la vigilance avec les recommandations ouvertes ; couverture non déclarée complète en l'absence de contre-expertise et de recherche exhaustive."
-        },
-        "safety": {
-          "redFlags": {
-            "status": "OPEN",
-            "evidence": "Signes principaux présents, compléments d'orientation encore à arbitrer."
-          },
-          "urgentOrientation": {
-            "status": "OPEN",
-            "evidence": "Orientations imprécises ou incomplètes ; voir findings."
-          },
-          "contraindications": {
-            "status": "OPEN",
-            "evidence": "Précautions médicamenteuses à compléter."
-          },
-          "vulnerableGroups": {
-            "status": "OPEN",
-            "evidence": "Âge mentionné, autres terrains à préciser."
-          },
-          "treatmentBoundaries": {
-            "status": "OPEN",
-            "evidence": "Limites d'automédication et de traitement à renforcer."
-          },
-          "diagnosticUncertainty": {
-            "status": "PASS",
-            "evidence": "Le texte est une information générale, ne fonde pas de diagnostic personnalisé et rappelle l'importance de l'évolution clinique."
-          }
-        },
-        "criteria": {
-          "A01": {
-            "status": "OPEN",
-            "evidence": "Sources ouvertes, écarts d'orientation et de traitement à résoudre."
-          },
-          "A02": {
-            "status": "OPEN",
-            "evidence": "Une URL publique existante ; trois références effectivement consultées pour proposition."
-          },
-          "A03": {
-            "status": "OPEN",
-            "evidence": "Lien historique accessible comme entrée de dossier, liens détaillés proposés."
-          },
-          "A04": {
-            "status": "PARTIAL",
-            "evidence": "Typologie des références renseignée ; pas de revue systématique exhaustive."
-          },
-          "A05": {
-            "status": "OPEN",
-            "evidence": "Concordance partielle des affirmations avec recommandations, anomalies ouvertes."
-          },
-          "A06": {
-            "status": "OPEN",
-            "evidence": "Voir six critères de sécurité et findings."
-          },
-          "A07": {
-            "status": "PASS",
-            "evidence": "Références nationales françaises et recommandations spécialisées françaises, orientation 15/112."
-          },
-          "A08": {
-            "status": "PARTIAL",
-            "evidence": "Vérification éditoriale limitée aux passages et sources examinés."
-          },
-          "A09": {
-            "status": "PARTIAL",
-            "evidence": "Page publique ouverte, lisible ; contrôle exhaustif d'accessibilité non effectué."
-          },
-          "A10": {
-            "status": "PENDING",
-            "evidence": "Aucune approbation médicale de la proposition."
-          },
-          "A11": {
-            "status": "PARTIAL",
-            "evidence": "Page publique ouverte ; proposition privée non publiée."
-          },
-          "A12": {
-            "status": "OPEN",
-            "evidence": "Titre, réponse, détail et vigilance concordaient dans l'index 6317063e... ; URL de source manquante. Correctif technique engagé séparément, test d'abstention et de fidélité spécifique encore requis."
-          }
-        },
-        "findings": [
-          {
-            "issue": "Certaines indications d'avis médical sans délai manquent : aggravation/persistance >2 jours, fièvre >38,5 °C, glaires, maladie chronique à risque.",
-            "location": "watch",
-            "passageExact": "Surveiller les urines, la bouche sèche, l’absence de larmes, une grande fatigue, des vomissements répétés ou du sang dans les selles.\n\nChez un enfant de moins de deux ans, une diarrhée aiguë justifie de consulter rapidement. Les nourrissons de moins de six mois sont particulièrement exposés à la déshydratation.\n\nProposez une solution de réhydratation orale préparée conformément à la notice. Poursuivez l'allaitement maternel.\n\nSi votre enfant devient difficile à réveiller, présente des signes de déshydratation sévère ou une altération importante de son état général, appelez le 15 ou le 112.\n\nN'utilisez pas de médicaments antidiarrhéiques ou antivomitifs en automédication chez le jeune enfant. Évitez les anti-inflammatoires en cas de déshydratation.",
-            "severity": "IMPORTANT",
-            "sourceIds": [
-              "s1",
-              "s2"
-            ],
-            "status": "OPEN"
-          },
-          {
-            "issue": "La SRO est présentée comme référence lors de pertes importantes, alors que la prévention de la déshydratation repose sur l'usage précoce.",
-            "location": "detail paragraphe 2",
-            "passageExact": "La priorité est donc de maintenir l’hydratation. Chez le nourrisson ou le jeune enfant, une solution de réhydratation orale (SRO) est la boisson de référence lorsqu’il existe des pertes digestives importantes. Sa composition est précisément adaptée pour permettre l’absorption de l’eau et des électrolytes. Elle doit être préparée conformément aux instructions. L’eau seule, les sodas, jus ou préparations maison ne remplacent pas une SRO lorsqu’une réhydratation est nécessaire.",
-            "severity": "IMPORTANT",
-            "sourceIds": [
-              "s1",
-              "s2"
-            ],
-            "status": "OPEN"
-          },
-          {
-            "issue": "Automédication à déconseiller chez l'ensemble des enfants ; préciser la limite sans extrapoler une indication de médicament.",
-            "location": "detail paragraphe 5; watch",
-            "passageExact": "Les médicaments antidiarrhéiques ne doivent pas être utilisés chez l’enfant comme chez l’adulte sans vérifier qu’ils sont adaptés à l’âge et à la situation. La majorité des gastro-entérites guérissent spontanément avec une hydratation correcte.",
-            "severity": "IMPORTANT",
-            "sourceIds": [
-              "s1",
-              "s2",
-              "s3"
-            ],
-            "status": "OPEN"
-          }
-        ],
-        "proposedCorrection": {
-          "requestId": "sci-2912-diarrhee-enfant-v1",
-          "snapshotHash": "099b214d65db3c44a7224e1328f088e1d320e809c5be805cd94790e601d602c5",
-          "privateCommit": "1e32abbc4eec591d2d0ab9c01b96e204e22db707",
-          "privateBlob": "966d6f8ef1bea5c0c81a6971dbd56334f0e09f76",
-          "medicalDecision": "PENDING; aucune correction clinique publiée.",
-          "note": "Le texte complet et les références sont conservés dans le circuit privé, séparément des pièces d'audit."
-        },
-        "evidence": {
-          "registryBlob": "79f9f94908754ea15576ca1cda3e01930d60d6ce",
-          "registryAsOf": "2026-12-29",
-          "publicUrl": "https://macasante.fr/fiches-seo/diarrhee-enfant.html",
-          "publicPageOpened": true,
-          "canonicalDataBlob": "7fbf98f882f452a70fe1e8ca6bcd2df31602f86d",
-          "priorAssistantIndex": "6317063e8caa138383bcf633111f17fcd15920c9e84af37103ea076a5c791d0b",
-          "priorAssistantTextParity": true,
-          "priorAssistantSourceUrlMissing": true
-        },
-        "medicalApproval": null,
-        "production": null,
-        "assistant": null
-      }
-    },
     {
       "id": "bebe-tete-moins",
       "title": "Mon bébé tète moins bien : est-ce inquiétant ?",
@@ -8871,6 +8349,38 @@
       "flags": [
         "REVIEW_SOURCE_DIVERSITY"
       ],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "diarrhee-enfant",
+      "title": "Mon enfant a des selles liquides : que faire ?",
+      "category": "Enfants & parents",
+      "revision": "ed815cb7bf5c58fb2218f764b286db3838991304b90e999fe19fdf96c0568d9f",
+      "historicalDate": "2027-01-01",
+      "deadline": "2027-04-01",
+      "sensitive": true,
+      "sourceCount": 3,
+      "flags": [],
+      "status": "TO_REVIEW",
+      "reviewErrors": [
+        "MISSING_REVIEW"
+      ],
+      "review": null
+    },
+    {
+      "id": "fievre-enfant",
+      "title": "Mon enfant a de la fièvre : que faut-il surveiller ?",
+      "category": "Enfants & parents",
+      "revision": "22d233da55fe519a8173ac3aac8ffb74607e2894c51a0e2397c2cebace630a97",
+      "historicalDate": "2027-01-01",
+      "deadline": "2027-04-01",
+      "sensitive": true,
+      "sourceCount": 3,
+      "flags": [],
       "status": "TO_REVIEW",
       "reviewErrors": [
         "MISSING_REVIEW"
