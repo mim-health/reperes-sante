@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "d10b68ab32063d6ae0880894c0c7ee534dbfd2899b9776582f3489b0d27eadfb",
-  "corpusFingerprint": "d10b68ab32063d6ae0880894c0c7ee534dbfd2899b9776582f3489b0d27eadfb",
+  "version": "31f0f9658ec89a25f4201f20de963833e60fac37fc5ba0f71d553dddb4cd9137",
+  "corpusFingerprint": "31f0f9658ec89a25f4201f20de963833e60fac37fc5ba0f71d553dddb4cd9137",
   "cardCount": 851,
-  "sourceCommit": "494cdb96d12c22e9a50f0c32ddf8000a02289c2b",
-  "generatedAt": "2026-12-30T07:38:18.179Z"
+  "sourceCommit": "15978ff71f69e6610b551beec725a5971127d9a3",
+  "generatedAt": "2027-01-01T09:03:28.678Z"
 }
