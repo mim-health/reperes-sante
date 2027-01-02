@@ -19,7 +19,7 @@ on:
       - 'scripts/test-assistant-v2-institutions.js'
       - 'scripts/test-assistant-v2-has.js'
       - 'scripts/test-assistant-v2-has-live.js'
-      - 'scripts/test-assistant-v2-inca.js'
+      - 'scripts/test-assistant-v2-sfp.js'
       - 'scripts/test-assistant-v2-correctives-live.js'
       - 'scripts/test-assistant-v2-model-grounding.js'
       - '.github/workflows/assistant-v2-worker-publish.yml'
@@ -47,7 +47,7 @@ jobs:
           node scripts/test-assistant-v2-institutions.js --live --ci
           node scripts/test-assistant-v2-has.js
           node scripts/test-assistant-v2-has-live.js --live
-          node scripts/test-assistant-v2-inca.js --live
+          node scripts/test-assistant-v2-sfp.js --live
           node scripts/test-assistant-v2-beh.js
           node scripts/test-assistant-v2-ministry.js --live
           node scripts/test-assistant-v2-bdpm.js --remote
@@ -60,7 +60,7 @@ jobs:
           node scripts/test-assistant-v2-model-grounding.js
           node scripts/test-assistant-v2-has.js --model
           node scripts/test-assistant-v2-has-live.js --model
-          node scripts/test-assistant-v2-inca.js --model
+          node scripts/test-assistant-v2-sfp.js --model
           node scripts/test-assistant-v2-ministry.js --live --model
       - name: Check deployment configuration
         env:

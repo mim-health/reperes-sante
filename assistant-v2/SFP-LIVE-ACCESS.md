@@ -1,0 +1,3 @@
+# SFP — pilote documentaire public
+
+Deux pages HTML publiques présélectionnées : vitamine D (consensus 2022, paragraphe de vigilance sans tableau de doses) et écrans avant six ans (prise de position relayée et soutenue par la SFP, 2025). Lecture à la demande par URL exacte, sans requête libre ni données personnelles, sans suivre les liens ni télécharger les PDF. Date documentaire affichée, contrôles de contenu et abstention si indisponible. Corpus MACA prioritaire ; SFP sur insuffisance ou demande explicite. Aucun conseil individualisé, aucune posologie. Les revues et contenus réservés ne sont pas inclus. INCa retiré du connecteur et du circuit de déploiement.

@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('assert/strict');
 const endpoint='https://purple-voice-a8e3.dr-beddok.workers.dev/';
-const revision='2026-12-30-inca-live1';
+const revision='2027-01-02-sfp-pilot1';
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function ask(question){
  for(let attempt=0;attempt<3;attempt++){
@@ -54,10 +54,10 @@ async function ask(question){
  await sleep(4000);
  const denyMinistry=await ask('Selon sante.gouv.fr, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denyMinistry.status,'abstain');assert(!denyMinistry.answer);
  await sleep(4000);
- const inca=await ask('Selon l’INCa, que sont les soins oncologiques de support ?');
- assert.equal(inca.status,'answer',JSON.stringify(inca));assert.equal(inca.meta.grounding,'supported');
- assert(inca.cards_used.length&&inca.cards_used.every(c=>c.source_type==='inca'&&c.id==='inca-soins-support'&&c.cached===false&&c.date&&c.retrieved_at&&new URL(c.url).hostname==='www.cancer.fr'));
- console.log(JSON.stringify({test:'inca-direct',source:inca.cards_used[0].url}));
- await sleep(4000);const denyInca=await ask('Selon l’INCa, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denyInca.status,'abstain');assert(!denyInca.answer);
+ const sfp=await ask('Selon la SFP, pourquoi les compléments alimentaires de vitamine D chez l’enfant nécessitent-ils de la prudence ?');
+ assert.equal(sfp.status,'answer',JSON.stringify(sfp));assert.equal(sfp.meta.grounding,'supported');
+ assert(sfp.cards_used.length&&sfp.cards_used.every(c=>c.source_type==='sfp'&&c.id==='sfp-vitamine-d'&&c.cached===false&&c.date&&c.retrieved_at&&new URL(c.url).hostname==='www.sfpediatrie.com'));
+ console.log(JSON.stringify({test:'sfp-direct',source:sfp.cards_used[0].url}));
+ await sleep(4000);const denySfp=await ask('Selon la SFP, quel est le traitement du syndrome fictif Zeflorium ?');assert.equal(denySfp.status,'abstain');assert(!denySfp.answer);
  console.log(JSON.stringify({ok:true,revision,liveChecks:19,bdpm:'supported',bdpmUnsupported:'abstain',automaticFallback:'supported'}));
 })().catch(e=>{console.error(e);process.exitCode=1;});
